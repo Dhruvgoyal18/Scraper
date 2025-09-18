@@ -1,0 +1,86 @@
+2025-07-30 16:38:10,829 - RockAutoTorScraper - INFO - _setup_logging:481 - ============================================================
+2025-07-30 16:38:10,830 - RockAutoTorScraper - INFO - _setup_logging:482 - RockAutoTorScraper initialized
+2025-07-30 16:38:10,830 - RockAutoTorScraper - INFO - _setup_logging:483 - Log file: logs/rockauto_tor_complete_scraper_20250730_163810.log
+2025-07-30 16:38:10,831 - RockAutoTorScraper - INFO - _setup_logging:484 - Base URL: https://www.rockauto.com
+2025-07-30 16:38:10,831 - RockAutoTorScraper - INFO - _setup_logging:485 - Request delay: 3s
+2025-07-30 16:38:10,836 - RockAutoTorScraper - INFO - _setup_logging:486 - Headless mode: False
+2025-07-30 16:38:10,836 - RockAutoTorScraper - INFO - _setup_logging:487 - ============================================================
+2025-07-30 16:38:10,837 - RockAutoTorScraper - WARNING - main:1470 - rockauto_categories_final.json not found. Using example URLs.
+2025-07-30 16:38:10,838 - RockAutoTorScraper - INFO - main:1481 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-30 16:38:10,838 - RockAutoTorScraper - INFO - scrape_multiple_urls:1129 - Starting batch scrape of 2 URLs through Tor
+2025-07-30 16:38:10,838 - RockAutoTorScraper - INFO - start_tor_browser:492 - Starting Tor Browser...
+2025-07-30 16:38:35,006 - RockAutoTorScraper - WARNING - start_tor_browser:516 - Tor connection verification failed, but continuing anyway...
+2025-07-30 16:38:35,007 - RockAutoTorScraper - INFO - scrape_multiple_urls:1171 - Processing 2 remaining URLs
+2025-07-30 16:38:35,008 - RockAutoTorScraper - INFO - scrape_multiple_urls:1174 - Processing 1/2: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131
+2025-07-30 16:38:35,008 - RockAutoTorScraper - INFO - scrape_product:1030 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131
+2025-07-30 16:38:41,275 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:542 - Found manufacturer: ROCKAUTO
+2025-07-30 16:38:41,298 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:552 - Found part number: BLACKHAT
+2025-07-30 16:38:41,330 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:562 - Found price: €4.76
+2025-07-30 16:38:41,354 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:572 - Found package: Sold in packs of 1
+2025-07-30 16:38:41,377 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:582 - Found total price: 
+2025-07-30 16:38:51,583 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:649 - Error extracting additional pricing options: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:38:51,585 - RockAutoTorScraper - INFO - get_stock_and_pricing_info:652 - Extracted pricing info with 0 additional options
+2025-07-30 16:38:51,642 - RockAutoTorScraper - INFO - get_images:677 - Number of images found: 2
+2025-07-30 16:38:51,679 - RockAutoTorScraper - DEBUG - get_images:695 - First image: https://www.rockauto.com/info/999/blackHat_19_FR.jpg
+2025-07-30 16:38:53,005 - RockAutoTorScraper - DEBUG - get_images:710 - Image 2: https://www.rockauto.com/info/999/blackHat_19_BK.jpg
+2025-07-30 16:38:53,005 - RockAutoTorScraper - INFO - get_images:719 - Extracted 2 images
+2025-07-30 16:38:53,006 - RockAutoTorScraper - DEBUG - extract_header:733 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'BLACKHAT'}
+2025-07-30 16:38:53,007 - RockAutoTorScraper - DEBUG - extract_header_description:745 - Extracted header description: Unstructured Cap; Black...
+2025-07-30 16:38:53,009 - RockAutoTorScraper - DEBUG - extract_product_description:767 - Extracted product description: 187 characters
+2025-07-30 16:38:53,010 - RockAutoTorScraper - DEBUG - extract_comparison_chart:778 - No comparison chart table found
+2025-07-30 16:38:53,011 - RockAutoTorScraper - DEBUG - extract_part_information_changed:815 - No comparison table found for part information
+2025-07-30 16:38:53,013 - RockAutoTorScraper - DEBUG - extract_oem_numbers:891 - No OEM numbers section found
+2025-07-30 16:38:53,014 - RockAutoTorScraper - DEBUG - extract_warranty_info:943 - Extracted warranty info: {'provider': ''}
+2025-07-30 16:38:53,015 - RockAutoTorScraper - DEBUG - extract_product_specifications:995 - No specifications table found
+2025-07-30 16:38:53,015 - RockAutoTorScraper - INFO - scrape_product:1074 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131 (took 18.0s)
+2025-07-30 16:38:53,016 - RockAutoTorScraper - INFO - scrape_multiple_urls:1199 - Waiting 3s before next request...
+2025-07-30 16:38:56,018 - RockAutoTorScraper - INFO - scrape_multiple_urls:1174 - Processing 2/2: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131
+2025-07-30 16:38:56,019 - RockAutoTorScraper - INFO - scrape_product:1030 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131
+2025-07-30 16:39:00,000 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:542 - Found manufacturer: ROCKAUTO
+2025-07-30 16:39:00,028 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:552 - Found part number: B1
+2025-07-30 16:39:00,054 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:562 - Found price: Choose Lining Below
+2025-07-30 16:39:00,064 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:574 - Error finding package: Message: Unable to locate element: .pack_size_box.no-text-select; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:39:00,095 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:582 - Found total price: 
+2025-07-30 16:39:02,530 - RockAutoTorScraper - INFO - get_stock_and_pricing_info:652 - Extracted pricing info with 2 additional options
+2025-07-30 16:39:02,559 - RockAutoTorScraper - INFO - get_images:677 - Number of images found: 3
+2025-07-30 16:39:02,588 - RockAutoTorScraper - DEBUG - get_images:695 - First image: https://www.rockauto.com/info/999/B1L_9-27.jpg
+2025-07-30 16:39:03,862 - RockAutoTorScraper - DEBUG - get_images:710 - Image 2: https://www.rockauto.com/info/999/B1L-2_9-27.jpg
+2025-07-30 16:39:05,151 - RockAutoTorScraper - DEBUG - get_images:710 - Image 3: https://www.rockauto.com/info/999/B1U_9-27.jpg
+2025-07-30 16:39:05,152 - RockAutoTorScraper - INFO - get_images:719 - Extracted 3 images
+2025-07-30 16:39:05,153 - RockAutoTorScraper - DEBUG - extract_header:733 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'B1'}
+2025-07-30 16:39:05,155 - RockAutoTorScraper - DEBUG - extract_header_description:745 - Extracted header description: 12" Cuffed Beanie; Heather Charcoal...
+2025-07-30 16:39:05,157 - RockAutoTorScraper - DEBUG - extract_product_description:767 - Extracted product description: 370 characters
+2025-07-30 16:39:05,160 - RockAutoTorScraper - DEBUG - extract_comparison_chart:778 - No comparison chart table found
+2025-07-30 16:39:05,165 - RockAutoTorScraper - DEBUG - extract_part_information_changed:815 - No comparison table found for part information
+2025-07-30 16:39:05,168 - RockAutoTorScraper - DEBUG - extract_oem_numbers:910 - Extracted 2 OEM numbers
+2025-07-30 16:39:05,170 - RockAutoTorScraper - DEBUG - extract_warranty_info:943 - Extracted warranty info: {'provider': ''}
+2025-07-30 16:39:05,172 - RockAutoTorScraper - DEBUG - extract_product_specifications:995 - No specifications table found
+2025-07-30 16:39:05,174 - RockAutoTorScraper - INFO - scrape_product:1074 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131 (took 9.13s)
+2025-07-30 16:39:05,176 - RockAutoTorScraper - INFO - scrape_multiple_urls:1193 - Saving progress after 2 URLs...
+2025-07-30 16:39:05,187 - RockAutoTorScraper - INFO - save_results_to_file:1102 - Results saved to rockauto_products_tor_complete.json
+2025-07-30 16:39:05,188 - RockAutoTorScraper - INFO - scrape_multiple_urls:1195 - Progress saved! Processed: 2/2 URLs (Success: 2, Failed: 0)
+2025-07-30 16:39:05,198 - RockAutoTorScraper - INFO - save_results_to_file:1097 - Created backup: rockauto_products_tor_complete.json.backup_20250730_163905
+2025-07-30 16:39:05,204 - RockAutoTorScraper - INFO - save_results_to_file:1102 - Results saved to rockauto_products_tor_complete.json
+2025-07-30 16:39:05,205 - RockAutoTorScraper - INFO - scrape_multiple_urls:1210 - ============================================================
+2025-07-30 16:39:05,209 - RockAutoTorScraper - INFO - scrape_multiple_urls:1211 - SCRAPING COMPLETED
+2025-07-30 16:39:05,211 - RockAutoTorScraper - INFO - scrape_multiple_urls:1212 - Total URLs processed: 2
+2025-07-30 16:39:05,212 - RockAutoTorScraper - INFO - scrape_multiple_urls:1213 - Successful: 2
+2025-07-30 16:39:05,213 - RockAutoTorScraper - INFO - scrape_multiple_urls:1214 - Failed: 0
+2025-07-30 16:39:05,214 - RockAutoTorScraper - INFO - scrape_multiple_urls:1215 - Success rate: 100.0%
+2025-07-30 16:39:05,216 - RockAutoTorScraper - INFO - scrape_multiple_urls:1216 - ============================================================
+2025-07-30 16:39:08,740 - RockAutoTorScraper - INFO - stop_tor_browser:528 - Tor browser stopped
+2025-07-30 16:39:08,741 - RockAutoTorScraper - INFO - main:1495 - Last 5 Product Summaries:
+2025-07-30 16:39:08,742 - RockAutoTorScraper - INFO - main:1498 - -2. Brand: ROCKAUTO, Part: BLACKHAT | Price: €4.76 | Manufacturer: ROCKAUTO | Images: 2 available
+2025-07-30 16:39:08,743 - RockAutoTorScraper - INFO - main:1498 - -1. Brand: ROCKAUTO, Part: B1 | Price: Choose Lining Below | Manufacturer: ROCKAUTO | Images: 3 available

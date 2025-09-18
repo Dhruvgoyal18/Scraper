@@ -1,0 +1,86 @@
+2025-07-30 16:18:16,145 - RockAutoTorScraper - INFO - _setup_logging:481 - ============================================================
+2025-07-30 16:18:16,145 - RockAutoTorScraper - INFO - _setup_logging:482 - RockAutoTorScraper initialized
+2025-07-30 16:18:16,146 - RockAutoTorScraper - INFO - _setup_logging:483 - Log file: logs/rockauto_tor_complete_scraper_20250730_161816.log
+2025-07-30 16:18:16,147 - RockAutoTorScraper - INFO - _setup_logging:484 - Base URL: https://www.rockauto.com
+2025-07-30 16:18:16,147 - RockAutoTorScraper - INFO - _setup_logging:485 - Request delay: 3s
+2025-07-30 16:18:16,150 - RockAutoTorScraper - INFO - _setup_logging:486 - Headless mode: False
+2025-07-30 16:18:16,151 - RockAutoTorScraper - INFO - _setup_logging:487 - ============================================================
+2025-07-30 16:18:16,152 - RockAutoTorScraper - WARNING - main:1314 - rockauto_categories_final.json not found. Using example URLs.
+2025-07-30 16:18:16,153 - RockAutoTorScraper - INFO - main:1325 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-30 16:18:16,154 - RockAutoTorScraper - INFO - scrape_multiple_urls:1129 - Starting batch scrape of 2 URLs through Tor
+2025-07-30 16:18:16,154 - RockAutoTorScraper - INFO - start_tor_browser:492 - Starting Tor Browser...
+2025-07-30 16:18:40,424 - RockAutoTorScraper - WARNING - start_tor_browser:516 - Tor connection verification failed, but continuing anyway...
+2025-07-30 16:18:40,426 - RockAutoTorScraper - INFO - scrape_multiple_urls:1171 - Processing 2 remaining URLs
+2025-07-30 16:18:40,427 - RockAutoTorScraper - INFO - scrape_multiple_urls:1174 - Processing 1/2: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131
+2025-07-30 16:18:40,428 - RockAutoTorScraper - INFO - scrape_product:1030 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131
+2025-07-30 16:18:47,413 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:542 - Found manufacturer: ROCKAUTO
+2025-07-30 16:18:47,436 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:552 - Found part number: BLACKHAT
+2025-07-30 16:18:47,468 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:562 - Found price: SEK53.03
+2025-07-30 16:18:47,500 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:572 - Found package: Sold in packs of 1
+2025-07-30 16:18:47,519 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:582 - Found total price: 
+2025-07-30 16:18:57,713 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:649 - Error extracting additional pricing options: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:18:57,715 - RockAutoTorScraper - INFO - get_stock_and_pricing_info:652 - Extracted pricing info with 0 additional options
+2025-07-30 16:18:57,747 - RockAutoTorScraper - INFO - get_images:677 - Number of images found: 2
+2025-07-30 16:18:57,777 - RockAutoTorScraper - DEBUG - get_images:695 - First image: https://www.rockauto.com/info/999/blackHat_19_FR.jpg
+2025-07-30 16:18:59,061 - RockAutoTorScraper - DEBUG - get_images:710 - Image 2: https://www.rockauto.com/info/999/blackHat_19_BK.jpg
+2025-07-30 16:18:59,062 - RockAutoTorScraper - INFO - get_images:719 - Extracted 2 images
+2025-07-30 16:18:59,063 - RockAutoTorScraper - DEBUG - extract_header:733 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'BLACKHAT'}
+2025-07-30 16:18:59,064 - RockAutoTorScraper - DEBUG - extract_header_description:745 - Extracted header description: Unstructured Cap; Black...
+2025-07-30 16:18:59,066 - RockAutoTorScraper - DEBUG - extract_product_description:767 - Extracted product description: 187 characters
+2025-07-30 16:18:59,067 - RockAutoTorScraper - DEBUG - extract_comparison_chart:778 - No comparison chart table found
+2025-07-30 16:18:59,068 - RockAutoTorScraper - DEBUG - extract_part_information_changed:815 - No comparison table found for part information
+2025-07-30 16:18:59,070 - RockAutoTorScraper - DEBUG - extract_oem_numbers:891 - No OEM numbers section found
+2025-07-30 16:18:59,071 - RockAutoTorScraper - DEBUG - extract_warranty_info:943 - Extracted warranty info: {'provider': ''}
+2025-07-30 16:18:59,072 - RockAutoTorScraper - DEBUG - extract_product_specifications:995 - No specifications table found
+2025-07-30 16:18:59,073 - RockAutoTorScraper - INFO - scrape_product:1074 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131 (took 18.64s)
+2025-07-30 16:18:59,074 - RockAutoTorScraper - INFO - scrape_multiple_urls:1199 - Waiting 3s before next request...
+2025-07-30 16:19:02,075 - RockAutoTorScraper - INFO - scrape_multiple_urls:1174 - Processing 2/2: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131
+2025-07-30 16:19:02,076 - RockAutoTorScraper - INFO - scrape_product:1030 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131
+2025-07-30 16:19:06,844 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:542 - Found manufacturer: ROCKAUTO
+2025-07-30 16:19:06,874 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:552 - Found part number: B1
+2025-07-30 16:19:06,900 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:562 - Found price: Choose Lining Below
+2025-07-30 16:19:06,907 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:574 - Error finding package: Message: Unable to locate element: .pack_size_box.no-text-select; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:19:06,927 - RockAutoTorScraper - DEBUG - get_stock_and_pricing_info:582 - Found total price: 
+2025-07-30 16:19:09,326 - RockAutoTorScraper - INFO - get_stock_and_pricing_info:652 - Extracted pricing info with 2 additional options
+2025-07-30 16:19:09,356 - RockAutoTorScraper - INFO - get_images:677 - Number of images found: 3
+2025-07-30 16:19:09,384 - RockAutoTorScraper - DEBUG - get_images:695 - First image: https://www.rockauto.com/info/999/B1L_9-27.jpg
+2025-07-30 16:19:10,638 - RockAutoTorScraper - DEBUG - get_images:710 - Image 2: https://www.rockauto.com/info/999/B1L-2_9-27.jpg
+2025-07-30 16:19:11,901 - RockAutoTorScraper - DEBUG - get_images:710 - Image 3: https://www.rockauto.com/info/999/B1U_9-27.jpg
+2025-07-30 16:19:11,902 - RockAutoTorScraper - INFO - get_images:719 - Extracted 3 images
+2025-07-30 16:19:11,903 - RockAutoTorScraper - DEBUG - extract_header:733 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'B1'}
+2025-07-30 16:19:11,904 - RockAutoTorScraper - DEBUG - extract_header_description:745 - Extracted header description: 12" Cuffed Beanie; Heather Charcoal...
+2025-07-30 16:19:11,905 - RockAutoTorScraper - DEBUG - extract_product_description:767 - Extracted product description: 370 characters
+2025-07-30 16:19:11,906 - RockAutoTorScraper - DEBUG - extract_comparison_chart:778 - No comparison chart table found
+2025-07-30 16:19:11,907 - RockAutoTorScraper - DEBUG - extract_part_information_changed:815 - No comparison table found for part information
+2025-07-30 16:19:11,909 - RockAutoTorScraper - DEBUG - extract_oem_numbers:910 - Extracted 2 OEM numbers
+2025-07-30 16:19:11,910 - RockAutoTorScraper - DEBUG - extract_warranty_info:943 - Extracted warranty info: {'provider': ''}
+2025-07-30 16:19:11,911 - RockAutoTorScraper - DEBUG - extract_product_specifications:995 - No specifications table found
+2025-07-30 16:19:11,911 - RockAutoTorScraper - INFO - scrape_product:1074 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131 (took 9.83s)
+2025-07-30 16:19:11,912 - RockAutoTorScraper - INFO - scrape_multiple_urls:1193 - Saving progress after 2 URLs...
+2025-07-30 16:19:11,916 - RockAutoTorScraper - INFO - save_results_to_file:1102 - Results saved to rockauto_products_tor_complete.json
+2025-07-30 16:19:11,918 - RockAutoTorScraper - INFO - scrape_multiple_urls:1195 - Progress saved! Processed: 2/2 URLs (Success: 2, Failed: 0)
+2025-07-30 16:19:11,920 - RockAutoTorScraper - INFO - save_results_to_file:1097 - Created backup: rockauto_products_tor_complete.json.backup_20250730_161911
+2025-07-30 16:19:11,922 - RockAutoTorScraper - INFO - save_results_to_file:1102 - Results saved to rockauto_products_tor_complete.json
+2025-07-30 16:19:11,923 - RockAutoTorScraper - INFO - scrape_multiple_urls:1210 - ============================================================
+2025-07-30 16:19:11,924 - RockAutoTorScraper - INFO - scrape_multiple_urls:1211 - SCRAPING COMPLETED
+2025-07-30 16:19:11,926 - RockAutoTorScraper - INFO - scrape_multiple_urls:1212 - Total URLs processed: 2
+2025-07-30 16:19:11,926 - RockAutoTorScraper - INFO - scrape_multiple_urls:1213 - Successful: 2
+2025-07-30 16:19:11,927 - RockAutoTorScraper - INFO - scrape_multiple_urls:1214 - Failed: 0
+2025-07-30 16:19:11,928 - RockAutoTorScraper - INFO - scrape_multiple_urls:1215 - Success rate: 100.0%
+2025-07-30 16:19:11,928 - RockAutoTorScraper - INFO - scrape_multiple_urls:1216 - ============================================================
+2025-07-30 16:19:15,283 - RockAutoTorScraper - INFO - stop_tor_browser:528 - Tor browser stopped
+2025-07-30 16:19:15,284 - RockAutoTorScraper - INFO - main:1339 - Last 5 Product Summaries:
+2025-07-30 16:19:15,285 - RockAutoTorScraper - INFO - main:1342 - -2. Brand: ROCKAUTO, Part: BLACKHAT | Price: SEK53.03 | Manufacturer: ROCKAUTO | Images: 2 available
+2025-07-30 16:19:15,285 - RockAutoTorScraper - INFO - main:1342 - -1. Brand: ROCKAUTO, Part: B1 | Price: Choose Lining Below | Manufacturer: ROCKAUTO | Images: 3 available

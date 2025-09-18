@@ -1,0 +1,344 @@
+{
+    "brand_name": "BONE (SHINN FU) - BO",
+    "brand_info": {
+        "name": "BONE (SHINN FU) - BO",
+        "url": "https://www.midstatetool.com/catalog/shop/BONE-SHINN-FU-BO/mfr-7D5?a=1",
+        "products": [
+            {
+                "title": "BO7031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo7031-mechanics-creeper-bone-dale-adams-ent/CLENC0161046cc7b61858?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            {
+                "title": "BO4031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo4031-mechanics-creeper-bone-dale-adams-ent/CLENCc7bee265ffe1c6fb?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            {
+                "title": "BO6031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo6031-mechanics-creeper-bone-dale-adams-ent/CLENC5e2ce2687f74e32e?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            {
+                "title": "BO6035-C-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo6035-c-bone-dale-adams-ent/CLENC8e6128e933543102f1531e414a51fb6d?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            {
+                "title": "BO2030-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo2030-bone-dale-adams-ent/CLENCc6bf0f3bb3318364?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            {
+                "title": "BO4033-HDWR-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo4033-hdwr-bone-dale-adams-ent/CLENC745f42bf153aa2d69a4cd35fd6fd4d8b?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-03T16:09:40.602843",
+    "total_products": 6,
+    "successful_scrapes": 6,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/bo7031-mechanics-creeper-bone-dale-adams-ent/CLENC0161046cc7b61858?ID=/BONE-SHINN-FU-BO/mfr-7D5",
+            "scraped_timestamp": "2025-09-03T16:09:41.034774",
+            "original_product_data": {
+                "title": "BO7031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo7031-mechanics-creeper-bone-dale-adams-ent/CLENC0161046cc7b61858?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            "product_name": "BO7031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+            "description_short": "CREEPER RED ROUGH RIDER",
+            "description_list": [
+                "Mechanics Creeper",
+                "Type Mechanics Creeper",
+                "Size 45.5 Inch Length x 25.5 Inch Width x 7.875 Inch Height",
+                "Wheel Size 5.275 Inch Diameter",
+                "Capacity 400 Pound",
+                "Ground Clearance 2.875 Inch",
+                "Application Military, Police and Other Government Agency"
+            ],
+            "features_benefits": [
+                "Rough Rider is made specifically to be used outdoors in less than ideal conditions including dirt, rough pavement and gravel with a firm substrate",
+                "Extremely popular with military, police and other government agencies",
+                "Wide wheels for rough terrain",
+                "Works in grass, dirt and some gravel",
+                "Made in USA"
+            ],
+            "upc": null,
+            "part_number": "7031",
+            "manufacturer_part_number": "7031",
+            "unspsc": "25191718",
+            "price": "Your Price:$381.75 / EA",
+            "availability": "Your Price:$381.75 / EAAvailability:9 ea",
+            "manufacturer": "INC",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_The%20Bone%20Creeper.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BO7031_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/ShinnFuCoofAmerica--BoneCreeper_7031_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "BO7031",
+                "Item Desc": "CREEPER RED ROUGH RIDER",
+                "MANUFACTURER LONG NAME": "Shinn Fu Company of America, Inc. (The Bone Creeper)",
+                "ADDITIONAL INFORMATION": "Size 45.5 Inch Length x 25.5 Inch Width x 7.875 Inch Height; Wheel Size 5.275 Inch Diameter; Capacity 400 Pound; Ground Clearance 2.875 Inch; Application Military, Police and Other Government Agency",
+                "MANUFACTURER PART NUMBER": "7031",
+                "Product Group Id": "BO00",
+                "Country of Origin": "US",
+                "Harmonization Code": "87168010",
+                "Bin Code": "GE091",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BONE/DALE ADAMS ENT"
+            },
+            "resources": [
+                {
+                    "title": "Catalog  Pages(s)",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/ShinnFuCoofAmerica--BoneCreeper_00001_1_CAT.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/ShinnFuCoofAmerica--BoneCreeper_00001_INST.pdf"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "20.000 Pound"
+            },
+            "breadcrumb": "ManufacturersBONE (SHINN FU) - BOBO7031-Mechanics Creeper-BONE/DALE ADAMS ENT"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bo4031-mechanics-creeper-bone-dale-adams-ent/CLENCc7bee265ffe1c6fb?ID=/BONE-SHINN-FU-BO/mfr-7D5",
+            "scraped_timestamp": "2025-09-03T16:09:42.955738",
+            "original_product_data": {
+                "title": "BO4031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo4031-mechanics-creeper-bone-dale-adams-ent/CLENCc7bee265ffe1c6fb?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            "product_name": "BO4031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+            "description_short": "\"CREEPER BONE-STER RED 3\"\" WHEEL DIAM\"",
+            "description_list": [
+                "Mechanics Creeper",
+                "Type Mechanics Creeper",
+                "Size 43 Inch Length x 24 Inch Width x 5.25 Inch Height",
+                "Wheel Size 3 Inch Diameter",
+                "Capacity 400 Pound",
+                "Ground Clearance 1.25 Inch"
+            ],
+            "features_benefits": [
+                "3 Inch Diameter wheels with gripping tires glide smoothly over shop floors",
+                "Mega strong and comfortable ergonomic design",
+                "Rolls over rough surfaces with ease",
+                "Won't tip you, dip you or pinch you",
+                "Made in USA"
+            ],
+            "upc": null,
+            "part_number": "4031",
+            "manufacturer_part_number": "4031",
+            "unspsc": "25191718",
+            "price": "Your Price:$170.08 / EA",
+            "availability": "Your Price:$170.08 / EAAvailability:3 ea",
+            "manufacturer": "INC",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_The%20Bone%20Creeper.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BO4031_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/ShinnFuCoofAmerica--BoneCreeper_4031_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "BO4031",
+                "Item Desc": "\"CREEPER BONE-STER RED 3\"\" WHEEL DIAM\"",
+                "MANUFACTURER LONG NAME": "Shinn Fu Company of America, Inc. (The Bone Creeper)",
+                "ADDITIONAL INFORMATION": "Size 43 Inch Length x 24 Inch Width x 5.25 Inch Height; Wheel Size 3 Inch Diameter; Capacity 400 Pound; Ground Clearance 1.25 Inch",
+                "MANUFACTURER PART NUMBER": "4031",
+                "Product Group Id": "BO00",
+                "Country of Origin": "US",
+                "Harmonization Code": "87168010",
+                "Bin Code": "GE034",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BONE/DALE ADAMS ENT"
+            },
+            "resources": [
+                {
+                    "title": "Catalog  Pages(s)",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/ShinnFuCoofAmerica--BoneCreeper_00001_1_CAT.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/ShinnFuCoofAmerica--BoneCreeper_00001_INST.pdf"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "13.000 Pound"
+            },
+            "breadcrumb": "ManufacturersBONE (SHINN FU) - BOBO4031-Mechanics Creeper-BONE/DALE ADAMS ENT"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bo6031-mechanics-creeper-bone-dale-adams-ent/CLENC5e2ce2687f74e32e?ID=/BONE-SHINN-FU-BO/mfr-7D5",
+            "scraped_timestamp": "2025-09-03T16:09:44.882632",
+            "original_product_data": {
+                "title": "BO6031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo6031-mechanics-creeper-bone-dale-adams-ent/CLENC5e2ce2687f74e32e?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            "product_name": "BO6031-Mechanics Creeper-BONE/DALE ADAMS ENT",
+            "description_short": "CREEPER PROFESSIONAL RED BONE",
+            "description_list": [
+                "Mechanics Creeper",
+                "Type Mechanics Creeper",
+                "Size 45.5 Inch Length x 25.5 Inch Width x 7.875 Inch Height",
+                "Wheel Size 5.125 Inch Diameter",
+                "Capacity 300 Pound",
+                "Ground Clearance 1.75 Inch"
+            ],
+            "features_benefits": [
+                "Large 5 Inch diameter wheels will roll over most anything in a shop",
+                "Sturdy platform won't dip or tip",
+                "Comfortable ergonomic design",
+                "Lowest creeper on the market",
+                "Made in USA"
+            ],
+            "upc": null,
+            "part_number": "6031",
+            "manufacturer_part_number": "6031",
+            "unspsc": "25191718",
+            "price": "Your Price:$386.07 / EA",
+            "availability": "Your Price:$386.07 / EAAvailability:17 ea",
+            "manufacturer": "INC",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_The%20Bone%20Creeper.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BO6031_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/ShinnFuCoofAmerica--BoneCreeper_6031_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "BO6031",
+                "Item Desc": "CREEPER PROFESSIONAL RED BONE",
+                "MANUFACTURER LONG NAME": "Shinn Fu Company of America, Inc. (The Bone Creeper)",
+                "ADDITIONAL INFORMATION": "Size 45.5 Inch Length x 25.5 Inch Width x 7.875 Inch Height; Wheel Size 5.125 Inch Diameter; Capacity 300 Pound; Ground Clearance 1.75 Inch",
+                "MANUFACTURER PART NUMBER": "6031",
+                "Product Group Id": "BO00",
+                "Country of Origin": "US",
+                "Harmonization Code": "87168010",
+                "Bin Code": "GE142",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BONE/DALE ADAMS ENT"
+            },
+            "resources": [
+                {
+                    "title": "Catalog  Pages(s)",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/ShinnFuCoofAmerica--BoneCreeper_00001_1_CAT.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/ShinnFuCoofAmerica--BoneCreeper_00001_INST.pdf"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "18.000 Pound"
+            },
+            "breadcrumb": "ManufacturersBONE (SHINN FU) - BOBO6031-Mechanics Creeper-BONE/DALE ADAMS ENT"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bo6035-c-bone-dale-adams-ent/CLENC8e6128e933543102f1531e414a51fb6d?ID=/BONE-SHINN-FU-BO/mfr-7D5",
+            "scraped_timestamp": "2025-09-03T16:09:46.823571",
+            "original_product_data": {
+                "title": "BO6035-C-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo6035-c-bone-dale-adams-ent/CLENC8e6128e933543102f1531e414a51fb6d?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            "product_name": "BO6035-C-BONE/DALE ADAMS ENT",
+            "description_short": "HARDWARE KIT F/BONE CREEPERSQ",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$26.14 / KIT",
+            "availability": "Your Price:$26.14 / KITAvailability:3 KIT",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BO6035-C",
+                "Item Desc": "HARDWARE KIT F/BONE CREEPERSQ",
+                "Product Group Id": "BO00",
+                "Bin Code": "BA227",
+                "Default Selling Unit": "KIT",
+                "Product Group Desc": "BONE/DALE ADAMS ENT"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBONE (SHINN FU) - BOBO6035-C-BONE/DALE ADAMS ENT"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bo2030-bone-dale-adams-ent/CLENCc6bf0f3bb3318364?ID=/BONE-SHINN-FU-BO/mfr-7D5",
+            "scraped_timestamp": "2025-09-03T16:09:48.731152",
+            "original_product_data": {
+                "title": "BO2030-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo2030-bone-dale-adams-ent/CLENCc6bf0f3bb3318364?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            "product_name": "BO2030-BONE/DALE ADAMS ENT",
+            "description_short": "BASE ASSEMBLY F/5131",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$124.48 / EA",
+            "availability": "Your Price:$124.48 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BO2030",
+                "Item Desc": "BASE ASSEMBLY F/5131",
+                "Product Group Id": "BO00",
+                "Bin Code": "GD012",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BONE/DALE ADAMS ENT"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBONE (SHINN FU) - BOBO2030-BONE/DALE ADAMS ENT"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bo4033-hdwr-bone-dale-adams-ent/CLENC745f42bf153aa2d69a4cd35fd6fd4d8b?ID=/BONE-SHINN-FU-BO/mfr-7D5",
+            "scraped_timestamp": "2025-09-03T16:09:50.657176",
+            "original_product_data": {
+                "title": "BO4033-HDWR-BONE/DALE ADAMS ENT",
+                "url": "https://www.midstatetool.com/buy/product/bo4033-hdwr-bone-dale-adams-ent/CLENC745f42bf153aa2d69a4cd35fd6fd4d8b?ID=/BONE-SHINN-FU-BO/mfr-7D5"
+            },
+            "product_name": "BO4033-HDWR-BONE/DALE ADAMS ENT",
+            "description_short": "\"BOLTS 4\"\" F/4031 MODEL\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$3.45 / EA",
+            "availability": "Your Price:$3.45 / EAAvailability:2 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BO4033-HDWR",
+                "Item Desc": "\"BOLTS 4\"\" F/4031 MODEL\"",
+                "Product Group Id": "BO00",
+                "Bin Code": "GE052",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BONE/DALE ADAMS ENT"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBONE (SHINN FU) - BOBO4033-HDWR-BONE/DALE ADAMS ENT"
+        }
+    ],
+    "failed_urls": []
+}

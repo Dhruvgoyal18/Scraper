@@ -1,0 +1,1352 @@
+Type,Supplier,Location,Country,Role,Place,Latitude,Longitude
+Supplier,Spirit AeroSystems,"Wichita, KS",USA,Fuselage sections,"Spirit AeroSystems, Wichita, KS, USA",37.6922361,-97.3375448
+Supplier,Ducommun Inc.,"Carson, CA",USA,Structural & electronic components,"Ducommun Inc., Carson, CA, USA",33.8322043,-118.2517547
+Supplier,Universal Alloy,"Canton, GA",USA,Aerospace alloys,"Universal Alloy, Canton, GA, USA",34.2367621,-84.4907621
+Supplier,TW Metals,"Woodinville, WA",USA,Aerospace materials,"TW Metals, Woodinville, WA, USA",47.7545827,-122.1588902
+Supplier,Ball Aerospace,"Westminster, CO",USA,Avionics systems,"Ball Aerospace, Westminster, CO, USA",39.8366528,-105.0372046
+Supplier,Michelin Aircraft Tires,"Norwood, NC",USA,Aircraft tires,"Michelin Aircraft Tires, Norwood, NC, USA",35.2195898,-80.1189477
+Supplier,Onamac Industries,"Everett, WA",USA,Aftermarket parts,"Onamac Industries, Everett, WA, USA",47.9793437,-122.2127011
+Supplier,RB Enterprises,"Mukilteo, WA",USA,Non-production components,"RB Enterprises, Mukilteo, WA, USA",47.9474034,-122.3036992
+Supplier,Aerospace Dynamics Intl.,"Santa Clarita, CA",USA,Defense structures,"Aerospace Dynamics Intl., Santa Clarita, CA, USA",34.4127963,-118.5538088
+Supplier,Harper Engineering,"Renton, WA",USA,Metal aerospace panels,"Harper Engineering, Renton, WA, USA",47.4799078,-122.2034496
+Supplier,Exotic Metals Forming,"Kent, WA",USA,Propulsion system parts,"Exotic Metals Forming, Kent, WA, USA",47.3826903,-122.2270272
+Supplier,Frontier Electronic Systems,"Stillwater, OK",USA,Avionics equipment,"Frontier Electronic Systems, Stillwater, OK, USA",36.1156306,-97.0585717
+Supplier,All Points Logistics,"Huntsville, AL",USA,Aerospace logistics,"All Points Logistics, Huntsville, AL, USA",34.729847,-86.5859011
+Supplier,Integral Products Inc.,"Harbor City, CA",USA,Hyd/elect components,"Integral Products Inc., Harbor City, CA, USA",33.7911012,-118.3012604
+Supplier,GM Nameplate,"Seattle, WA",USA,Aircraft interiors,"GM Nameplate, Seattle, WA, USA",47.6038321,-122.330062
+Supplier,Kaman Engineering,"Everett, WA",USA,Engineering services,"Kaman Engineering, Everett, WA, USA",47.9793437,-122.2127011
+Supplier,Victory Solutions,"Huntsville, AL",USA,Support services,"Victory Solutions, Huntsville, AL, USA",34.729847,-86.5859011
+Supplier,Goodyear Tire & Rubber,"Danville, VA",USA,Hyd/mech components,"Goodyear Tire & Rubber, Danville, VA, USA",36.5879877,-79.3916713
+Supplier,TEAGUE,"Seattle, WA",USA,Interior design,"TEAGUE, Seattle, WA, USA",47.6038321,-122.330062
+Supplier,Folsom Tool Corp.,"Aston, PA",USA,Machining subcontractor,"Folsom Tool Corp., Aston, PA, USA",52.5169791,-1.9015995
+Supplier,NextGen Aeronautics,"Torrance, CA",USA,Aerospace manufacturing,"NextGen Aeronautics, Torrance, CA, USA",33.8371392,-118.3413606
+Supplier,LMI Aerospace,"St. Charles, MO",USA,Risk-share parts,"LMI Aerospace, St. Charles, MO, USA",38.7877791,-90.6747372
+Supplier,Quality Tech Mfg,"Ontario, CA",USA,Manufacturing partner,"Quality Tech Mfg, Ontario, CA, USA",50.000678,-86.000977
+Supplier,Petersen Inc.,"Ogden, UT",USA,Industrial components,"Petersen Inc., Ogden, UT, USA",41.2230048,-111.9738429
+Supplier,AMI Metals,"Brentwood, TN",USA,Raw materials,"AMI Metals, Brentwood, TN, USA",36.0325687,-86.7825235
+Supplier,Fort Walton Machining,"Fort Walton Beach, FL",USA,Precision machining,"Fort Walton Machining, Fort Walton Beach, FL, USA",30.4057552,-86.618842
+Supplier,Nucsafe Inc.,"Oak Ridge, TN",USA,Small diverse supplier,"Nucsafe Inc., Oak Ridge, TN, USA",36.0103562,-84.2696449
+Supplier,PECO Inc.,"Portland, OR",USA,Interior parts,"PECO Inc., Portland, OR, USA",45.5202471,-122.674194
+Supplier,AZX Intl Corp.,"Huntington Beach, CA",USA,Aerospace support,"AZX Intl Corp., Huntington Beach, CA, USA",33.6783336,-118.000016
+Supplier,Orion Industries,"Auburn, WA",USA,Community support,"Orion Industries, Auburn, WA, USA",47.3075369,-122.2301808
+Supplier,Watson Furniture Group,"Poulsbo, WA",USA,Interior components,"Watson Furniture Group, Poulsbo, WA, USA",47.7391366,-122.63928
+Supplier,GE Aviation,"Evendale, OH",USA,Jet engines,"GE Aviation, Evendale, OH, USA",39.2561691,-84.417997
+Supplier,Janicki Industries,"Sedro-Woolley, WA",USA,Tooling & composites,"Janicki Industries, Sedro-Woolley, WA, USA",48.504994,-122.235109
+Supplier,"Airgas USA, LLC","Radnor, PA",USA,Industrial gases,"Airgas USA, LLC, Radnor, PA, USA",40.0448619,-75.3594728
+Supplier,Hoffman Construction Co.,"Seattle, WA",USA,Facilities & safety,"Hoffman Construction Co., Seattle, WA, USA",47.6038321,-122.330062
+Supplier,EnCore Group,"Huntington Beach, CA",USA,Production & design,"EnCore Group, Huntington Beach, CA, USA",33.6783336,-118.000016
+Supplier,American Semiconductor,"Boise, ID",USA,Advanced materials,"American Semiconductor, Boise, ID, USA",43.6166163,-116.200886
+Supplier,AT&T,"Dallas, TX",USA,IT & network support,"AT&T, Dallas, TX, USA",32.7762719,-96.7968559
+Supplier,GMN Aerospace,"Seattle, WA",USA,Aircraft placards,"GMN Aerospace, Seattle, WA, USA",47.6038321,-122.330062
+Supplier,Nabtesco Aerospace,"Everett, WA",USA,Actuation systems,"Nabtesco Aerospace, Everett, WA, USA",47.9793437,-122.2127011
+Supplier,Toray Composites,"Tacoma, WA",USA,Composite materials,"Toray Composites, Tacoma, WA, USA",47.2455013,-122.438329
+Supplier,Dell Technologies,"Round Rock, TX",USA,IT infrastructure,"Dell Technologies, Round Rock, TX, USA",30.5085915,-97.6788056
+Supplier,ValStream,"Dallas, TX",USA,Supply chain optimization,"ValStream, Dallas, TX, USA",32.7762719,-96.7968559
+Supplier,East/West Industries,"Ronkonkoma, NY",USA,Crew safety equipment,"East/West Industries, Ronkonkoma, NY, USA",40.8075225,-73.1359924
+Supplier,C.E. Machine Co.,"Wichita, KS",USA,Machined components,"C.E. Machine Co., Wichita, KS, USA",37.6922361,-97.3375448
+Supplier,DIGIPen Institute Tech,"Redmond, WA",USA,Simulation & training,"DIGIPen Institute Tech, Redmond, WA, USA",47.6694141,-122.1238767
+Supplier,Edison Energy,"Irvine, CA",USA,Sustainability partner,"Edison Energy, Irvine, CA, USA",33.6856969,-117.825981
+Supplier,Cytec (Solvay Group),"Havre de Grace, MD",USA,Materials & supply chain,"Cytec (Solvay Group), Havre de Grace, MD, USA",39.548827,-76.0898259
+Supplier,RBC Bearings,"Oxford, CT",USA,Bearings and motion control,"RBC Bearings, Oxford, CT, USA",41.4351795,-73.1172769
+Supplier,GXO Logistics,"Greenwich, CT",USA,Logistics & distribution,"GXO Logistics, Greenwich, CT, USA",41.0264862,-73.6284598
+Supplier,GeoControl Systems,"Houston, TX",USA,Mechanical systems,"GeoControl Systems, Houston, TX, USA",29.7589382,-95.3676974
+Supplier,Delaware Resource Group,"Oklahoma City, OK",USA,Training systems,"Delaware Resource Group, Oklahoma City, OK, USA",35.4729886,-97.5170536
+Supplier,Killdeer Mfg.,"Killdeer, ND",USA,Commercial components,"Killdeer Mfg., Killdeer, ND, USA",47.371987,-102.754122
+Supplier,Woodland Trade Co.,"Tacoma, WA",USA,Production equipment,"Woodland Trade Co., Tacoma, WA, USA",47.2455013,-122.438329
+Supplier,nLogic,"Huntsville, AL",USA,Engineering services,"nLogic, Huntsville, AL, USA",34.729847,-86.5859011
+Supplier,Lepton Global Solutions,"Vienna, VA",USA,Communication systems,"Lepton Global Solutions, Vienna, VA, USA",38.9013729,-77.2651762
+Supplier,PCC Structurals,"Clackamas, OR",USA,Castings,"PCC Structurals, Clackamas, OR, USA",45.1608821,-122.2305038
+Supplier,Timken Aerospace,"Keene, NH",USA,Bearings & power transmission,"Timken Aerospace, Keene, NH, USA",42.933597,-72.2784264
+Supplier,Chromalloy,"Palm Beach Gardens, FL",USA,Turbine components,"Chromalloy, Palm Beach Gardens, FL, USA",26.8233946,-80.1386547
+Supplier,Moog Inc.,"East Aurora, NY",USA,Flight control systems,"Moog Inc., East Aurora, NY, USA",42.7689141,-78.6177611
+Supplier,UTC Aerospace Systems,"Charlotte, NC",USA,Aircraft systems,"UTC Aerospace Systems, Charlotte, NC, USA",35.2272086,-80.8430827
+Supplier,GKN Aerospace,"Cromwell, CT",USA,Structures & engine components,"GKN Aerospace, Cromwell, CT, USA",41.5949942,-72.6455665
+Supplier,Hexcel Corporation,"Stamford, CT",USA,Composites,"Hexcel Corporation, Stamford, CT, USA",41.0534302,-73.5387341
+Supplier,Nordam,"Tulsa, OK",USA,Interiors & transparencies,"Nordam, Tulsa, OK, USA",36.1563122,-95.9927516
+Supplier,Rexnord Aerospace,"Downers Grove, IL",USA,Bearings & seals,"Rexnord Aerospace, Downers Grove, IL, USA",41.7936822,-88.0102281
+Supplier,Rantec Power Systems,"Los Osos, CA",USA,Power supplies,"Rantec Power Systems, Los Osos, CA, USA",35.3107214,-120.832348
+Supplier,ATI Specialty Materials,"Pittsburgh, PA",USA,Specialty alloys,"ATI Specialty Materials, Pittsburgh, PA, USA",40.4416941,-79.9900861
+Supplier,Alcoa Fastening Systems,"Torrance, CA",USA,Fasteners,"Alcoa Fastening Systems, Torrance, CA, USA",33.8371392,-118.3413606
+Supplier,Metron Aviation,"Herndon, VA",USA,Air traffic systems,"Metron Aviation, Herndon, VA, USA",38.9695316,-77.3859479
+Supplier,Advanced Integration Technology,"Plano, TX",USA,Automation systems,"Advanced Integration Technology, Plano, TX, USA",33.0136764,-96.6925096
+Supplier,Senior Aerospace,"Burbank, CA",USA,Structures & systems,"Senior Aerospace, Burbank, CA, USA",34.1812089,-118.307201
+Supplier,Magellan Aerospace,"Tulsa, OK",USA,Aerospace structures,"Magellan Aerospace, Tulsa, OK, USA",36.1563122,-95.9927516
+Supplier,Radiall USA,"Tempe, AZ",USA,Electronic connectors,"Radiall USA, Tempe, AZ, USA",33.4255117,-111.940016
+Supplier,Carlisle Interconnect,"St. Augustine, FL",USA,Wiring & systems,"Carlisle Interconnect, St. Augustine, FL, USA",29.8946952,-81.3145395
+Supplier,Boeing Canada Winnipeg,"Winnipeg, MB",Cannada,Composite manufacturing,"Boeing Canada Winnipeg, Winnipeg, MB, Cannada",49.8955367,-97.1384584
+Supplier,Arnprior Aerospace,"Arnprior, ON",Cannada,Structural assemblies,"Arnprior Aerospace, Arnprior, ON, Cannada",45.433515,-76.3543692
+Supplier,ComDev,"Cambridge, ON",Cannada,Satellite components,"ComDev, Cambridge, ON, Cannada",43.3600536,-80.3123023
+Supplier,EMS Technologies (Honeywell),"Ottawa, ON",Cannada,Electronics and space systems,"EMS Technologies (Honeywell), Ottawa, ON, Cannada",45.4208777,-75.6901106
+Supplier,Fellfab,"Hamilton, ON",Cannada,Aircraft interiors,"Fellfab, Hamilton, ON, Cannada",43.2560802,-79.8728583
+Supplier,Goodrich Subcontractors,"Various, ON",Cannada,Aircraft components,"Goodrich Subcontractors, Various, ON, Cannada",52.5794559,1.7279062
+Supplier,Acroturn,"Concord, ON",Cannada,Machining,"Acroturn, Concord, ON, Cannada",43.8003622,-79.4993876
+Supplier,Aerospace Precision Metals,"Mississauga, ON",Cannada,Precision parts,"Aerospace Precision Metals, Mississauga, ON, Cannada",43.5896231,-79.6443879
+Supplier,ASA Alloys,"Mississauga, ON",Cannada,Aerospace-grade metals,"ASA Alloys, Mississauga, ON, Cannada",43.5896231,-79.6443879
+Supplier,Brampton Processing,"Brampton, ON",Cannada,Metal processing,"Brampton Processing, Brampton, ON, Cannada",43.685832,-79.7599366
+Supplier,Cametoid,"Lachine, QC",Cannada,Surface treatments,"Cametoid, Lachine, QC, Cannada",45.435114,-73.6837987
+Supplier,Cantwell Cullen,"Burlington, ON",Cannada,Electrical cables,"Cantwell Cullen, Burlington, ON, Cannada",43.3248924,-79.7966835
+Supplier,CFN Precision Machining,"Concord, ON",Cannada,Machined components,"CFN Precision Machining, Concord, ON, Cannada",43.8003622,-79.4993876
+Supplier,Eagletronic Industries,"Mississauga, ON",Cannada,Electronic assemblies,"Eagletronic Industries, Mississauga, ON, Cannada",43.5896231,-79.6443879
+Supplier,Interfast,"Toronto, ON",Cannada,Fasteners and hardware,"Interfast, Toronto, ON, Cannada",43.6534817,-79.3839347
+Supplier,Metalstat,"Montreal, QC",Cannada,Metal alloys,"Metalstat, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Sigco,"Dollard-des-Ormeaux, QC",Cannada,Engineering components,"Sigco, Dollard-des-Ormeaux, QC, Cannada",45.48423,-73.8064547
+Supplier,Strite,"Cambridge, ON",Cannada,Precision machining,"Strite, Cambridge, ON, Cannada",43.3600536,-80.3123023
+Supplier,Vac Aero,"Oakville, ON",Cannada,Vacuum heat treating,"Vac Aero, Oakville, ON, Cannada",43.447436,-79.666672
+Supplier,Bombardier Aerospace,"Montreal, QC",Cannada,Aircraft manufacturing,"Bombardier Aerospace, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,CAE Inc.,"Montreal, QC",Cannada,Flight simulators and training,"CAE Inc., Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Eedo,"Montreal, QC",Cannada,Aerospace systems,"Eedo, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Heliplex Springs,"Montreal, QC",Cannada,Springs and mechanical parts,"Heliplex Springs, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Hochelaga Aerospace,"Montreal, QC",Cannada,Machining,"Hochelaga Aerospace, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Optimus Ltd,"Montreal, QC",Cannada,Engineering services,"Optimus Ltd, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,SIDO Ltd,"Montreal, QC",Cannada,Component manufacturing,"SIDO Ltd, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,McGill University,"Montreal, QC",Cannada,Aerospace R&D,"McGill University, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Howmet Castings,"Laval, QC",Cannada,Aerospace castings,"Howmet Castings, Laval, QC, Cannada",45.5571125,-73.7211779
+Supplier,Aeromecachrome,"Granby, QC",Cannada,Aerospace parts,"Aeromecachrome, Granby, QC, Cannada",45.3990409,-72.721834
+Supplier,Héroux-Devtek,"Longueuil, QC",Cannada,Landing gear systems,"Héroux-Devtek, Longueuil, QC, Cannada",45.521906,-73.4644578
+Supplier,Héroux-Devtek,"Saint-Hubert, QC",Cannada,Landing gear testing,"Héroux-Devtek, Saint-Hubert, QC, Cannada",45.5042755,-73.4216976
+Supplier,Héroux-Devtek,"Montreal, QC",Cannada,Machining and assembly,"Héroux-Devtek, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Safran Landing Systems,"Ajax, ON",Cannada,Landing gear manufacturing,"Safran Landing Systems, Ajax, ON, Cannada",43.8505287,-79.0208814
+Supplier,Safran Landing Systems,"Montreal, QC",Cannada,Landing gear manufacturing,"Safran Landing Systems, Montreal, QC, Cannada",45.5031824,-73.5698065
+Supplier,Bristol Aerospace (Magellan),"Winnipeg, MB",Cannada,Composite components,"Bristol Aerospace (Magellan), Winnipeg, MB, Cannada",49.8955367,-97.1384584
+Supplier,Fleet Canada,"Fort Erie, ON",Cannada,Aerospace structures,"Fleet Canada, Fort Erie, ON, Cannada",42.91308,-78.918611
+Supplier,Magellan Aerospace,"Mississauga, ON",Cannada,Aeroengines and structures,"Magellan Aerospace, Mississauga, ON, Cannada",43.5896231,-79.6443879
+Supplier,KF Aerospace,"Kelowna, BC",Cannada,MRO and training,"KF Aerospace, Kelowna, BC, Cannada",49.8879177,-119.495902
+Supplier,KF Aerospace,"Hamilton, ON",Cannada,MRO and training,"KF Aerospace, Hamilton, ON, Cannada",43.2560802,-79.8728583
+Supplier,KF Aerospace,"Portage La Prairie, MB",Cannada,Training services,"KF Aerospace, Portage La Prairie, MB, Cannada",49.972422,-98.289185
+Supplier,KF Aerospace,"Ottawa, ON",Cannada,Aerospace support,"KF Aerospace, Ottawa, ON, Cannada",45.4208777,-75.6901106
+Supplier,ST Engineering Aerospace,Singapore,Singapore,Aircraft MRO,"ST Engineering Aerospace, Singapore, Singapore",1.357107,103.8194992
+Supplier,Collins Aerospace Singapore,Singapore,Singapore,Interiors and avionics,"Collins Aerospace Singapore, Singapore, Singapore",1.357107,103.8194992
+Supplier,SIA Engineering,Singapore,Singapore,Aircraft maintenance,"SIA Engineering, Singapore, Singapore",1.357107,103.8194992
+Supplier,Singapore Aero Engine Services (SAESL),Singapore,Singapore,Engine overhaul,"Singapore Aero Engine Services (SAESL), Singapore, Singapore",1.357107,103.8194992
+Supplier,Pratt & Whitney Singapore,Singapore,Singapore,Engine components,"Pratt & Whitney Singapore, Singapore, Singapore",1.357107,103.8194992
+Supplier,Spirit AeroSystems Malaysia,Subang,Malaysia,Wing leading edges,"Spirit AeroSystems Malaysia, Subang, Malaysia",-6.4983888,107.739546
+Supplier,UPECA Aerotech,Selangor,Malaysia,Machined structural parts,"UPECA Aerotech, Selangor, Malaysia",3.2083304,101.304146
+Supplier,CTR Manufacturing,Shah Alam,Malaysia,Aircraft panels,"CTR Manufacturing, Shah Alam, Malaysia",3.0739429,101.5185278
+Supplier,Composite Technology Research Malaysia (CTRM),Melaka,Malaysia,Composite manufacturing,"Composite Technology Research Malaysia (CTRM), Melaka, Malaysia",2.3293744,102.2880962
+Supplier,SAM Engineering,Penang,Malaysia,Precision aerospace machining,"SAM Engineering, Penang, Malaysia",5.4065013,100.2559077
+Supplier,Senior Aerospace BWT Thailand,Bangkok,Thailand,Environmental control systems,"Senior Aerospace BWT Thailand, Bangkok, Thailand",13.7524938,100.4935089
+Supplier,Driessen Aerospace,Chonburi,Thailand,Galleys and interiors,"Driessen Aerospace, Chonburi, Thailand",13.1857117,101.1210777
+Supplier,Chromalloy Thailand,Chonburi,Thailand,Turbine blades and MRO,"Chromalloy Thailand, Chonburi, Thailand",13.1857117,101.1210777
+Supplier,Indonesian Aerospace (PTDI),Bandung,Indonesia,Aerostructures and aircraft,"Indonesian Aerospace (PTDI), Bandung, Indonesia",-6.9218457,107.6070833
+Supplier,Moog Controls Corp,Baguio,Philippines,Flight control systems,"Moog Controls Corp, Baguio, Philippines",16.4119905,120.5933719
+Supplier,Collins Aerospace Philippines,Paranaque,Philippines,Avionics subassemblies,"Collins Aerospace Philippines, Paranaque, Philippines",14.5008116,120.9915327
+Supplier,IMI (Integrated Micro-Electronics),Laguna,Philippines,Electronics and circuit boards,"IMI (Integrated Micro-Electronics), Laguna, Philippines",14.1696476,121.3336526
+Supplier,MHI Aerospace Vietnam,Hanoi,Vietnam,Aircraft doors and structures,"MHI Aerospace Vietnam, Hanoi, Vietnam",21.0283334,105.854041
+Supplier,Nikkiso Vietnam,Ho Chi Minh City,Vietnam,Composite and hydraulic systems,"Nikkiso Vietnam, Ho Chi Minh City, Vietnam",10.7763897,106.7011391
+Supplier,FAS Aerospace,Dhaka,Bangladesh,Machined parts,"FAS Aerospace, Dhaka, Bangladesh",23.7643863,90.3890144
+Supplier,AIDC (Aerospace Industrial Dev Corp),Taichung,Taiwan,Aircraft structures,"AIDC (Aerospace Industrial Dev Corp), Taichung, Taiwan",24.163162,120.6478282
+Supplier,Chung-Shan Institute,Taoyuan,Taiwan,Avionics R&D,"Chung-Shan Institute, Taoyuan, Taiwan",24.9929995,121.3010003
+Supplier,African Center of Manufacturing Excellence (ACME),Casablanca,Morocco,Global supplier collaboration center,"African Center of Manufacturing Excellence (ACME), Casablanca, Morocco",33.5945144,-7.6200284
+Supplier,Morocco Aerospace Plants,Casablanca,Morocco,Aerostructures & MRO cluster (130+ units),"Morocco Aerospace Plants, Casablanca, Morocco",33.5945144,-7.6200284
+Supplier,Safran MRO Plant,Casablanca,Morocco,Engine repair & overhaul,"Safran MRO Plant, Casablanca, Morocco",33.5945144,-7.6200284
+Supplier,Geven-SkyTecno & Ethiopian Airlines JV,Addis Ababa,Ethiopia,Wire harness & insulation blankets,"Geven-SkyTecno & Ethiopian Airlines JV, Addis Ababa, Ethiopia",9.0358287,38.7524127
+Supplier,Ethiopian MRO Services,Addis Ababa,Ethiopia,Wire harness and insulation blanket production,"Ethiopian MRO Services, Addis Ababa, Ethiopia",9.0358287,38.7524127
+Supplier,Ethiopian P2F Program,Addis Ababa,Ethiopia,767 conversion line (passenger to freighter),"Ethiopian P2F Program, Addis Ababa, Ethiopia",9.0358287,38.7524127
+Supplier,Aerosud–Ethiopia JV Plant,Addis Ababa,Ethiopia,Proposed parts manufacturing site,"Aerosud–Ethiopia JV Plant, Addis Ababa, Ethiopia",9.0358287,38.7524127
+Supplier,Aircraft Maintenance & Engineering Corp (AMACO),Cairo,Egypt,MRO & training (proposed),"Aircraft Maintenance & Engineering Corp (AMACO), Cairo, Egypt",30.0443879,31.2357257
+Supplier,Boeing Field Office,Addis Ababa,Ethiopia,Field service support,"Boeing Field Office, Addis Ababa, Ethiopia",9.0358287,38.7524127
+Supplier,Boeing Field Office,Algiers,Algeria,Field service support,"Boeing Field Office, Algiers, Algeria",36.7729333,3.0588445
+Supplier,Boeing Field Office,Nairobi,Kenya,Field service support,"Boeing Field Office, Nairobi, Kenya",-1.2832533,36.8172449
+Supplier,Boeing Field Office,Accra,Ghana,Field service support,"Boeing Field Office, Accra, Ghana",5.5571096,-0.2012376
+Supplier,Sonaca Group,Gosselies,Belgium,Leading edges and fuselage structures,"Sonaca Group, Gosselies, Belgium",50.4653846,4.4301757
+Supplier,Sabca,Brussels,Belgium,Aerospace integration and support,"Sabca, Brussels, Belgium",50.8465573,4.351697
+Supplier,RUAG,Emmen,Switzerland,Aircraft systems and maintenance,"RUAG, Emmen, Switzerland",52.7528662,6.9525135
+Supplier,Saab AB,Linköping,Sweden,Avionics and structural parts,"Saab AB, Linköping, Sweden",58.4098135,15.6245252
+Supplier,Terma A/S,Lystrup,Denmark,Aircraft structures and electronics,"Terma A/S, Lystrup, Denmark",56.2363205,10.238378
+Supplier,Kongsberg Gruppen,Kongsberg,Norway,Missile and aerospace subsystems,"Kongsberg Gruppen, Kongsberg, Norway",59.59455,9.6708601
+Supplier,Patria Aviation,Halli,Finland,Military aerospace maintenance,"Patria Aviation, Halli, Finland",61.8613065,24.8283904
+Supplier,FACC,Ried im Innkreis,Austria,Composite structures for Boeing 787,"FACC, Ried im Innkreis, Austria",48.2085868,13.48839
+Supplier,Diamond Aircraft,Wiener Neustadt,Austria,Aircraft R&D and light aircraft parts,"Diamond Aircraft, Wiener Neustadt, Austria",47.8131847,16.2441166
+Supplier,Aero Inspection Intl,Shannon,Ireland,Aircraft inspections and maintenance,"Aero Inspection Intl, Shannon, Ireland",37.1498052,-91.4328245
+Supplier,Shannon Aerospace,Shannon,Ireland,Component MRO and repair,"Shannon Aerospace, Shannon, Ireland",37.1498052,-91.4328245
+Supplier,WZL-2,Bydgoszcz,Poland,Military aircraft maintenance,"WZL-2, Bydgoszcz, Poland",53.1297127,18.0294488
+Supplier,PZL Mielec,Mielec,Poland,Aircraft structures and systems,"PZL Mielec, Mielec, Poland",50.2895407,21.4229453
+Supplier,Avio Polska,Bielsko-Biala,Poland,Engine components,"Avio Polska, Bielsko-Biala, Poland",49.822118,19.0448936
+Supplier,Aero Vodochody,Prague,Czech Republic,Jet trainer and military components,"Aero Vodochody, Prague, Czech Republic",50.0874654,14.4212535
+Supplier,Diehl Aviation Hungary,Nyírbátor,Hungary,Interior parts and composite production,"Diehl Aviation Hungary, Nyírbátor, Hungary",47.839511,22.1322309
+Supplier,Aerostar S.A.,Bacau,Romania,MRO and parts manufacturing,"Aerostar S.A., Bacau, Romania",46.4228703,26.7163991
+Supplier,Romaero,Bucharest,Romania,Structural assemblies,"Romaero, Bucharest, Romania",44.4361414,26.1027202
+Supplier,OGMA,Alverca,Portugal,Aircraft maintenance and components,"OGMA, Alverca, Portugal",38.8904877,-9.033474
+Supplier,Embraer Portugal,Évora,Portugal,Wing and empennage parts,"Embraer Portugal, Évora, Portugal",38.5707742,-7.9092808
+Supplier,GE Aviation Czech,Prague,Czech Republic,Engine manufacturing,"GE Aviation Czech, Prague, Czech Republic",50.0874654,14.4212535
+Supplier,Airbus Helicopters Romania,Brasov,Romania,Helicopter fuselage manufacturing,"Airbus Helicopters Romania, Brasov, Romania",45.6525105,25.6105654
+Supplier,Fokker Romania,Ghimbav,Romania,Aerospace subassemblies,"Fokker Romania, Ghimbav, Romania",45.6634951,25.5066416
+Supplier,Liebherr Aerospace Lindenberg,Lindenberg,Germany,Flight control systems,"Liebherr Aerospace Lindenberg, Lindenberg, Germany",53.7651998,13.0225848
+Supplier,Zodiac Seats UK,Cwmbran,United Kingdom,Aircraft seating,"Zodiac Seats UK, Cwmbran, United Kingdom",51.6536438,-3.0208217
+Supplier,UTC Aerospace,Banbury,United Kingdom,Aerospace systems,"UTC Aerospace, Banbury, United Kingdom",52.0601807,-1.3402795
+Supplier,Boeing Sheffield,Sheffield,United Kingdom,Actuation system components,"Boeing Sheffield, Sheffield, United Kingdom",53.3806626,-1.4702278
+Supplier,EASA,Quito,Ecuador,Aircraft MRO services,"EASA, Quito, Ecuador",-0.2201641,-78.5123274
+Supplier,LATAM Ecuador Maintenance,Quito,Ecuador,Commercial aircraft MRO,"LATAM Ecuador Maintenance, Quito, Ecuador",-0.2201641,-78.5123274
+Supplier,Avianca Ecuador MRO,Guayaquil,Ecuador,Aircraft maintenance,"Avianca Ecuador MRO, Guayaquil, Ecuador",-2.2895167,-80.0983887
+Supplier,LATAM Uruguay Maintenance,Montevideo,Uruguay,Aircraft servicing,"LATAM Uruguay Maintenance, Montevideo, Uruguay",-34.9058916,-56.1913095
+Supplier,Air Class MRO,Montevideo,Uruguay,Maintenance and inspections,"Air Class MRO, Montevideo, Uruguay",-34.9058916,-56.1913095
+Supplier,Aero Centro,Asunción,Paraguay,MRO and logistics,"Aero Centro, Asunción, Paraguay",-25.2800459,-57.6343814
+Supplier,TAM Airlines Maintenance,Asunción,Paraguay,Aircraft maintenance,"TAM Airlines Maintenance, Asunción, Paraguay",-25.2800459,-57.6343814
+Supplier,TAM Bolivia,Cochabamba,Bolivia,Aircraft servicing,"TAM Bolivia, Cochabamba, Bolivia",-17.4012458,-66.1675681
+Supplier,SABSA Maintenance,Santa Cruz,Bolivia,Aircraft maintenance and ground handling,"SABSA Maintenance, Santa Cruz, Bolivia",28.467178,-16.2507843
+Supplier,Aeropostal Maintenance,Caracas,Venezuela,Legacy aircraft maintenance,"Aeropostal Maintenance, Caracas, Venezuela",10.5060934,-66.9146008
+Supplier,Conviasa Aerospace Services,Caracas,Venezuela,Component maintenance and repairs,"Conviasa Aerospace Services, Caracas, Venezuela",10.5060934,-66.9146008
+Supplier,Tata Boeing Aerospace Ltd (TBAL),Hyderabad,India,AH-64 Apache fuselage manufacturing,"Tata Boeing Aerospace Ltd (TBAL), Hyderabad, India",17.360589,78.4740613
+Supplier,Tata Advanced Systems Ltd (TASL),Hyderabad,India,Structures and assemblies,"Tata Advanced Systems Ltd (TASL), Hyderabad, India",17.360589,78.4740613
+Supplier,Dynamatic Technologies,Bangalore,India,Wing and tail assemblies for Boeing,"Dynamatic Technologies, Bangalore, India",12.9767936,77.590082
+Supplier,SASMOS HET Technologies,Bangalore,India,Wire harness and electrical systems,"SASMOS HET Technologies, Bangalore, India",12.9767936,77.590082
+Supplier,Rossell Techsys,Bangalore,India,Electrical panel integration and wire harnesses,"Rossell Techsys, Bangalore, India",12.9767936,77.590082
+Supplier,Cyient Ltd,Hyderabad,India,Design and engineering services,"Cyient Ltd, Hyderabad, India",17.360589,78.4740613
+Supplier,Bharat Forge,Pune,India,Machined parts and structural components,"Bharat Forge, Pune, India",18.5213738,73.8545071
+Supplier,Hindustan Aeronautics Ltd (HAL),Bangalore,India,Aerospace components and services,"Hindustan Aeronautics Ltd (HAL), Bangalore, India",12.9767936,77.590082
+Supplier,Alpha Design Technologies,Bangalore,India,Defense avionics and integration,"Alpha Design Technologies, Bangalore, India",12.9767936,77.590082
+Supplier,Maini Precision Products,Bangalore,India,Precision machined aerospace parts,"Maini Precision Products, Bangalore, India",12.9767936,77.590082
+Supplier,Radel Advanced Technology,Bangalore,India,Avionics design and integration,"Radel Advanced Technology, Bangalore, India",12.9767936,77.590082
+Supplier,Suresh Indu Lasers,Pune,India,Laser systems for aerospace,"Suresh Indu Lasers, Pune, India",18.5213738,73.8545071
+Supplier,Mahindra Aerospace,Bangalore,India,Aero structures and aircraft components,"Mahindra Aerospace, Bangalore, India",12.9767936,77.590082
+Supplier,Aequs Aerospace,Belagavi,India,Machining and assemblies,"Aequs Aerospace, Belagavi, India",16.1587846,74.888862
+Supplier,Boeing India Engineering & Technology Center,Bangalore,India,Engineering and R&D services,"Boeing India Engineering & Technology Center, Bangalore, India",12.9767936,77.590082
+Supplier,Collins Aerospace,Bangalore,India,Avionics and electrical systems,"Collins Aerospace, Bangalore, India",12.9767936,77.590082
+Supplier,Quest Global,Bangalore,India,Engineering design services,"Quest Global, Bangalore, India",12.9767936,77.590082
+Supplier,Axiscades,Bangalore,India,Product engineering,"Axiscades, Bangalore, India",12.9767936,77.590082
+Supplier,L&T Defence,Coimbatore,India,Missile launchers and avionics,"L&T Defence, Coimbatore, India",11.0018115,76.9628425
+Supplier,Godrej Aerospace,Mumbai,India,Engine components,"Godrej Aerospace, Mumbai, India",19.054999,72.8692035
+Supplier,MTAR Technologies,Hyderabad,India,Precision components,"MTAR Technologies, Hyderabad, India",17.360589,78.4740613
+Supplier,VEM Technologies,Hyderabad,India,Electronics and defence integration,"VEM Technologies, Hyderabad, India",17.360589,78.4740613
+Supplier,Ananth Technologies,Hyderabad,India,Electronics for aerospace,"Ananth Technologies, Hyderabad, India",17.360589,78.4740613
+Supplier,ASM Technologies,Bangalore,India,Embedded systems and avionics,"ASM Technologies, Bangalore, India",12.9767936,77.590082
+Supplier,SFO Technologies (NeST Group),Kochi,India,Electronic systems integration,"SFO Technologies (NeST Group), Kochi, India",9.9679032,76.2444378
+Supplier,Walchandnagar Industries,Pune,India,Aerospace castings,"Walchandnagar Industries, Pune, India",18.5213738,73.8545071
+Supplier,Data Patterns,Chennai,India,Avionics and defense electronics,"Data Patterns, Chennai, India",13.0836939,80.270186
+Supplier,Paras Defence & Space Tech,Navi Mumbai,India,Precision optics and avionics,"Paras Defence & Space Tech, Navi Mumbai, India",19.0308262,73.0198537
+Supplier,Technovision Engineers,Nashik,India,Ground handling systems,"Technovision Engineers, Nashik, India",20.0112475,73.7902364
+Supplier,TAAL Tech India Pvt Ltd,Bangalore,India,Engineering and support services,"TAAL Tech India Pvt Ltd, Bangalore, India",12.9767936,77.590082
+Supplier,Lakshmi Machine Works (LMW),Coimbatore,India,Aerospace precision parts,"Lakshmi Machine Works (LMW), Coimbatore, India",11.0018115,76.9628425
+Supplier,Allygrow Technologies,Pune,India,Engineering design services,"Allygrow Technologies, Pune, India",18.5213738,73.8545071
+Supplier,Centum Electronics,Bangalore,India,Defense electronics,"Centum Electronics, Bangalore, India",12.9767936,77.590082
+Supplier,Taneja Aerospace & Aviation,Hosur,India,Light aircraft and MRO,"Taneja Aerospace & Aviation, Hosur, India",12.7183361,77.8229481
+Supplier,Kineco Kaman Composites,Goa,India,Composite parts,"Kineco Kaman Composites, Goa, India",15.3004543,74.0855134
+Supplier,UTC Aerospace Systems (India),Bangalore,India,Systems and maintenance,"UTC Aerospace Systems (India), Bangalore, India",12.9767936,77.590082
+Supplier,Amphenol Interconnect India,Pune,India,Electronic connectors,"Amphenol Interconnect India, Pune, India",18.5213738,73.8545071
+Supplier,DCX Cable Assemblies,Goa,India,Wire harness assemblies,"DCX Cable Assemblies, Goa, India",15.3004543,74.0855134
+Supplier,GE Aviation Engineering Center,Bangalore,India,Jet engine design support,"GE Aviation Engineering Center, Bangalore, India",12.9767936,77.590082
+Supplier,Honeywell Aerospace India,Bangalore,India,Avionics and software development,"Honeywell Aerospace India, Bangalore, India",12.9767936,77.590082
+Supplier,Tech Mahindra,Hyderabad,India,Engineering and digital services,"Tech Mahindra, Hyderabad, India",17.360589,78.4740613
+Supplier,Infosys,Bangalore,India,Digital engineering services,"Infosys, Bangalore, India",12.9767936,77.590082
+Supplier,Wipro Aerospace,Bangalore,India,Structural assemblies,"Wipro Aerospace, Bangalore, India",12.9767936,77.590082
+Supplier,TCS Aerospace & Defence,Pune,India,Engineering design support,"TCS Aerospace & Defence, Pune, India",18.5213738,73.8545071
+Supplier,Intech DMLS,Bangalore,India,Additive manufacturing,"Intech DMLS, Bangalore, India",12.9767936,77.590082
+Supplier,Satyam Venture Engineering,Hyderabad,India,Product design and simulation,"Satyam Venture Engineering, Hyderabad, India",17.360589,78.4740613
+Supplier,Involute Technologies,Pune,India,Aerospace gear systems,"Involute Technologies, Pune, India",18.5213738,73.8545071
+Supplier,Rishi Laser,Pune,India,Fabricated parts,"Rishi Laser, Pune, India",18.5213738,73.8545071
+Supplier,Sundaram Clayton,Chennai,India,Aluminum castings,"Sundaram Clayton, Chennai, India",13.0836939,80.270186
+Supplier,Pranita Industries,Hyderabad,India,Aerospace tools,"Pranita Industries, Hyderabad, India",17.360589,78.4740613
+Supplier,SkillTech Engineers,Bangalore,India,Tooling and assemblies,"SkillTech Engineers, Bangalore, India",12.9767936,77.590082
+Supplier,Meltronics Systemtech,Bangalore,India,Mission electronics,"Meltronics Systemtech, Bangalore, India",12.9767936,77.590082
+Supplier,Taural India,Ahmedabad,India,Aerospace-grade metal castings,"Taural India, Ahmedabad, India",23.0215374,72.5800568
+Supplier,Srinivasa Aerospace,Hyderabad,India,Composite tooling,"Srinivasa Aerospace, Hyderabad, India",17.360589,78.4740613
+Supplier,HBL Power Systems,Hyderabad,India,Power systems for aviation,"HBL Power Systems, Hyderabad, India",17.360589,78.4740613
+Supplier,NMB-Minebea,Bangalore,India,Precision bearings,"NMB-Minebea, Bangalore, India",12.9767936,77.590082
+Supplier,Precision Aerospace,Bangalore,India,Turnkey aerospace assemblies,"Precision Aerospace, Bangalore, India",12.9767936,77.590082
+Supplier,AvioHeliTronics Infosystems,Bangalore,India,Aerospace electronics design,"AvioHeliTronics Infosystems, Bangalore, India",12.9767936,77.590082
+Supplier,Max Aerospace,Mumbai,India,MRO services,"Max Aerospace, Mumbai, India",19.054999,72.8692035
+Supplier,Aadyah Aerospace,Bangalore,India,Guidance systems,"Aadyah Aerospace, Bangalore, India",12.9767936,77.590082
+Supplier,Satven,Hyderabad,India,CAE and aerospace modeling,"Satven, Hyderabad, India",17.360589,78.4740613
+Supplier,Aerolloy Technologies,Pune,India,Titanium forgings,"Aerolloy Technologies, Pune, India",18.5213738,73.8545071
+Supplier,Sigma Electric,Pune,India,Precision machined components,"Sigma Electric, Pune, India",18.5213738,73.8545071
+Supplier,Electronica Mechatronics,Pune,India,Sensors and automation,"Electronica Mechatronics, Pune, India",18.5213738,73.8545071
+Supplier,Lohia Aerospace,Kanpur,India,Carbon composite aerostructures,"Lohia Aerospace, Kanpur, India",26.4609135,80.3217588
+Supplier,Triveni Hi-Tech,Noida,India,Avionics subassemblies,"Triveni Hi-Tech, Noida, India",28.5706333,77.3272147
+Supplier,TASL - Nagpur,Nagpur,India,Structural assemblies,"TASL - Nagpur, Nagpur, India",21.1498134,79.0820556
+Supplier,Mahindra Defence Naval,Visakhapatnam,India,Naval systems,"Mahindra Defence Naval, Visakhapatnam, India",17.6935526,83.2921297
+Supplier,Aarjay International,Bangalore,India,Electrical harnesses,"Aarjay International, Bangalore, India",12.9767936,77.590082
+Supplier,Vikram Sarabhai Space Centre (ISRO vendor),Thiruvananthapuram,India,Aerospace R&D components,"Vikram Sarabhai Space Centre (ISRO vendor), Thiruvananthapuram, India",8.4882267,76.947551
+Supplier,Premier Explosives,Hyderabad,India,Rocket motors and aerospace propellants,"Premier Explosives, Hyderabad, India",17.360589,78.4740613
+Supplier,Midani,Hyderabad,India,Special alloys for aerospace,"Midani, Hyderabad, India",17.360589,78.4740613
+Supplier,Midhani Precision Forge,Hyderabad,India,Titanium and nickel-based forgings,"Midhani Precision Forge, Hyderabad, India",17.360589,78.4740613
+Supplier,Embraer,São José dos Campos,Brazil,Aircraft manufacturing and structures,"Embraer, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Embraer Defense,Gavião Peixoto,Brazil,Defense aircraft and modifications,"Embraer Defense, Gavião Peixoto, Brazil",-21.8377536,-48.492853
+Supplier,Akaer Group,São José dos Campos,Brazil,Aerostructures and engineering services,"Akaer Group, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Alltec Composite Material,São José dos Campos,Brazil,Composite aerospace parts,"Alltec Composite Material, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Avibras Aerospace,Jacareí,Brazil,Missile systems and defense components,"Avibras Aerospace, Jacareí, Brazil",-23.3050682,-45.9723075
+Supplier,TGM Engenharia,São José dos Campos,Brazil,Avionics integration and wiring,"TGM Engenharia, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Eleb Equipamentos,São José dos Campos,Brazil,Landing gear components,"Eleb Equipamentos, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,GE Celma,Petrópolis,Brazil,Engine maintenance and overhaul,"GE Celma, Petrópolis, Brazil",-22.5075743,-43.1785356
+Supplier,Thales Avionics Brazil,São Paulo,Brazil,Avionics integration,"Thales Avionics Brazil, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Safran Group Brazil,São Paulo,Brazil,Aerospace systems,"Safran Group Brazil, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Latecoere do Brasil,Jacareí,Brazil,Cabin components and fuselage sections,"Latecoere do Brasil, Jacareí, Brazil",-23.3050682,-45.9723075
+Supplier,SOBRAER,Botucatu,Brazil,Structural aerospace components,"SOBRAER, Botucatu, Brazil",-22.8879628,-48.4410712
+Supplier,ITT Motion Technologies,São Paulo,Brazil,Control and actuation parts,"ITT Motion Technologies, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Universal Avionics,Campinas,Brazil,Avionics and communications systems,"Universal Avionics, Campinas, Brazil",-22.9056391,-47.059564
+Supplier,Aerotron,São Paulo,Brazil,Aerospace hardware supply and logistics,"Aerotron, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Zodiac Aerospace Brazil,São Paulo,Brazil,Cabin interiors and support systems,"Zodiac Aerospace Brazil, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Bradar Indústria,São José dos Campos,Brazil,Radar and sensors,"Bradar Indústria, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Paranapanema,São Paulo,Brazil,Copper and metal products for aerospace,"Paranapanema, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Max Aerostructures,Campinas,Brazil,Precision aerospace machining,"Max Aerostructures, Campinas, Brazil",-22.9056391,-47.059564
+Supplier,Akros Aviation,São Paulo,Brazil,Machined parts and aerospace components,"Akros Aviation, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Sobraer Indústria,Botucatu,Brazil,Aero parts and structures,"Sobraer Indústria, Botucatu, Brazil",-22.8879628,-48.4410712
+Supplier,Tectron Engenharia,Campinas,Brazil,Avionics systems,"Tectron Engenharia, Campinas, Brazil",-22.9056391,-47.059564
+Supplier,MWL Brasil,Caieiras,Brazil,Landing gear systems and axles,"MWL Brasil, Caieiras, Brazil",-23.3644621,-46.7484765
+Supplier,CENIC Engenharia,São José dos Campos,Brazil,Flight testing equipment,"CENIC Engenharia, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Inbra Aerospace,Mauá,Brazil,Composite armor and aerospace parts,"Inbra Aerospace, Mauá, Brazil",-23.6669527,-46.4616922
+Supplier,Neiva Embraer,Botucatu,Brazil,Light aircraft production,"Neiva Embraer, Botucatu, Brazil",-22.8879628,-48.4410712
+Supplier,Flight Technologies,São José dos Campos,Brazil,Unmanned systems,"Flight Technologies, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Opto Space & Defense,São Carlos,Brazil,Optoelectronics for aerospace,"Opto Space & Defense, São Carlos, Brazil",-21.8788022,-47.8567619
+Supplier,Scopus Tecnologia,São Paulo,Brazil,Flight software,"Scopus Tecnologia, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Avio Brasil,São José dos Campos,Brazil,Engine parts manufacturing,"Avio Brasil, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Atech,São Paulo,Brazil,Aerospace control systems,"Atech, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Novaer Craft,São José,Brazil,Composite aircraft parts,"Novaer Craft, São José, Brazil",-27.6157733,-48.6276491
+Supplier,Mectron,São José dos Campos,Brazil,Defense and aerospace electronics,"Mectron, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Aerospace Brazil Certification,São José dos Campos,Brazil,Testing and validation,"Aerospace Brazil Certification, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Omnisys Engenharia,São Bernardo do Campo,Brazil,Radar and electronic systems,"Omnisys Engenharia, São Bernardo do Campo, Brazil",-23.7080345,-46.5506747
+Supplier,Orbital Engenharia,São José dos Campos,Brazil,Aerospace systems engineering,"Orbital Engenharia, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Compsis,São José dos Campos,Brazil,Embedded systems for aviation,"Compsis, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Stefanini Aerospace,São Paulo,Brazil,Software and systems engineering,"Stefanini Aerospace, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Imbra Aerospace,Cotia,Brazil,Machined parts and structures,"Imbra Aerospace, Cotia, Brazil",-23.603889,-46.918889
+Supplier,Aeroeletrônica Indústria,São Leopoldo,Brazil,Flight electronics,"Aeroeletrônica Indústria, São Leopoldo, Brazil",-29.7544405,-51.1516497
+Supplier,Smarttech Aerospace,Campinas,Brazil,Test equipment and electronics,"Smarttech Aerospace, Campinas, Brazil",-22.9056391,-47.059564
+Supplier,Mackenzie Aerospace Lab,São Paulo,Brazil,Research and development,"Mackenzie Aerospace Lab, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Visiona Space Technology,São José dos Campos,Brazil,Satellites and avionics,"Visiona Space Technology, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Avionics Services,São José dos Campos,Brazil,Systems integration,"Avionics Services, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,GMI Aero Brasil,São Paulo,Brazil,Repair technologies for composites,"GMI Aero Brasil, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Embratec,São Leopoldo,Brazil,Advanced aerospace components,"Embratec, São Leopoldo, Brazil",-29.7544405,-51.1516497
+Supplier,Tecplas Aerospace,Vinhedo,Brazil,Composite molding,"Tecplas Aerospace, Vinhedo, Brazil",-23.0298535,-46.9749847
+Supplier,AGX Tecnologia,São José dos Campos,Brazil,Aviation control systems,"AGX Tecnologia, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Fibrasil,Louveira,Brazil,Fiber optic parts and integration,"Fibrasil, Louveira, Brazil",-23.08639,-46.95056
+Supplier,Tecnobit Brasil,São Paulo,Brazil,Electronic systems for aerospace,"Tecnobit Brasil, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Technobrás,Curitiba,Brazil,Fasteners and small components,"Technobrás, Curitiba, Brazil",-25.4295963,-49.2712724
+Supplier,Galpão Aero,São Carlos,Brazil,MRO and aerostructure services,"Galpão Aero, São Carlos, Brazil",-21.8788022,-47.8567619
+Supplier,Crisplant Aero Systems,São Paulo,Brazil,Conveyor & handling systems,"Crisplant Aero Systems, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Iacit,São José dos Campos,Brazil,Communications and radar,"Iacit, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Digex Aero,Curitiba,Brazil,Ground systems for aircraft,"Digex Aero, Curitiba, Brazil",-25.4295963,-49.2712724
+Supplier,Jet Avionics,São Paulo,Brazil,Business aircraft upgrades,"Jet Avionics, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Pilot Systems,São Paulo,Brazil,Cabin simulation and training,"Pilot Systems, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,IBR-Laser,Curitiba,Brazil,Laser processing for aerospace,"IBR-Laser, Curitiba, Brazil",-25.4295963,-49.2712724
+Supplier,Aeromot,Porto Alegre,Brazil,Aircraft servicing,"Aeromot, Porto Alegre, Brazil",-30.0324999,-51.2303767
+Supplier,Alta Rail Technology,Belo Horizonte,Brazil,Telemetry for aircraft,"Alta Rail Technology, Belo Horizonte, Brazil",-19.9227318,-43.9450948
+Supplier,Tecpar Aerospace,Curitiba,Brazil,MRO and tooling,"Tecpar Aerospace, Curitiba, Brazil",-25.4295963,-49.2712724
+Supplier,Soluções Avançadas,São Paulo,Brazil,Flight software,"Soluções Avançadas, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Allog Engenharia,São José dos Campos,Brazil,Simulation and testing tools,"Allog Engenharia, São José dos Campos, Brazil",-23.1867782,-45.8854538
+Supplier,Fabinject,São Carlos,Brazil,Plastic molding for aviation,"Fabinject, São Carlos, Brazil",-21.8788022,-47.8567619
+Supplier,Líder Aviação,Belo Horizonte,Brazil,Charter and MRO services,"Líder Aviação, Belo Horizonte, Brazil",-19.9227318,-43.9450948
+Supplier,Sideral Linhas Aéreas,Curitiba,Brazil,Cargo aircraft servicing,"Sideral Linhas Aéreas, Curitiba, Brazil",-25.4295963,-49.2712724
+Supplier,Smart Avionics,São Paulo,Brazil,Cabin avionics and interfaces,"Smart Avionics, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Flyer Indústria,São Paulo,Brazil,Aircraft and drone components,"Flyer Indústria, São Paulo, Brazil",-23.5506507,-46.6333824
+Supplier,Helibras (Airbus),Itajubá,Brazil,Helicopter assembly and parts,"Helibras (Airbus), Itajubá, Brazil",-22.4238234,-45.4524156
+Supplier,Aviação Marília,Marília,Brazil,MRO services,"Aviação Marília, Marília, Brazil",-22.2172002,-49.9500061
+Supplier,Aerotec Componentes,São Carlos,Brazil,Aerostructure tooling,"Aerotec Componentes, São Carlos, Brazil",-21.8788022,-47.8567619
+Supplier,GKN Aerospace,Bristol,United Kingdom,Wing structures and fuselage assemblies,"GKN Aerospace, Bristol, United Kingdom",51.4538022,-2.5972985
+Supplier,Rolls-Royce,Derby,United Kingdom,Jet engine manufacturing,"Rolls-Royce, Derby, United Kingdom",52.9142235,-1.4719885
+Supplier,BAE Systems,Samlesbury,United Kingdom,Avionics and military aircraft subsystems,"BAE Systems, Samlesbury, United Kingdom",53.7618421,-2.6025857
+Supplier,Meggitt,Coventry,United Kingdom,"Sensors, engine parts and braking systems","Meggitt, Coventry, United Kingdom",52.4081812,-1.510477
+Supplier,Cobham,Wimborne,United Kingdom,Air-to-air refueling and communications,"Cobham, Wimborne, United Kingdom",51.8641037,-113.5934071
+Supplier,Spirit AeroSystems UK,Prestwick,United Kingdom,Wing components for Boeing 737,"Spirit AeroSystems UK, Prestwick, United Kingdom",55.4982802,-4.6113017
+Supplier,Marshall Aerospace,Cambridge,United Kingdom,MRO and modification services,"Marshall Aerospace, Cambridge, United Kingdom",52.2055314,0.1186637
+Supplier,QinetiQ,Farnborough,United Kingdom,Aerospace systems testing and evaluation,"QinetiQ, Farnborough, United Kingdom",51.2918693,-0.7539836
+Supplier,Boeing Sheffield,Sheffield,United Kingdom,Actuation system components,"Boeing Sheffield, Sheffield, United Kingdom",53.3806626,-1.4702278
+Supplier,UTC Aerospace Systems,Banbury,United Kingdom,Electrical systems and controls,"UTC Aerospace Systems, Banbury, United Kingdom",52.0601807,-1.3402795
+Supplier,GE Aviation Wales,Nantgarw,United Kingdom,Jet engine MRO,"GE Aviation Wales, Nantgarw, United Kingdom",51.5620667,-3.2637425
+Supplier,Thales UK,Crawley,United Kingdom,Flight control and avionics systems,"Thales UK, Crawley, United Kingdom",51.1103444,-0.1801094
+Supplier,Safran Landing Systems,Gloucester,United Kingdom,Landing gear,"Safran Landing Systems, Gloucester, United Kingdom",51.8653705,-2.2458192
+Supplier,MBDA UK,Stevenage,United Kingdom,Missile systems and integration,"MBDA UK, Stevenage, United Kingdom",51.9016663,-0.2027155
+Supplier,TT Electronics,Woking,United Kingdom,Electronics and sensors,"TT Electronics, Woking, United Kingdom",51.3201891,-0.5564726
+Supplier,Ultra Electronics,Greenford,United Kingdom,Sonar and control systems,"Ultra Electronics, Greenford, United Kingdom",51.5421177,-0.3447996
+Supplier,Senior Aerospace BWT,Macclesfield,United Kingdom,Ducting systems,"Senior Aerospace BWT, Macclesfield, United Kingdom",53.2606635,-2.1255158
+Supplier,Ametek Airtechnology Group,Weymouth,United Kingdom,Environmental control systems,"Ametek Airtechnology Group, Weymouth, United Kingdom",50.6096257,-2.4543424
+Supplier,Aim Aviation,Dorset,United Kingdom,Cabin interiors,"Aim Aviation, Dorset, United Kingdom",50.7968368,-2.3447323
+Supplier,Moog Aircraft Group,Tewkesbury,United Kingdom,Flight control systems,"Moog Aircraft Group, Tewkesbury, United Kingdom",51.9937857,-2.1549574
+Supplier,Goodrich Actuation Systems,Wolverhampton,United Kingdom,Actuation solutions,"Goodrich Actuation Systems, Wolverhampton, United Kingdom",52.5847651,-2.127567
+Supplier,Gardner Aerospace,Derby,United Kingdom,Aerostructures and components,"Gardner Aerospace, Derby, United Kingdom",52.9142235,-1.4719885
+Supplier,Doncasters Group,Burton upon Trent,United Kingdom,Precision castings,"Doncasters Group, Burton upon Trent, United Kingdom",52.802742,-1.629917
+Supplier,Airbus UK,Filton,United Kingdom,Wing assembly and testing,"Airbus UK, Filton, United Kingdom",51.5117457,-2.5720005
+Supplier,Renishaw,Gloucestershire,United Kingdom,Precision measurement equipment,"Renishaw, Gloucestershire, United Kingdom",51.7643786,-2.1880662
+Supplier,Magellan Aerospace UK,Blackburn,United Kingdom,Structural assemblies,"Magellan Aerospace UK, Blackburn, United Kingdom",53.749326,-2.4840566
+Supplier,Parker Aerospace,Irvine,United Kingdom,Fuel and hydraulic systems,"Parker Aerospace, Irvine, United Kingdom",33.6856969,-117.825981
+Supplier,TE Connectivity,Swindon,United Kingdom,Aerospace connectors,"TE Connectivity, Swindon, United Kingdom",51.5615327,-1.7854322
+Supplier,Kongsberg Defence UK,Bristol,United Kingdom,Missile components,"Kongsberg Defence UK, Bristol, United Kingdom",51.4538022,-2.5972985
+Supplier,Eaton Aerospace,Titchfield,United Kingdom,Fluid conveyance and systems,"Eaton Aerospace, Titchfield, United Kingdom",50.8490257,-1.2354298
+Supplier,Amphenol Ltd,Whitstable,United Kingdom,Connectors and cable harnessing,"Amphenol Ltd, Whitstable, United Kingdom",51.3606286,1.0240626
+Supplier,RLC Group,Isle of Man,United Kingdom,Engine and airframe parts,"RLC Group, Isle of Man, United Kingdom",54.1936805,-4.5591148
+Supplier,Nasmyth Group,Coventry,United Kingdom,Precision engineering,"Nasmyth Group, Coventry, United Kingdom",52.4081812,-1.510477
+Supplier,Sigma Components,Hinckley,United Kingdom,Pipe assemblies and composites,"Sigma Components, Hinckley, United Kingdom",46.0113409,-92.9443707
+Supplier,CPI TMD Technologies,Hayes,United Kingdom,Radar and microwave systems,"CPI TMD Technologies, Hayes, United Kingdom",49.1672142,6.366144
+Supplier,Poeton Industries,Gloucester,United Kingdom,Coatings for aerospace parts,"Poeton Industries, Gloucester, United Kingdom",51.8653705,-2.2458192
+Supplier,Aerospace Metal Finishers,Sheffield,United Kingdom,Surface treatments,"Aerospace Metal Finishers, Sheffield, United Kingdom",53.3806626,-1.4702278
+Supplier,Precision Micro,Birmingham,United Kingdom,Etched metal components,"Precision Micro, Birmingham, United Kingdom",52.4796992,-1.9026911
+Supplier,Formaplex,Portsmouth,United Kingdom,Composite tooling,"Formaplex, Portsmouth, United Kingdom",50.800031,-1.0906023
+Supplier,Aeromet International,Worcester,United Kingdom,Aluminum and magnesium castings,"Aeromet International, Worcester, United Kingdom",42.2625621,-71.8018877
+Supplier,Aeropeople Ltd,Cambridge,United Kingdom,Recruitment and MRO support,"Aeropeople Ltd, Cambridge, United Kingdom",52.2055314,0.1186637
+Supplier,Holt Broadcast Services,Oxford,United Kingdom,Engineering and testing,"Holt Broadcast Services, Oxford, United Kingdom",51.7520131,-1.2578499
+Supplier,Hyde Aero Products,Dukinfield,United Kingdom,Machined parts,"Hyde Aero Products, Dukinfield, United Kingdom",53.4757748,-2.0930306
+Supplier,MPP Group,Reading,United Kingdom,Precision casting and machining,"MPP Group, Reading, United Kingdom",51.4514953,-0.9836342
+Supplier,Oxley Group,Ulverston,United Kingdom,Aircraft lighting and EMI filters,"Oxley Group, Ulverston, United Kingdom",54.190426,-3.0838997
+Supplier,Stanley Electric UK,Cheshire,United Kingdom,Lighting and electronics,"Stanley Electric UK, Cheshire, United Kingdom",53.2141028,-2.4717701
+Supplier,Southco Manufacturing,Worcester,United Kingdom,Latches and access hardware,"Southco Manufacturing, Worcester, United Kingdom",42.2625621,-71.8018877
+Supplier,Howmet Fastening Systems,Leicester,United Kingdom,Aerospace fasteners,"Howmet Fastening Systems, Leicester, United Kingdom",52.6362,-1.1331969
+Supplier,Triumph Group UK,Macclesfield,United Kingdom,Actuation and power systems,"Triumph Group UK, Macclesfield, United Kingdom",53.2606635,-2.1255158
+Supplier,Ilmor Engineering,Northampton,United Kingdom,High-performance aerospace engineering,"Ilmor Engineering, Northampton, United Kingdom",52.2343297,-0.902805
+Supplier,Microsemi Ltd,Bristol,United Kingdom,Aerospace-grade semiconductors,"Microsemi Ltd, Bristol, United Kingdom",51.4538022,-2.5972985
+Supplier,Spectris plc,Egham,United Kingdom,Testing instrumentation,"Spectris plc, Egham, United Kingdom",51.4312585,-0.5473085
+Supplier,Faiveley Transport,Birkenhead,United Kingdom,Braking and safety systems,"Faiveley Transport, Birkenhead, United Kingdom",53.3895177,-3.0248007
+Supplier,Hampson Aerospace,Birmingham,United Kingdom,Wing ribs and spars,"Hampson Aerospace, Birmingham, United Kingdom",52.4796992,-1.9026911
+Supplier,Liebherr Aerospace UK,Crawley,United Kingdom,Flight control systems,"Liebherr Aerospace UK, Crawley, United Kingdom",51.1103444,-0.1801094
+Supplier,Lucideon,Stoke-on-Trent,United Kingdom,Materials testing,"Lucideon, Stoke-on-Trent, United Kingdom",53.0162014,-2.1812607
+Supplier,Smiths Aerospace,Cheltenham,United Kingdom,Aerospace systems and electronics,"Smiths Aerospace, Cheltenham, United Kingdom",51.8995685,-2.0711559
+Supplier,Premier Precision Engineering,Middlesex,United Kingdom,Precision machined parts,"Premier Precision Engineering, Middlesex, United Kingdom",51.5460558,-0.2537791
+Supplier,Acorn Surface Technology,Nottingham,United Kingdom,Surface treatments,"Acorn Surface Technology, Nottingham, United Kingdom",52.9534193,-1.1496461
+Supplier,Aerofin Laboratories,Southampton,United Kingdom,Coatings and testing,"Aerofin Laboratories, Southampton, United Kingdom",50.9025349,-1.404189
+Supplier,Stirling Dynamics,Bristol,United Kingdom,Simulation and flight control,"Stirling Dynamics, Bristol, United Kingdom",51.4538022,-2.5972985
+Supplier,Oxley Developments,Barrow-in-Furness,United Kingdom,Aircraft lighting,"Oxley Developments, Barrow-in-Furness, United Kingdom",54.1288796,-3.2269008
+Supplier,JCB Aero Composites UK,Leeds,United Kingdom,Composites for interiors,"JCB Aero Composites UK, Leeds, United Kingdom",53.7974185,-1.5437941
+Supplier,SHS Aerospace,Bournemouth,United Kingdom,Cable assemblies,"SHS Aerospace, Bournemouth, United Kingdom",50.7201514,-1.8799118
+Supplier,Aero Engine Controls,Birmingham,United Kingdom,Engine control systems,"Aero Engine Controls, Birmingham, United Kingdom",52.4796992,-1.9026911
+Supplier,B&W Engineering,Peterborough,United Kingdom,Machining and subassemblies,"B&W Engineering, Peterborough, United Kingdom",52.5725769,-0.2427336
+Supplier,Avon Protection,Melksham,United Kingdom,Respiratory protection for aviation,"Avon Protection, Melksham, United Kingdom",51.3759342,-2.1314633
+Supplier,NATS,Whiteley,United Kingdom,Air traffic management systems,"NATS, Whiteley, United Kingdom",50.8861222,-1.2364583
+Supplier,Airtanker Services,Oxford,United Kingdom,MRO and air-to-air refueling,"Airtanker Services, Oxford, United Kingdom",51.7520131,-1.2578499
+Supplier,StandardAero UK,Fleetlands,United Kingdom,MRO and turbine repairs,"StandardAero UK, Fleetlands, United Kingdom",50.8348332,-1.1678768
+Supplier,Survitec Group,Birkenhead,United Kingdom,Safety systems for aviation,"Survitec Group, Birkenhead, United Kingdom",53.3895177,-3.0248007
+Supplier,Unipart Group,Oxford,United Kingdom,Logistics and aerospace support,"Unipart Group, Oxford, United Kingdom",51.7520131,-1.2578499
+Supplier,Zodiac Seats UK,Cwmbran,United Kingdom,Aircraft seating,"Zodiac Seats UK, Cwmbran, United Kingdom",51.6536438,-3.0208217
+Supplier,JFD Global,Aberdeen,United Kingdom,Underwater and aviation safety systems,"JFD Global, Aberdeen, United Kingdom",57.1482429,-2.0928095
+Supplier,Höganäs UK,Worcester,United Kingdom,Metal powders for aerospace,"Höganäs UK, Worcester, United Kingdom",42.2625621,-71.8018877
+Supplier,Safran Aircraft Engines,Villaroche,France,Jet engines and nacelles,"Safran Aircraft Engines, Villaroche, France",48.6165845,2.6550182
+Supplier,Airbus Atlantic,Rochefort,France,Aerostructures for Airbus and Boeing,"Airbus Atlantic, Rochefort, France",45.9366592,-0.9616399
+Supplier,Thales Group,Paris,France,Avionics and communication systems,"Thales Group, Paris, France",48.8588897,2.320041
+Supplier,Dassault Aviation,Saint-Cloud,France,Military and business aircraft,"Dassault Aviation, Saint-Cloud, France",48.8437412,2.219344
+Supplier,Zodiac Aerospace,Plaisir,France,Cabin interiors and safety equipment,"Zodiac Aerospace, Plaisir, France",48.817399,1.9476363
+Supplier,Liebherr Aerospace,Toulouse,France,Environmental and flight control systems,"Liebherr Aerospace, Toulouse, France",43.6044622,1.4442469
+Supplier,Collins Aerospace France,Toulouse,France,Avionics and interiors,"Collins Aerospace France, Toulouse, France",43.6044622,1.4442469
+Supplier,Latecoere,Toulouse,France,Fuselage and avionics systems,"Latecoere, Toulouse, France",43.6044622,1.4442469
+Supplier,Snecma (Safran),Courcouronnes,France,Jet engine components,"Snecma (Safran), Courcouronnes, France",48.622557,2.4118939
+Supplier,Figeac Aero,Figeac,France,Machined parts and subassemblies,"Figeac Aero, Figeac, France",44.6092335,2.0324321
+Supplier,Aubert & Duval,Issoire,France,Specialty metals for aerospace,"Aubert & Duval, Issoire, France",45.5432962,3.2501874
+Supplier,Ratier-Figeac,Figeac,France,Propellers and flight controls,"Ratier-Figeac, Figeac, France",44.6092335,2.0324321
+Supplier,Stelia Aerospace,Toulouse,France,Aerostructures and pilot seats,"Stelia Aerospace, Toulouse, France",43.6044622,1.4442469
+Supplier,Sogeclair Aerospace,Toulouse,France,Engineering and design services,"Sogeclair Aerospace, Toulouse, France",43.6044622,1.4442469
+Supplier,MBDA France,Le Plessis-Robinson,France,Missile systems,"MBDA France, Le Plessis-Robinson, France",48.7811049,2.2619632
+Supplier,Turbomeca (Safran Helicopter Engines),Bordes,France,Helicopter engines,"Turbomeca (Safran Helicopter Engines), Bordes, France",43.234542,-0.2817162
+Supplier,Intertechnique (Zodiac),Plaisir,France,Aircraft equipment and systems,"Intertechnique (Zodiac), Plaisir, France",48.817399,1.9476363
+Supplier,Alkan,Valenton,France,Military aircraft accessories,"Alkan, Valenton, France",48.7443189,2.4699741
+Supplier,JPR Aerospace,Cergy,France,Precision machining,"JPR Aerospace, Cergy, France",49.0527528,2.0388736
+Supplier,AAA Group,Toulouse,France,Aerospace assembly and services,"AAA Group, Toulouse, France",43.6044622,1.4442469
+Supplier,Armor Meca,Luçon,France,Mechanical parts for aerospace,"Armor Meca, Luçon, France",15.5919971,120.7396746
+Supplier,Mecachrome,Amboise,France,High-precision aerospace parts,"Mecachrome, Amboise, France",47.4110351,0.983698
+Supplier,Socomore,Vannes,France,Surface treatments and coatings,"Socomore, Vannes, France",47.6586772,-2.7599079
+Supplier,WeAre Aerospace,Toulouse,France,Aerostructures and machining,"WeAre Aerospace, Toulouse, France",43.6044622,1.4442469
+Supplier,Daher,Tarbes,France,Aircraft manufacturing and logistics,"Daher, Tarbes, France",43.232858,0.0781021
+Supplier,Revima,Caudebec-en-Caux,France,MRO for landing gear and APUs,"Revima, Caudebec-en-Caux, France",49.5328172,0.7339727
+Supplier,Lisi Aerospace,Saint-Ouen-l'Aumône,France,Fasteners and structural components,"Lisi Aerospace, Saint-Ouen-l'Aumône, France",49.0992941,2.1513279
+Supplier,Nexeya,Toulon,France,Embedded systems and avionics,"Nexeya, Toulon, France",43.1257311,5.9304919
+Supplier,Zodiac Seats France,Issoudun,France,Aircraft seating,"Zodiac Seats France, Issoudun, France",46.947766,1.9882811
+Supplier,DewertOkin,Arras,France,Motion systems for seating,"DewertOkin, Arras, France",50.291048,2.7772211
+Supplier,Soditech,La Seyne-sur-Mer,France,Space and aerospace systems,"Soditech, La Seyne-sur-Mer, France",43.1007714,5.8788948
+Supplier,JBT AeroTech France,Lyon,France,Ground support equipment,"JBT AeroTech France, Lyon, France",45.7578137,4.8320114
+Supplier,Crouzet Aerospace,Valence,France,Switches and cockpit controls,"Crouzet Aerospace, Valence, France",39.4697065,-0.3763353
+Supplier,EXXELIA,Paris,France,Electronic components,"EXXELIA, Paris, France",48.8588897,2.320041
+Supplier,CCI Eurolam,Courbevoie,France,High-performance materials,"CCI Eurolam, Courbevoie, France",48.8953328,2.2561602
+Supplier,Mapal France,Clermont-Ferrand,France,Machining solutions,"Mapal France, Clermont-Ferrand, France",45.7774551,3.0819427
+Supplier,Farinia Group,Paris,France,Forgings for aerospace,"Farinia Group, Paris, France",48.8588897,2.320041
+Supplier,STTS Group,Blagnac,France,Painting and sealing,"STTS Group, Blagnac, France",43.6343476,1.3986403
+Supplier,SATIR,Nantes,France,Thermal imaging for aerospace,"SATIR, Nantes, France",47.2186371,-1.5541362
+Supplier,Emitech Group,Montigny-le-Bretonneux,France,EMC testing,"Emitech Group, Montigny-le-Bretonneux, France",48.7698937,2.0381228
+Supplier,Dedienne Aerospace,Toulouse,France,Ground support tools,"Dedienne Aerospace, Toulouse, France",43.6044622,1.4442469
+Supplier,Groupe ADF,Vitrolles,France,Maintenance and tooling,"Groupe ADF, Vitrolles, France",44.4347105,5.9496043
+Supplier,Tecalemit Aerospace,Montauban,France,Fluid systems and hoses,"Tecalemit Aerospace, Montauban, France",44.0175835,1.3549991
+Supplier,Ateliers de la Haute Garonne,Muret,France,Rivets and fasteners,"Ateliers de la Haute Garonne, Muret, France",43.4599858,1.3262332
+Supplier,Sotip,Châteauroux,France,Metal parts machining,"Sotip, Châteauroux, France",46.8203785,1.6770956
+Supplier,Chatal,Laval,France,Casting and precision machining,"Chatal, Laval, France",48.0706687,-0.7734022
+Supplier,Expliseat,Paris,France,Ultralight aircraft seating,"Expliseat, Paris, France",48.8588897,2.320041
+Supplier,Sabena Technics,Dinard,France,MRO services,"Sabena Technics, Dinard, France",48.6320379,-2.0580178
+Supplier,Aresia,Toulouse,France,Weapon systems integration,"Aresia, Toulouse, France",43.6044622,1.4442469
+Supplier,Optoprim,Paris,France,Laser processing equipment,"Optoprim, Paris, France",48.8588897,2.320041
+Supplier,Cilas,Orléans,France,Laser and optronic systems,"Cilas, Orléans, France",47.9027336,1.9086066
+Supplier,Eurogiciel Group,Toulouse,France,Software for embedded aerospace,"Eurogiciel Group, Toulouse, France",43.6044622,1.4442469
+Supplier,Infodream,Chambéry,France,Quality control software,"Infodream, Chambéry, France",45.5662672,5.9203636
+Supplier,Cordon Electronics,Dinan,France,Repair services for avionics,"Cordon Electronics, Dinan, France",48.4539775,-2.047687
+Supplier,Novespace,Bordeaux,France,Flight testing and microgravity,"Novespace, Bordeaux, France",44.841225,-0.5800364
+Supplier,Aerotec Concept,Toulouse,France,Design and airworthiness,"Aerotec Concept, Toulouse, France",43.6044622,1.4442469
+Supplier,Alcen Group,Paris,France,Technology solutions for defense and aerospace,"Alcen Group, Paris, France",48.8588897,2.320041
+Supplier,PSA Groupe Aerospace Division,Paris,France,Advanced manufacturing,"PSA Groupe Aerospace Division, Paris, France",48.8588897,2.320041
+Supplier,Technofan,Blagnac,France,Cooling and ventilation systems,"Technofan, Blagnac, France",43.6343476,1.3986403
+Supplier,Aerolux,Reims,France,Galley and lighting solutions,"Aerolux, Reims, France",49.2577886,4.031926
+Supplier,Potez Aéronautique,Aire-sur-l’Adour,France,Aerostructures,"Potez Aéronautique, Aire-sur-l’Adour, France",43.7006462,-0.2647028
+Supplier,CCI Formation Aerospace,Tarbes,France,Workforce training,"CCI Formation Aerospace, Tarbes, France",43.232858,0.0781021
+Supplier,Compin Fainsa,Evreux,France,Passenger seating,"Compin Fainsa, Evreux, France",49.0268903,1.1510164
+Supplier,Steg Industry,La Roche-sur-Yon,France,Composite machining,"Steg Industry, La Roche-sur-Yon, France",46.6705431,-1.4269698
+Supplier,Clix Industries,Chassieu,France,Aircraft subassemblies,"Clix Industries, Chassieu, France",45.7422756,4.9681796
+Supplier,Aeroform Composites,Bondoufle,France,Composite forming tools,"Aeroform Composites, Bondoufle, France",48.6137157,2.3805119
+Supplier,Creaform 3D,Paris,France,3D scanning and inspection,"Creaform 3D, Paris, France",48.8534951,2.3483915
+Supplier,ECA Group,Toulon,France,Simulation and robotics,"ECA Group, Toulon, France",43.1257311,5.9304919
+Supplier,Axon Cable,Montmirail,France,Custom cabling solutions,"Axon Cable, Montmirail, France",48.8708848,3.5381991
+Supplier,Factem,Bayeux,France,Headsets and microphones,"Factem, Bayeux, France",49.2764624,-0.7024738
+Supplier,Sunaero,Roche-la-Molière,France,Fuel leak detection systems,"Sunaero, Roche-la-Molière, France",45.4348987,4.3212622
+Supplier,Recaero,Pamiers,France,Aircraft maintenance and spares,"Recaero, Pamiers, France",43.1147515,1.6082177
+Supplier,INOVEOS,Blagnac,France,Engineering and quality services,"INOVEOS, Blagnac, France",43.6343476,1.3986403
+Supplier,Airbus Operations GmbH,Hamburg,Germany,Aircraft structural assembly and production,"Airbus Operations GmbH, Hamburg, Germany",53.550341,10.000654
+Supplier,MTU Aero Engines,Munich,Germany,Jet engine design and manufacturing,"MTU Aero Engines, Munich, Germany",48.1371079,11.5753822
+Supplier,Diehl Aviation,Laupheim,Germany,Cabin interiors and systems,"Diehl Aviation, Laupheim, Germany",48.230514,9.8771587
+Supplier,Liebherr-Aerospace Lindenberg,Lindenberg,Germany,Flight control and actuation systems,"Liebherr-Aerospace Lindenberg, Lindenberg, Germany",53.7651998,13.0225848
+Supplier,Premium AEROTEC,Augsburg,Germany,Aerostructures and fuselage sections,"Premium AEROTEC, Augsburg, Germany",48.3690341,10.8979522
+Supplier,Rohde & Schwarz,Munich,Germany,Avionics and communications,"Rohde & Schwarz, Munich, Germany",48.1371079,11.5753822
+Supplier,Zodiac Aerospace Germany,Hamburg,Germany,Cabin interiors and safety systems,"Zodiac Aerospace Germany, Hamburg, Germany",53.550341,10.000654
+Supplier,Autoflug GmbH,Rellingen,Germany,Safety systems and seating,"Autoflug GmbH, Rellingen, Germany",53.6512359,9.8299063
+Supplier,Elbe Flugzeugwerke (EFW),Dresden,Germany,Freighter conversions and MRO,"Elbe Flugzeugwerke (EFW), Dresden, Germany",51.0493286,13.7381437
+Supplier,OHB System AG,Bremen,Germany,Satellite and aerospace systems,"OHB System AG, Bremen, Germany",53.0758196,8.8071646
+Supplier,Reiser Simulation and Training,Berg,Germany,Flight simulators and training systems,"Reiser Simulation and Training, Berg, Germany",49.4307696,6.3111933
+Supplier,KUKA Systems,Augsburg,Germany,Automation in aerospace manufacturing,"KUKA Systems, Augsburg, Germany",48.3690341,10.8979522
+Supplier,Aerotec GmbH,Dingolfing,Germany,Aerospace precision parts,"Aerotec GmbH, Dingolfing, Germany",48.6300801,12.4977434
+Supplier,Test-Fuchs GmbH,Rosenheim,Germany,Test equipment for aerospace,"Test-Fuchs GmbH, Rosenheim, Germany",47.8539273,12.127262
+Supplier,TITAL GmbH,Bestwig,Germany,Titanium and aluminum investment castings,"TITAL GmbH, Bestwig, Germany",51.3609508,8.4005554
+Supplier,P3 Group,Hamburg,Germany,Engineering and aerospace consulting,"P3 Group, Hamburg, Germany",53.550341,10.000654
+Supplier,ESG Elektroniksystem,Fürstenfeldbruck,Germany,Avionics integration,"ESG Elektroniksystem, Fürstenfeldbruck, Germany",48.1794705,11.2547202
+Supplier,Heinkel Engineering,Munich,Germany,Machined aerospace parts,"Heinkel Engineering, Munich, Germany",48.1371079,11.5753822
+Supplier,SII Deutschland,Munich,Germany,Aerospace engineering services,"SII Deutschland, Munich, Germany",48.1371079,11.5753822
+Supplier,Dieffenbacher GmbH,Eppingen,Germany,Composite forming systems,"Dieffenbacher GmbH, Eppingen, Germany",49.1129518,7.3162243
+Supplier,EDAG Aerospace,Fulda,Germany,Engineering and simulation,"EDAG Aerospace, Fulda, Germany",50.5542328,9.6770448
+Supplier,SCHROTH Safety Products,Arnsberg,Germany,Restraint systems,"SCHROTH Safety Products, Arnsberg, Germany",51.4002384,8.0605908
+Supplier,ACMT GmbH,Berlin,Germany,Machined aerospace components,"ACMT GmbH, Berlin, Germany",52.510885,13.3989367
+Supplier,FERCHAU Engineering,Gummersbach,Germany,Engineering design and software,"FERCHAU Engineering, Gummersbach, Germany",51.0277658,7.5630545
+Supplier,Heggemann AG,Büren,Germany,Landing gear and structures,"Heggemann AG, Büren, Germany",51.5525333,8.5591919
+Supplier,RUAG Aerospace Germany,Oberpfaffenhofen,Germany,Space and aircraft structures,"RUAG Aerospace Germany, Oberpfaffenhofen, Germany",48.0732582,11.2649062
+Supplier,Mecachrome Germany,Augsburg,Germany,Precision components,"Mecachrome Germany, Augsburg, Germany",48.3690341,10.8979522
+Supplier,Mencke & Tegtmeyer,Bremen,Germany,Precision fasteners and tools,"Mencke & Tegtmeyer, Bremen, Germany",53.0758196,8.8071646
+Supplier,Isovolta AG Germany,Lüneburg,Germany,Insulation and composite materials,"Isovolta AG Germany, Lüneburg, Germany",53.248706,10.407855
+Supplier,Stratoflights GmbH,Detmold,Germany,Aerospace technology and R&D,"Stratoflights GmbH, Detmold, Germany",51.936284,8.8791526
+Supplier,Zahoransky AG,Todtnau,Germany,Composite molds and automation,"Zahoransky AG, Todtnau, Germany",47.8303378,7.9452378
+Supplier,REINZ-Dichtungs-GmbH,Neu-Ulm,Germany,Sealing technology for aerospace,"REINZ-Dichtungs-GmbH, Neu-Ulm, Germany",48.3953489,10.0005211
+Supplier,Aljo GmbH,Berne,Germany,Aircraft parts and components,"Aljo GmbH, Berne, Germany",46.9484742,7.4521749
+Supplier,Mubea Aviation,Attendorn,Germany,Spring and fastener technology,"Mubea Aviation, Attendorn, Germany",51.1250541,7.9010992
+Supplier,Franke Industries,Ettlingen,Germany,Machined precision components,"Franke Industries, Ettlingen, Germany",48.9414188,8.4076347
+Supplier,Broetje Automation,Rastede,Germany,Automation solutions for aerospace,"Broetje Automation, Rastede, Germany",53.2467081,8.201904
+Supplier,Hänchen GmbH,Ostfildern,Germany,Hydraulics for aerospace testing,"Hänchen GmbH, Ostfildern, Germany",48.7178603,9.2630693
+Supplier,M&D Composites Technology,Suhl,Germany,Composite materials for aircraft,"M&D Composites Technology, Suhl, Germany",50.6086518,10.6926437
+Supplier,ArianeGroup,Bremen,Germany,Aerospace propulsion and launch systems,"ArianeGroup, Bremen, Germany",53.0758196,8.8071646
+Supplier,Voith Aerospace,Heidenheim,Germany,Composite tooling,"Voith Aerospace, Heidenheim, Germany",48.6767637,10.152923
+Supplier,Deltec GmbH,Hamburg,Germany,Electronic connectors,"Deltec GmbH, Hamburg, Germany",53.550341,10.000654
+Supplier,Grenzebach Maschinenbau,Asbach-Bäumenheim,Germany,Production lines for aerospace,"Grenzebach Maschinenbau, Asbach-Bäumenheim, Germany",48.6878797,10.8222955
+Supplier,KraussMaffei,Munich,Germany,Composite and injection molding systems,"KraussMaffei, Munich, Germany",48.1371079,11.5753822
+Supplier,Scherdel GmbH,Marktredwitz,Germany,Precision springs for aerospace,"Scherdel GmbH, Marktredwitz, Germany",50.0009915,12.0856433
+Supplier,IMST GmbH,Kamp-Lintfort,Germany,Antennas and satellite systems,"IMST GmbH, Kamp-Lintfort, Germany",51.5017981,6.547923
+Supplier,AKKA Technologies,Munich,Germany,Aerospace engineering services,"AKKA Technologies, Munich, Germany",48.1371079,11.5753822
+Supplier,IPT Technology,Lahnau,Germany,Aerospace induction systems,"IPT Technology, Lahnau, Germany",50.5833721,8.56667
+Supplier,Hoedtke GmbH,Pinneberg,Germany,Machining of titanium and Inconel,"Hoedtke GmbH, Pinneberg, Germany",53.7278939,9.6979598
+Supplier,Dynamore GmbH,Stuttgart,Germany,Simulation software for aerospace,"Dynamore GmbH, Stuttgart, Germany",48.7784485,9.1800132
+Supplier,Buss Engineering,Berlin,Germany,Aerospace design and prototyping,"Buss Engineering, Berlin, Germany",52.510885,13.3989367
+Supplier,INVENT GmbH,Braunschweig,Germany,Lightweight composite structures,"INVENT GmbH, Braunschweig, Germany",52.2646577,10.5236066
+Supplier,IABG mbH,Ottobrunn,Germany,Aerospace testing and validation,"IABG mbH, Ottobrunn, Germany",48.0648406,11.6647814
+Supplier,Atos SE,Munich,Germany,Digital aerospace solutions,"Atos SE, Munich, Germany",48.1371079,11.5753822
+Supplier,SimScale GmbH,Munich,Germany,Cloud-based aerospace simulation,"SimScale GmbH, Munich, Germany",48.1371079,11.5753822
+Supplier,Rockwell Collins Deutschland,Heidelberg,Germany,Avionics and systems,"Rockwell Collins Deutschland, Heidelberg, Germany",49.4093582,8.694724
+Supplier,FerroTec Europe,Frankfurt,Germany,Thermal management in aerospace,"FerroTec Europe, Frankfurt, Germany",50.1106444,8.6820917
+Supplier,ST Engineering Aerospace Solutions,Hamburg,Germany,Aircraft component MRO,"ST Engineering Aerospace Solutions, Hamburg, Germany",53.550341,10.000654
+Supplier,Zoller + Fröhlich,Wangen,Germany,Cable harnessing systems,"Zoller + Fröhlich, Wangen, Germany",48.6182515,7.4672164
+Supplier,SGL Carbon,Meitingen,Germany,Carbon fiber and composites,"SGL Carbon, Meitingen, Germany",48.5455295,10.8523018
+Supplier,Moog GmbH,Kirchheim unter Teck,Germany,Motion control and actuation,"Moog GmbH, Kirchheim unter Teck, Germany",48.6480545,9.4510227
+Supplier,Wittenstein SE,Igersheim,Germany,Gear systems for aerospace,"Wittenstein SE, Igersheim, Germany",49.493567,9.8179339
+Supplier,Aerotech Europe,Fürth,Germany,Motion control systems,"Aerotech Europe, Fürth, Germany",49.4885711,10.9587203
+Supplier,Precision Motors Deutsche Minebea,Villingen-Schwenningen,Germany,Precision motors,"Precision Motors Deutsche Minebea, Villingen-Schwenningen, Germany",48.063152,8.4929618
+Supplier,Harting Technology Group,Espelkamp,Germany,Electrical connectors,"Harting Technology Group, Espelkamp, Germany",52.3778041,8.6157377
+Supplier,Euro-Composites GmbH,Bitburg,Germany,Composite panels for aerospace,"Euro-Composites GmbH, Bitburg, Germany",49.9732762,6.524947
+Supplier,Senoplast Klepsch & Co,Rosenheim,Germany,Thermoplastics for interiors,"Senoplast Klepsch & Co, Rosenheim, Germany",47.8539273,12.127262
+Supplier,Nord-Micro,Frankfurt,Germany,Cabin pressure control systems,"Nord-Micro, Frankfurt, Germany",50.1106444,8.6820917
+Supplier,Mecano Components,Bielefeld,Germany,Electromechanical aerospace systems,"Mecano Components, Bielefeld, Germany",52.0191005,8.531007
+Supplier,Kraus & Naimer GmbH,Karlsruhe,Germany,Electrical switches,"Kraus & Naimer GmbH, Karlsruhe, Germany",49.0068705,8.4034195
+Supplier,Peters Group,Kempen,Germany,Protective coatings for aerospace,"Peters Group, Kempen, Germany",51.3642126,6.4195011
+Supplier,Fokker Elmo Germany,Hamburg,Germany,Electrical wiring interconnection systems,"Fokker Elmo Germany, Hamburg, Germany",53.550341,10.000654
+Supplier,ENAER (Empresa Nacional de Aeronáutica),Santiago,Chile,"Aircraft maintenance, manufacturing and modernization","ENAER (Empresa Nacional de Aeronáutica), Santiago, Chile",9.8694792,-83.7980749
+Supplier,DASAL (División de Aviones del Ejército de Chile),Rancagua,Chile,Military aircraft maintenance and logistics,"DASAL (División de Aviones del Ejército de Chile), Rancagua, Chile",-34.1702433,-70.740718
+Supplier,LATAM MRO,Santiago,Chile,"Aircraft maintenance, repair and overhaul services","LATAM MRO, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Sky Airline Maintenance,Santiago,Chile,Aircraft maintenance services,"Sky Airline Maintenance, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Aero Engineering,Santiago,Chile,Aircraft engineering and maintenance,"Aero Engineering, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Aviasur,Santiago,Chile,Business aviation and aircraft services,"Aviasur, Santiago, Chile",9.8694792,-83.7980749
+Supplier,FACh Maintenance Command,Quinta Normal,Chile,Chilean Air Force logistics and maintenance,"FACh Maintenance Command, Quinta Normal, Chile",-33.4282307,-70.6999357
+Supplier,Aeroservicio,Santiago,Chile,Ground handling and aviation support services,"Aeroservicio, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Aerocardal,Santiago,Chile,Business jet services and maintenance,"Aerocardal, Santiago, Chile",9.8694792,-83.7980749
+Supplier,RedCap Aviation,Antofagasta,Chile,Aircraft charter and MRO,"RedCap Aviation, Antofagasta, Chile",-23.6463741,-70.3980033
+Supplier,EcoJet Services,Santiago,Chile,Aircraft cleaning and minor maintenance,"EcoJet Services, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Asmar Aerospace Division,Talcahuano,Chile,Aerospace components and defense systems,"Asmar Aerospace Division, Talcahuano, Chile",-36.7144863,-73.1141087
+Supplier,Aeronet,Santiago,Chile,Aviation electronics and avionics services,"Aeronet, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Helisur,Puerto Montt,Chile,Helicopter services and maintenance,"Helisur, Puerto Montt, Chile",-41.471798,-72.9395915
+Supplier,AeroAmbulancias,Santiago,Chile,Air medical transport and aircraft support,"AeroAmbulancias, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Aerotransportes Especiales,Iquique,Chile,Cargo and aircraft servicing,"Aerotransportes Especiales, Iquique, Chile",-20.2140657,-70.1524646
+Supplier,CHC Helicopters Chile,Punta Arenas,Chile,Offshore helicopter and support services,"CHC Helicopters Chile, Punta Arenas, Chile",-53.1625688,-70.907822
+Supplier,Servicios Aéreos Kipreos,Concepción,Chile,Aviation charter and maintenance,"Servicios Aéreos Kipreos, Concepción, Chile",-36.8270698,-73.0502064
+Supplier,JetSmart MRO Base,Santiago,Chile,Aircraft maintenance and inspections,"JetSmart MRO Base, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Airman Aerospace,Santiago,Chile,Avionics and aircraft electronics,"Airman Aerospace, Santiago, Chile",9.8694792,-83.7980749
+Supplier,AMS Group Chile,Santiago,Chile,Maintenance engineering and logistics,"AMS Group Chile, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Servicios Aéreos SumaAir,Calama,Chile,Regional air services and maintenance,"Servicios Aéreos SumaAir, Calama, Chile",-22.4623917,-68.9272181
+Supplier,Flight Technics Chile,Santiago,Chile,Aircraft parts and component services,"Flight Technics Chile, Santiago, Chile",9.8694792,-83.7980749
+Supplier,South American Aircraft Corporation,Santiago,Chile,Aerospace supply chain support,"South American Aircraft Corporation, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Aerosupport Chile,Santiago,Chile,Logistics and aviation components,"Aerosupport Chile, Santiago, Chile",9.8694792,-83.7980749
+Supplier,Avtech Engineering,Valparaíso,Chile,Aviation component design and integration,"Avtech Engineering, Valparaíso, Chile",-33.0458456,-71.6196749
+Supplier,ENAER (Empresa Nacional de Aeronáutica),Santiago,Chile,"Aircraft maintenance, manufacturing and modernization","ENAER (Empresa Nacional de Aeronáutica), Santiago, Chile",9.8694792,-83.7980749
+Supplier,Leonardo S.p.A.,Rome,Italy,Aircraft and helicopter manufacturing,"Leonardo S.p.A., Rome, Italy",41.8933203,12.4829321
+Supplier,Avio Aero,Rivalta di Torino,Italy,Aerospace propulsion systems and components,"Avio Aero, Rivalta di Torino, Italy",45.034045,7.518419
+Supplier,Piaggio Aerospace,Villanova d'Albenga,Italy,Aircraft design and manufacturing,"Piaggio Aerospace, Villanova d'Albenga, Italy",44.0468362,8.1428461
+Supplier,Magnaghi Aeronautica,Naples,Italy,Landing gear and systems,"Magnaghi Aeronautica, Naples, Italy",40.8358846,14.2487679
+Supplier,O.M.A. S.p.A.,Foligno,Italy,Mechanical components and systems,"O.M.A. S.p.A., Foligno, Italy",42.9559744,12.7034782
+Supplier,Aerea S.p.A.,Turin,Italy,Aerostructures and subsystems,"Aerea S.p.A., Turin, Italy",45.0677551,7.6824892
+Supplier,Aero Sekur,Latina,Italy,Safety and environmental control systems,"Aero Sekur, Latina, Italy",41.4595261,13.0125912
+Supplier,UmbraGroup,Foligno,Italy,Ball screws and actuation systems,"UmbraGroup, Foligno, Italy",42.9559744,12.7034782
+Supplier,Aviolab S.r.l.,Turin,Italy,Precision aerospace engineering,"Aviolab S.r.l., Turin, Italy",45.0677551,7.6824892
+Supplier,Aerea G. di Grasso,Milan,Italy,Machined aerospace components,"Aerea G. di Grasso, Milan, Italy",45.4641943,9.1896346
+Supplier,Secondo Mona S.p.A.,Somma Lombardo,Italy,Fuel systems and landing gear,"Secondo Mona S.p.A., Somma Lombardo, Italy",45.6836207,8.7070874
+Supplier,Mecaer Aviation Group,Borgomanero,Italy,Landing gear and interiors,"Mecaer Aviation Group, Borgomanero, Italy",45.6989107,8.4623673
+Supplier,APR S.r.l.,Valperga,Italy,Avionics and mechanical components,"APR S.r.l., Valperga, Italy",45.3705918,7.6569215
+Supplier,Officine Meccaniche Irpine,Avellino,Italy,Precision machining for aerospace,"Officine Meccaniche Irpine, Avellino, Italy",40.9965446,15.140569
+Supplier,Dema S.p.A.,Naples,Italy,Aerostructures and engineering services,"Dema S.p.A., Naples, Italy",40.8358846,14.2487679
+Supplier,Vega Composites,Bologna,Italy,Composite parts for aerospace,"Vega Composites, Bologna, Italy",44.4938203,11.3426327
+Supplier,NCM S.p.A.,Modena,Italy,High precision mechanical components,"NCM S.p.A., Modena, Italy",44.5384728,10.9359609
+Supplier,Olicar S.p.A.,L'Aquila,Italy,MRO and engineering support,"Olicar S.p.A., L'Aquila, Italy",42.1368853,13.610341
+Supplier,Geven S.p.A.,Naples,Italy,Aircraft seating,"Geven S.p.A., Naples, Italy",40.8358846,14.2487679
+Supplier,Aerea Engineering S.r.l.,Rome,Italy,Aerospace design and prototyping,"Aerea Engineering S.r.l., Rome, Italy",41.8933203,12.4829321
+Supplier,CIRA (Italian Aerospace Research Centre),Capua,Italy,Research and technology development,"CIRA (Italian Aerospace Research Centre), Capua, Italy",41.1079984,14.2097176
+Supplier,HTS S.p.A.,Bergamo,Italy,Thermal systems for aerospace,"HTS S.p.A., Bergamo, Italy",45.7566557,9.7542192
+Supplier,Flyon Aero,Varese,Italy,Aircraft component manufacturing,"Flyon Aero, Varese, Italy",45.8397203,8.7541338
+Supplier,MB Aerospace Italy,Brescia,Italy,Turbine and engine parts,"MB Aerospace Italy, Brescia, Italy",45.7795804,10.425873
+Supplier,Tesi Engineering S.r.l.,Turin,Italy,Aerospace and defense design,"Tesi Engineering S.r.l., Turin, Italy",45.0677551,7.6824892
+Supplier,Aviosud Engineering,Brindisi,Italy,Small aircraft design and support,"Aviosud Engineering, Brindisi, Italy",40.6358599,17.6884975
+Supplier,Aerospace Engineering S.r.l.,Rome,Italy,Advanced mechanical design,"Aerospace Engineering S.r.l., Rome, Italy",41.8933203,12.4829321
+Supplier,Valvitalia Aerospace,Pavia,Italy,Valves and actuation systems,"Valvitalia Aerospace, Pavia, Italy",45.0368546,9.1378251
+Supplier,Oma Sud SpA,Capua,Italy,Aircraft maintenance and light aviation,"Oma Sud SpA, Capua, Italy",41.1079984,14.2097176
+Supplier,Thales Alenia Space Italy,Rome,Italy,Satellite and space systems,"Thales Alenia Space Italy, Rome, Italy",41.8933203,12.4829321
+Supplier,Cav Aerospace Italy,Turin,Italy,Machining and structural assemblies,"Cav Aerospace Italy, Turin, Italy",45.0677551,7.6824892
+Supplier,Trelleborg Sealing Solutions,Milan,Italy,Sealing components for aerospace,"Trelleborg Sealing Solutions, Milan, Italy",45.4641943,9.1896346
+Supplier,Siapa S.p.A.,Piacenza,Italy,Precision manufacturing for aerospace,"Siapa S.p.A., Piacenza, Italy",44.8476352,9.6665313
+Supplier,Magnaghi Aeronautica Group,Brindisi,Italy,Landing gear systems,"Magnaghi Aeronautica Group, Brindisi, Italy",40.6358599,17.6884975
+Supplier,Gambini Meccanica,Pesaro,Italy,Gears and aerospace components,"Gambini Meccanica, Pesaro, Italy",43.9098114,12.9131228
+Supplier,TTTech Auto Italy,Milan,Italy,Avionics and software systems,"TTTech Auto Italy, Milan, Italy",45.4641943,9.1896346
+Supplier,Tecnam Aircraft,Capua,Italy,Light aircraft manufacturing,"Tecnam Aircraft, Capua, Italy",41.1079984,14.2097176
+Supplier,AVIO S.p.A.,Colleferro,Italy,Space propulsion systems,"AVIO S.p.A., Colleferro, Italy",41.727033,13.0041576
+Supplier,Nuova Avioriprese,Rome,Italy,Aerial systems and sensors,"Nuova Avioriprese, Rome, Italy",41.8933203,12.4829321
+Supplier,Alta S.p.A.,Pisa,Italy,Space propulsion and aerospace R&D,"Alta S.p.A., Pisa, Italy",43.4714722,10.6797912
+Supplier,SIPAEL,Turin,Italy,Electromechanical aerospace systems,"SIPAEL, Turin, Italy",45.0677551,7.6824892
+Supplier,Alenia Aermacchi,Venegono,Italy,Military and training aircraft,"Alenia Aermacchi, Venegono, Italy",45.7380805,8.9017723
+Supplier,Turbocoating S.p.A.,Rubbiano,Italy,Coatings for turbine parts,"Turbocoating S.p.A., Rubbiano, Italy",44.6801893,10.0780096
+Supplier,Celin Avio S.r.l.,Naples,Italy,Cabin interiors and components,"Celin Avio S.r.l., Naples, Italy",40.8358846,14.2487679
+Supplier,AB Vision S.r.l.,Rome,Italy,Simulation and aerospace training,"AB Vision S.r.l., Rome, Italy",41.8933203,12.4829321
+Supplier,Bitron Group,Turin,Italy,Electromechanical systems,"Bitron Group, Turin, Italy",45.0677551,7.6824892
+Supplier,Angelantoni Test Technologies,Terni,Italy,Aerospace environmental test chambers,"Angelantoni Test Technologies, Terni, Italy",42.6539486,12.4396528
+Supplier,Aerosoft S.p.A.,Brindisi,Italy,Engineering and software development,"Aerosoft S.p.A., Brindisi, Italy",40.6358599,17.6884975
+Supplier,S.A.T.E S.r.l.,Venice,Italy,Aerospace control systems,"S.A.T.E S.r.l., Venice, Italy",45.4371908,12.3345898
+Supplier,Tecno In S.p.A.,Naples,Italy,Advanced composite materials,"Tecno In S.p.A., Naples, Italy",40.8358846,14.2487679
+Supplier,Meccanica Generale,Cremona,Italy,Precision machining,"Meccanica Generale, Cremona, Italy",45.2208641,10.037038
+Supplier,Compositex,Prato,Italy,Composite materials and aerospace laminates,"Compositex, Prato, Italy",43.9357181,11.0941473
+Supplier,Micron S.p.A.,Treviso,Italy,Fasteners and engineered parts,"Micron S.p.A., Treviso, Italy",45.8066913,12.2063158
+Supplier,Innova S.r.l.,Naples,Italy,Aerostructures and mechanical design,"Innova S.r.l., Naples, Italy",40.8358846,14.2487679
+Supplier,SGS Engineering S.r.l.,Bologna,Italy,Structural analysis and modeling,"SGS Engineering S.r.l., Bologna, Italy",44.4938203,11.3426327
+Supplier,Techno Sky,Rome,Italy,Avionics maintenance,"Techno Sky, Rome, Italy",41.8933203,12.4829321
+Supplier,Satiz Aerospace,Turin,Italy,Aerospace documentation and services,"Satiz Aerospace, Turin, Italy",45.0677551,7.6824892
+Supplier,SIDERMECCANICA S.r.l.,Salerno,Italy,Industrial aerospace machining,"SIDERMECCANICA S.r.l., Salerno, Italy",40.4194416,15.3106085
+Supplier,Advanced Composites Solutions,Milan,Italy,Composite aerospace parts,"Advanced Composites Solutions, Milan, Italy",45.4641943,9.1896346
+Supplier,Vitrociset,Rome,Italy,Aerospace systems integration,"Vitrociset, Rome, Italy",41.8933203,12.4829321
+Supplier,Sirio Panel,Milan,Italy,Cockpit control panels,"Sirio Panel, Milan, Italy",45.4641943,9.1896346
+Supplier,Cavicel,Milan,Italy,Specialty aerospace cables,"Cavicel, Milan, Italy",45.4641943,9.1896346
+Supplier,Meridionali Moulds,Naples,Italy,Injection molds for aerospace,"Meridionali Moulds, Naples, Italy",40.8358846,14.2487679
+Supplier,Tecnologie Avanzate,Rome,Italy,Systems engineering,"Tecnologie Avanzate, Rome, Italy",41.8933203,12.4829321
+Supplier,COESIA Group,Bologna,Italy,Automation for aerospace,"COESIA Group, Bologna, Italy",44.4938203,11.3426327
+Supplier,Tenova Pomini,Milan,Italy,Engineering and aerospace equipment,"Tenova Pomini, Milan, Italy",45.4641943,9.1896346
+Supplier,Isoclima,Padua,Italy,Aerospace and defense glazing,"Isoclima, Padua, Italy",45.4077172,11.8734455
+Supplier,Aeronavali Venezia,Venice,Italy,Aircraft conversion and heavy maintenance,"Aeronavali Venezia, Venice, Italy",45.4371908,12.3345898
+Supplier,Magneti Marelli Aerospace,Milan,Italy,Electronic and lighting systems,"Magneti Marelli Aerospace, Milan, Italy",45.4641943,9.1896346
+Supplier,SISMA S.p.A.,Vicenza,Italy,Laser manufacturing for aerospace,"SISMA S.p.A., Vicenza, Italy",45.6348591,11.4063543
+Supplier,Tesar S.p.A.,Brescia,Italy,Precision machining and tools,"Tesar S.p.A., Brescia, Italy",45.7795804,10.425873
+Supplier,Novotech Aerospace,Naples,Italy,Advanced composites R&D,"Novotech Aerospace, Naples, Italy",40.8358846,14.2487679
+Supplier,T&C Avio,Rome,Italy,Aerospace parts and structures,"T&C Avio, Rome, Italy",41.8933203,12.4829321
+Supplier,Airbus Operations S.L.,Getafe,Spain,Aircraft manufacturing and aerostructures,"Airbus Operations S.L., Getafe, Spain",40.3070639,-3.7331808
+Supplier,Aernnova Aerospace,Vitoria-Gasteiz,Spain,Aerostructures and engineering,"Aernnova Aerospace, Vitoria-Gasteiz, Spain",42.8465088,-2.6724025
+Supplier,Aciturri Aeronáutica,Miranda de Ebro,Spain,Aircraft components and aerostructures,"Aciturri Aeronáutica, Miranda de Ebro, Spain",42.6855632,-2.9478451
+Supplier,Alestis Aerospace,Seville,Spain,Fuselage and composite components,"Alestis Aerospace, Seville, Spain",37.3886303,-5.9953403
+Supplier,Indra Sistemas S.A.,Madrid,Spain,Avionics and defense systems,"Indra Sistemas S.A., Madrid, Spain",40.4167047,-3.7035825
+Supplier,ITP Aero,Zamudio,Spain,Aero engines and turbines,"ITP Aero, Zamudio, Spain",43.2827605,-2.8623645
+Supplier,Grupo TAM,Getafe,Spain,Aerospace machining and components,"Grupo TAM, Getafe, Spain",40.3070639,-3.7331808
+Supplier,CT Ingenieros,Madrid,Spain,Engineering services for aerospace,"CT Ingenieros, Madrid, Spain",40.4167047,-3.7035825
+Supplier,CATEC,Seville,Spain,Aerospace R&D and innovation,"CATEC, Seville, Spain",37.3886303,-5.9953403
+Supplier,Aerospace Engineering Group,Madrid,Spain,Engineering services and analysis,"Aerospace Engineering Group, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Aerospace & Defense Meetings Sevilla,Seville,Spain,Industry cluster and networking,"Aerospace & Defense Meetings Sevilla, Seville, Spain",37.3886303,-5.9953403
+Supplier,Héroux-Devtek Spain,Seville,Spain,Landing gear components,"Héroux-Devtek Spain, Seville, Spain",37.3886303,-5.9953403
+Supplier,Tekniker,Eibar,Spain,Advanced manufacturing and R&D,"Tekniker, Eibar, Spain",43.1842839,-2.4732748
+Supplier,Egile Mechanics,Elgoibar,Spain,Precision machining for aerospace,"Egile Mechanics, Elgoibar, Spain",43.2143558,-2.4168588
+Supplier,Albastar,Alava,Spain,Composite and structural components,"Albastar, Alava, Spain",42.8440722,-2.6820829
+Supplier,Sener Aerospace,Getxo,Spain,Aerospace systems and integration,"Sener Aerospace, Getxo, Spain",43.3479409,-3.0087671
+Supplier,M&M Group,Illescas,Spain,Machined parts for aerospace,"M&M Group, Illescas, Spain",40.1248436,-3.8492688
+Supplier,Aertec Solutions,Malaga,Spain,Engineering and airport systems,"Aertec Solutions, Malaga, Spain",36.7213028,-4.4216366
+Supplier,Anteral,Navarra,Spain,Antennas and RF systems for aerospace,"Anteral, Navarra, Spain",42.6125488,-1.8307877
+Supplier,Advanced Composite Group Spain,Madrid,Spain,Composite material production,"Advanced Composite Group Spain, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Titania Ensayos y Proyectos,El Puerto de Santa María,Spain,Aerospace materials testing,"Titania Ensayos y Proyectos, El Puerto de Santa María, Spain",36.6004006,-6.2252702
+Supplier,Loxin 2002 S.L.,Pamplona,Spain,Automation and robotics for aerospace,"Loxin 2002 S.L., Pamplona, Spain",42.815686,-1.6522353
+Supplier,GMV Aerospace and Defence,Madrid,Spain,Flight systems and avionics,"GMV Aerospace and Defence, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Maps Ibérica,Madrid,Spain,Composite parts and tooling,"Maps Ibérica, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Airgrup,Seville,Spain,Hydraulic and mechanical aerospace systems,"Airgrup, Seville, Spain",37.3886303,-5.9953403
+Supplier,CINSA,Valladolid,Spain,Machined aerospace components,"CINSA, Valladolid, Spain",41.6521807,-4.728605
+Supplier,ARQUIMEA,San Cristóbal de La Laguna,Spain,Electronic and electromechanical systems,"ARQUIMEA, San Cristóbal de La Laguna, Spain",28.4857715,-16.3159422
+Supplier,ARIES Ingeniería,Madrid,Spain,Simulation and aerospace engineering,"ARIES Ingeniería, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Zener Aerospace,Madrid,Spain,Electrical systems and integration,"Zener Aerospace, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Melcom Industrial,Barcelona,Spain,Aerospace electrical systems,"Melcom Industrial, Barcelona, Spain",41.3825802,2.177073
+Supplier,Gaerum,Murcia,Spain,Unmanned aerial systems,"Gaerum, Murcia, Spain",37.9923795,-1.1305431
+Supplier,ALTRAN Spain,Madrid,Spain,Aerospace engineering consulting,"ALTRAN Spain, Madrid, Spain",40.4167047,-3.7035825
+Supplier,ADES Technologies,Madrid,Spain,Control systems for aerospace,"ADES Technologies, Madrid, Spain",40.4167047,-3.7035825
+Supplier,ALESTIS Sevilla,San Pablo,Spain,Composite aerostructures,"ALESTIS Sevilla, San Pablo, Spain",-23.5506507,-46.6333824
+Supplier,SOFITEC,El Puerto de Santa María,Spain,Aircraft interiors and mechanical components,"SOFITEC, El Puerto de Santa María, Spain",36.6004006,-6.2252702
+Supplier,Tecnatom,Madrid,Spain,NDT and inspection systems,"Tecnatom, Madrid, Spain",40.4167047,-3.7035825
+Supplier,AERTEC Solutions,Seville,Spain,Engineering and MRO support,"AERTEC Solutions, Seville, Spain",37.3886303,-5.9953403
+Supplier,Baluarte Aerospace,Madrid,Spain,Defense and space engineering,"Baluarte Aerospace, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Deimos Space,Puertollano,Spain,Space systems and aerospace engineering,"Deimos Space, Puertollano, Spain",38.6852161,-4.1111749
+Supplier,UCAM HiTech,Murcia,Spain,Advanced aerospace manufacturing,"UCAM HiTech, Murcia, Spain",37.9923795,-1.1305431
+Supplier,Airtronic,Madrid,Spain,Aircraft instrumentation and systems,"Airtronic, Madrid, Spain",40.4167047,-3.7035825
+Supplier,IDOM Aerospace,Bilbao,Spain,Engineering and design services,"IDOM Aerospace, Bilbao, Spain",43.2630018,-2.9350039
+Supplier,IDR/UPM,Madrid,Spain,University-based aerospace research,"IDR/UPM, Madrid, Spain",40.4167047,-3.7035825
+Supplier,INASOR,Zaragoza,Spain,Industrial aerospace components,"INASOR, Zaragoza, Spain",41.6521342,-0.8809428
+Supplier,Applus+ Laboratories,Barcelona,Spain,Testing and certification,"Applus+ Laboratories, Barcelona, Spain",41.3825802,2.177073
+Supplier,Trimek,Álava,Spain,Precision metrology and aerospace tools,"Trimek, Álava, Spain",42.8440722,-2.6820829
+Supplier,TEAMS S.L.,Madrid,Spain,Aerospace training and engineering,"TEAMS S.L., Madrid, Spain",40.4167047,-3.7035825
+Supplier,Lauko Systems,Barcelona,Spain,Electronic systems for aerospace,"Lauko Systems, Barcelona, Spain",41.3825802,2.177073
+Supplier,Orbital Critical Systems,Barcelona,Spain,Critical software and systems,"Orbital Critical Systems, Barcelona, Spain",41.3825802,2.177073
+Supplier,Nervión Aerospace,Bilbao,Spain,Structural aerospace components,"Nervión Aerospace, Bilbao, Spain",43.2630018,-2.9350039
+Supplier,Inespasa,Malaga,Spain,CNC machining and assembly,"Inespasa, Malaga, Spain",36.7213028,-4.4216366
+Supplier,ITG – Technological Institute of Galicia,A Coruña,Spain,Innovation and aerospace R&D,"ITG – Technological Institute of Galicia, A Coruña, Spain",43.3709703,-8.3959425
+Supplier,Caldetec,Barcelona,Spain,Aircraft cabin components,"Caldetec, Barcelona, Spain",41.3825802,2.177073
+Supplier,Trelleborg Spain,Barcelona,Spain,Sealing and damping systems,"Trelleborg Spain, Barcelona, Spain",41.3825802,2.177073
+Supplier,Aciturri Assembly,Seville,Spain,Composite assembly and integration,"Aciturri Assembly, Seville, Spain",37.3886303,-5.9953403
+Supplier,IK4 Research Alliance,Basque Country,Spain,Aerospace research and development,"IK4 Research Alliance, Basque Country, Spain",42.7286531,-1.9738375
+Supplier,CATEC Andalusia,Seville,Spain,UAVs and aerospace innovation,"CATEC Andalusia, Seville, Spain",37.3886303,-5.9953403
+Supplier,Talleres Ginés,Murcia,Spain,Aerospace machining,"Talleres Ginés, Murcia, Spain",37.9923795,-1.1305431
+Supplier,Advanced Manufacturing Center,Zaragoza,Spain,Aerospace AM and research,"Advanced Manufacturing Center, Zaragoza, Spain",41.6521342,-0.8809428
+Supplier,Grupo Sicnova,Jaén,Spain,Additive manufacturing solutions,"Grupo Sicnova, Jaén, Spain",37.9557275,-3.4920556
+Supplier,Innitius,Bilbao,Spain,Diagnostic and aerospace support,"Innitius, Bilbao, Spain",43.2630018,-2.9350039
+Supplier,GTD Sistemas,Barcelona,Spain,Software systems for aerospace,"GTD Sistemas, Barcelona, Spain",41.3825802,2.177073
+Supplier,Indaero Grupo Emergy,Seville,Spain,Precision mechanical parts,"Indaero Grupo Emergy, Seville, Spain",37.3886303,-5.9953403
+Supplier,Aerospace Cluster of Madrid,Madrid,Spain,Cluster of aerospace companies,"Aerospace Cluster of Madrid, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Satlantis,Bilbao,Spain,Space imaging systems,"Satlantis, Bilbao, Spain",43.2630018,-2.9350039
+Supplier,Seadrone,Gijón,Spain,UAV and ROV systems,"Seadrone, Gijón, Spain",43.5449422,-5.66275
+Supplier,Titania Aero,Cádiz,Spain,Composite inspection services,"Titania Aero, Cádiz, Spain",36.5297438,-6.2928976
+Supplier,Lucta Aerospace,Barcelona,Spain,Aerospace materials,"Lucta Aerospace, Barcelona, Spain",41.3825802,2.177073
+Supplier,Optiva Media,Madrid,Spain,Software and systems integration,"Optiva Media, Madrid, Spain",40.4167047,-3.7035825
+Supplier,Microintex,Seville,Spain,Electronic assemblies,"Microintex, Seville, Spain",37.3886303,-5.9953403
+Supplier,Nanogap,Santiago de Compostela,Spain,Nanomaterials for aerospace,"Nanogap, Santiago de Compostela, Spain",42.8804219,-8.5458608
+Supplier,ICFO – Institute of Photonic Sciences,Castelldefels,Spain,Photonics and aerospace R&D,"ICFO – Institute of Photonic Sciences, Castelldefels, Spain",41.2861022,1.9824173
+Supplier,GTD Aerospace,Barcelona,Spain,Space mission support systems,"GTD Aerospace, Barcelona, Spain",41.3825802,2.177073
+Supplier,FAdeA (Fábrica Argentina de Aviones),Córdoba,Argentina,Aircraft manufacturing and maintenance,"FAdeA (Fábrica Argentina de Aviones), Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,INVAP S.E.,San Carlos de Bariloche,Argentina,Satellites and aerospace systems,"INVAP S.E., San Carlos de Bariloche, Argentina",-41.1334781,-71.3101474
+Supplier,Aero Mantenimiento S.A.,Buenos Aires,Argentina,Aircraft maintenance and support,"Aero Mantenimiento S.A., Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,FixView S.A.,Buenos Aires,Argentina,Aerospace camera and optics systems,"FixView S.A., Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Redimec S.R.L.,Tandil,Argentina,Avionics and navigation systems,"Redimec S.R.L., Tandil, Argentina",-37.3282887,-59.1356957
+Supplier,Industrias Metalúrgicas Pescarmona,Mendoza,Argentina,Aerospace structures and equipment,"Industrias Metalúrgicas Pescarmona, Mendoza, Argentina",-34.787093,-68.4381868
+Supplier,IUA - Instituto Universitario Aeronáutico,Córdoba,Argentina,Aerospace research and education,"IUA - Instituto Universitario Aeronáutico, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,Avian Líneas Aéreas,Buenos Aires,Argentina,Aircraft services and operations,"Avian Líneas Aéreas, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Lade - Líneas Aéreas del Estado,Buenos Aires,Argentina,Military aviation and logistics,"Lade - Líneas Aéreas del Estado, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Tandanor S.A.C.I. y N.,Buenos Aires,Argentina,Defense and aerospace engineering,"Tandanor S.A.C.I. y N., Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Helisul Argentina,Rosario,Argentina,Helicopter services and support,"Helisul Argentina, Rosario, Argentina",-32.9593609,-60.6617024
+Supplier,Condor Aviones,La Rioja,Argentina,Light aircraft design and construction,"Condor Aviones, La Rioja, Argentina",42.2814642,-2.482805
+Supplier,Innodata,Buenos Aires,Argentina,Engineering services for aerospace,"Innodata, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Flightcare Argentina,Buenos Aires,Argentina,Aircraft ground services,"Flightcare Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,SAPA Argentina,Buenos Aires,Argentina,Defense logistics and aerospace parts,"SAPA Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Universidad Nacional de Córdoba,Córdoba,Argentina,Aerospace engineering programs,"Universidad Nacional de Córdoba, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,Avitech S.A.,Buenos Aires,Argentina,Aerospace systems integration,"Avitech S.A., Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,INTA - Instituto Nacional de Tecnología Aeroespacial,Córdoba,Argentina,Aerospace research and development,"INTA - Instituto Nacional de Tecnología Aeroespacial, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,Aeronautical Cluster Córdoba,Córdoba,Argentina,Regional aerospace suppliers cluster,"Aeronautical Cluster Córdoba, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,UOM - Unión Obrera Metalúrgica,Córdoba,Argentina,Precision metal parts manufacturing,"UOM - Unión Obrera Metalúrgica, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,CONAE - Comisión Nacional de Actividades Espaciales,Córdoba,Argentina,National space agency,"CONAE - Comisión Nacional de Actividades Espaciales, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,EMBRAER Argentina,Buenos Aires,Argentina,Aircraft components and maintenance,"EMBRAER Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Sapa Placencia Argentina,Buenos Aires,Argentina,Machined aerospace components,"Sapa Placencia Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Aerotec Argentina,Mendoza,Argentina,Light aircraft manufacturing,"Aerotec Argentina, Mendoza, Argentina",-34.787093,-68.4381868
+Supplier,ITT Surfaces Argentina,Buenos Aires,Argentina,Coatings for aerospace parts,"ITT Surfaces Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Centro de Ensayos de Alta Tecnología,Buenos Aires,Argentina,Material and equipment testing,"Centro de Ensayos de Alta Tecnología, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Lia Aerospace,Buenos Aires,Argentina,Reusable rockets and propulsion,"Lia Aerospace, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Aviabue S.A.,Buenos Aires,Argentina,Aircraft component support,"Aviabue S.A., Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Grupo Gihon,Santa Fe,Argentina,Materials and aerospace R&D,"Grupo Gihon, Santa Fe, Argentina",-30.3154739,-61.1645076
+Supplier,Universidad Nacional del Centro,Tandil,Argentina,Aerospace education and research,"Universidad Nacional del Centro, Tandil, Argentina",-37.3282887,-59.1356957
+Supplier,SAAB Argentina,Buenos Aires,Argentina,Defense electronics and systems,"SAAB Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Aviabue Maintenance,Buenos Aires,Argentina,Aircraft engine and system maintenance,"Aviabue Maintenance, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,PyMEs Aeroespaciales Córdoba,Córdoba,Argentina,Small and medium aerospace firms,"PyMEs Aeroespaciales Córdoba, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,Tecnatom Argentina,Buenos Aires,Argentina,Non-destructive testing and aerospace systems,"Tecnatom Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,UADE Aerospace Lab,Buenos Aires,Argentina,Aerospace R&D,"UADE Aerospace Lab, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,INDAR Argentina,Buenos Aires,Argentina,Electric motors for aerospace,"INDAR Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Gestair Argentina,Buenos Aires,Argentina,Aircraft management and maintenance,"Gestair Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Helisul Mantenimiento,Buenos Aires,Argentina,Helicopter MRO,"Helisul Mantenimiento, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,DAHER Argentina,Buenos Aires,Argentina,Aerostructure supply and logistics,"DAHER Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,SENER Argentina,Buenos Aires,Argentina,Engineering and aerospace systems,"SENER Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Rheo Engineering,Buenos Aires,Argentina,Aerospace design and simulation,"Rheo Engineering, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,AvAir Argentina,Buenos Aires,Argentina,Parts supply and aircraft logistics,"AvAir Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Engineering Aircraft Argentina,Buenos Aires,Argentina,Component overhaul and repair,"Engineering Aircraft Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Servicios Aéreos Patagónicos,Neuquén,Argentina,Regional aircraft services,"Servicios Aéreos Patagónicos, Neuquén, Argentina",-38.3695057,-69.832275
+Supplier,Mecanosur,Buenos Aires,Argentina,Precision manufacturing,"Mecanosur, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Aeronautical Engineers,Buenos Aires,Argentina,Cargo conversion and parts,"Aeronautical Engineers, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,ALTA Argentina,Buenos Aires,Argentina,Aerospace industry association,"ALTA Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Escuela de Aviación Militar,Córdoba,Argentina,Training for military aviation,"Escuela de Aviación Militar, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,X-Dron,Buenos Aires,Argentina,Drone and UAV development,"X-Dron, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Mecha Aerospace,Mendoza,Argentina,Mechanical aerospace components,"Mecha Aerospace, Mendoza, Argentina",-34.787093,-68.4381868
+Supplier,Latina Aerospace,Buenos Aires,Argentina,Engineering and support,"Latina Aerospace, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,PetroAire,Córdoba,Argentina,Fuel and fluid systems,"PetroAire, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,INOVA Aeroespacial,Buenos Aires,Argentina,Innovation in aerospace systems,"INOVA Aeroespacial, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Centro Nacional de Investigaciones Aeroespaciales,Córdoba,Argentina,Aerospace research,"Centro Nacional de Investigaciones Aeroespaciales, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,DIMEC,Córdoba,Argentina,Mechanical components for aviation,"DIMEC, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,DYNATEC,Buenos Aires,Argentina,Defense and aerospace electronics,"DYNATEC, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Techint Aerospace,Buenos Aires,Argentina,Engineering solutions,"Techint Aerospace, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,ARC Aerospace,Buenos Aires,Argentina,Aircraft parts distribution,"ARC Aerospace, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,MAHLE Argentina,Buenos Aires,Argentina,Engine components,"MAHLE Argentina, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Centro Atómico Bariloche,Bariloche,Argentina,Advanced aerospace materials,"Centro Atómico Bariloche, Bariloche, Argentina",-41.1334781,-71.3101474
+Supplier,NewCo Aircraft Maintenance,Buenos Aires,Argentina,MRO and aircraft line support,"NewCo Aircraft Maintenance, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Cotecna Aerospace,Buenos Aires,Argentina,Inspection and certification,"Cotecna Aerospace, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,EMT S.A.,Rosario,Argentina,Mechatronic aerospace systems,"EMT S.A., Rosario, Argentina",-32.9593609,-60.6617024
+Supplier,UMET - Universidad Metropolitana,Buenos Aires,Argentina,Education and aerospace R&D,"UMET - Universidad Metropolitana, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,UNSAM - Universidad de San Martín,Buenos Aires,Argentina,Technology and aerospace,"UNSAM - Universidad de San Martín, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,FMA Córdoba,Córdoba,Argentina,Military aircraft systems,"FMA Córdoba, Córdoba, Argentina",37.8845813,-4.7760138
+Supplier,ME3D,Buenos Aires,Argentina,3D printed aerospace parts,"ME3D, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Sistemas Integrales de Aviación,Buenos Aires,Argentina,Aviation engineering,"Sistemas Integrales de Aviación, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Grupo Quanta,Buenos Aires,Argentina,Composite and structural parts,"Grupo Quanta, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Escuela Técnica Aeronáutica,Buenos Aires,Argentina,Aerospace vocational training,"Escuela Técnica Aeronáutica, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,Astillero Río Santiago,Ensenada,Argentina,Defense and aerospace metalwork,"Astillero Río Santiago, Ensenada, Argentina",31.8658887,-116.602983
+Supplier,UAV Latam,Buenos Aires,Argentina,UAV development and integration,"UAV Latam, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,ARSA Aerospace,Buenos Aires,Argentina,Component assembly and parts,"ARSA Aerospace, Buenos Aires, Argentina",-34.6083696,-58.4440583
+Supplier,CIAC (Corporación de la Industria Aeronáutica de Colombia),Bogotá,Colombia,Aircraft maintenance and aerospace manufacturing,"CIAC (Corporación de la Industria Aeronáutica de Colombia), Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aerospace Technology & Consulting S.A.S.,Bogotá,Colombia,Engineering and aerospace consulting,"Aerospace Technology & Consulting S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aerospace Solutions Colombia,Bogotá,Colombia,Aircraft component supply and repair,"Aerospace Solutions Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,SATENA (Servicio Aéreo a Territorios Nacionales),Bogotá,Colombia,Government aviation and support,"SATENA (Servicio Aéreo a Territorios Nacionales), Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Avior Aerospace Services,Bogotá,Colombia,Aircraft parts and MRO services,"Avior Aerospace Services, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,AerCaribe S.A.S.,Bogotá,Colombia,Cargo aircraft maintenance and logistics,"AerCaribe S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Helistar S.A.S.,Medellín,Colombia,Helicopter services and MRO,"Helistar S.A.S., Medellín, Colombia",6.2697324,-75.6025597
+Supplier,Aerosupport Colombia,Cali,Colombia,Aerospace supply and logistics,"Aerosupport Colombia, Cali, Colombia",3.4108435,-76.5812127
+Supplier,Redwings Aerospace,Bogotá,Colombia,Component repair and overhauls,"Redwings Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aerotécnicos S.A.S.,Medellín,Colombia,Aircraft maintenance and repair,"Aerotécnicos S.A.S., Medellín, Colombia",6.2697324,-75.6025597
+Supplier,Aerolift S.A.S.,Bogotá,Colombia,Specialized aviation and support services,"Aerolift S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Helicol S.A.S.,Bogotá,Colombia,Helicopter and oil sector aviation support,"Helicol S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Colombia Aeropartes,Bogotá,Colombia,Aircraft components distribution,"Colombia Aeropartes, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aviazion S.A.S.,Bogotá,Colombia,MRO and logistics support,"Aviazion S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Avianca MRO,Rionegro,Colombia,Full-service MRO for commercial aircraft,"Avianca MRO, Rionegro, Colombia",6.1536166,-75.3741691
+Supplier,Asociación Colombiana de Industrias Aeroespaciales,Bogotá,Colombia,Aerospace industry promotion,"Asociación Colombiana de Industrias Aeroespaciales, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,MRO Aeronáutico S.A.S.,Bogotá,Colombia,Component repair and aircraft service,"MRO Aeronáutico S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Avionics Engineering S.A.S.,Bogotá,Colombia,Avionics installation and services,"Avionics Engineering S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,SERACIS Aerospace,Bogotá,Colombia,Military and civil aircraft repair,"SERACIS Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Columbiana de Componentes,Bogotá,Colombia,Component fabrication and assembly,"Columbiana de Componentes, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aerocivil Colombia,Bogotá,Colombia,Civil aviation regulation and technical support,"Aerocivil Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,UAV LATAM Colombia,Bogotá,Colombia,Drone manufacturing and integration,"UAV LATAM Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aeronautical Systems Group,Bogotá,Colombia,Defense and aerospace supply chain,"Aeronautical Systems Group, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,SACO Aeroespacial,Bogotá,Colombia,Precision metal fabrication,"SACO Aeroespacial, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Ecopetrol Aviation Division,Bogotá,Colombia,Aviation fuel and systems,"Ecopetrol Aviation Division, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Airplan Colombia,Medellín,Colombia,Airport and airfield systems,"Airplan Colombia, Medellín, Colombia",6.2697324,-75.6025597
+Supplier,Aerolineas de Antioquia MRO,Medellín,Colombia,Aircraft inspections and services,"Aerolineas de Antioquia MRO, Medellín, Colombia",6.2697324,-75.6025597
+Supplier,Raptor Aerospace,Bogotá,Colombia,Light aircraft and aerospace systems,"Raptor Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Universidad Pontificia Bolivariana Aerospace Group,Medellín,Colombia,R&D and aerospace education,"Universidad Pontificia Bolivariana Aerospace Group, Medellín, Colombia",6.2697324,-75.6025597
+Supplier,SAB Aerospace Colombia,Cali,Colombia,Design and composite materials,"SAB Aerospace Colombia, Cali, Colombia",3.4108435,-76.5812127
+Supplier,Universidad de San Buenaventura Aeroespacial,Cali,Colombia,Aerospace engineering program,"Universidad de San Buenaventura Aeroespacial, Cali, Colombia",3.4108435,-76.5812127
+Supplier,Tecnoaviones S.A.S.,Bogotá,Colombia,Aircraft electronics and repair,"Tecnoaviones S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Skypro Colombia,Bogotá,Colombia,Avionics maintenance,"Skypro Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Andes Aerospace,Bogotá,Colombia,Components manufacturing,"Andes Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,MECAERO,Cali,Colombia,Machining and precision aerospace parts,"MECAERO, Cali, Colombia",3.4108435,-76.5812127
+Supplier,Aeronáutica de la Sabana,Bogotá,Colombia,Aircraft maintenance school,"Aeronáutica de la Sabana, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Universidad Militar Nueva Granada,Bogotá,Colombia,Aerospace and defense engineering,"Universidad Militar Nueva Granada, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,COTECMAR,Cartagena,Colombia,Marine and aerospace defense systems,"COTECMAR, Cartagena, Colombia",10.4265566,-75.5441671
+Supplier,Aviaservice Colombia,Bogotá,Colombia,Aircraft leasing and parts,"Aviaservice Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,COLOMBIA DRONE SYSTEMS,Bogotá,Colombia,UAV development,"COLOMBIA DRONE SYSTEMS, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,ATAC Aerospace,Bogotá,Colombia,Training and aerospace components,"ATAC Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Escuela de Aviación del Pacífico,Cali,Colombia,Technical aviation training,"Escuela de Aviación del Pacífico, Cali, Colombia",3.4108435,-76.5812127
+Supplier,Servicios Aeronáuticos Integrados,Medellín,Colombia,Aircraft engineering services,"Servicios Aeronáuticos Integrados, Medellín, Colombia",6.2697324,-75.6025597
+Supplier,Grupo Aeroandino,Palmira,Colombia,Ultralight aircraft design,"Grupo Aeroandino, Palmira, Colombia",-21.455867,-43.5522107
+Supplier,Global Aerospace Colombia,Bogotá,Colombia,Aerospace and aviation parts,"Global Aerospace Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aeronáutica Innovación,Medellín,Colombia,Aerospace startup and UAVs,"Aeronáutica Innovación, Medellín, Colombia",6.2697324,-75.6025597
+Supplier,Helitec Group,Bogotá,Colombia,Rotary wing aircraft services,"Helitec Group, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Fuerza Aérea Colombiana CAMAN,Madrid (Cundinamarca),Colombia,Military MRO and engineering,"Fuerza Aérea Colombiana CAMAN, Madrid (Cundinamarca), Colombia",4.736726,-74.2654685
+Supplier,SAVI Aerospace,Bogotá,Colombia,Avionics integration,"SAVI Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Grupo ARCE,Bogotá,Colombia,Aircraft interiors,"Grupo ARCE, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,CIMAC,Bogotá,Colombia,Metal forming and aerospace systems,"CIMAC, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Aero Systems Latinoamérica,Bogotá,Colombia,Cabin interiors and components,"Aero Systems Latinoamérica, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Universidad Nacional de Colombia Aerospace Lab,Bogotá,Colombia,Research and prototyping,"Universidad Nacional de Colombia Aerospace Lab, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Coavim Aerospace,Cali,Colombia,Light aircraft systems,"Coavim Aerospace, Cali, Colombia",3.4108435,-76.5812127
+Supplier,Universidad de Antioquia R&D,Medellín,Colombia,Technology and aerospace,"Universidad de Antioquia R&D, Medellín, Colombia",6.2697324,-75.6025597
+Supplier,Aeronaves del Llano,Villavicencio,Colombia,Cargo and MRO,"Aeronaves del Llano, Villavicencio, Colombia",4.1347644,-73.6201517
+Supplier,Delta Service Aircraft Colombia,Bogotá,Colombia,Technical inspections,"Delta Service Aircraft Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Sky Avionics,Bogotá,Colombia,Avionics repair and installation,"Sky Avionics, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,CAFAM Aeronautical Technical Center,Bogotá,Colombia,Aircraft technician training,"CAFAM Aeronautical Technical Center, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Centro Aeronáutico de Colombia,Bogotá,Colombia,Vocational aerospace training,"Centro Aeronáutico de Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,ColDron Aerospace,Bogotá,Colombia,Drone manufacturing and training,"ColDron Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Ingeniería de Mantenimiento Aeronáutico,Bogotá,Colombia,Aircraft mechanical services,"Ingeniería de Mantenimiento Aeronáutico, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Airtech Group Colombia,Bogotá,Colombia,Aviation logistics,"Airtech Group Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,RCM Aerospace,Bogotá,Colombia,Tooling and mechanical services,"RCM Aerospace, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Universidad ECCI Aerospace Research,Bogotá,Colombia,Engineering and simulation,"Universidad ECCI Aerospace Research, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Helicopteros de los Andes,Bogotá,Colombia,Helicopter transport and services,"Helicopteros de los Andes, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,AeroInnova,Bogotá,Colombia,Innovation in UAVs and aerospace,"AeroInnova, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Serviaéreo S.A.S.,Bogotá,Colombia,Aircraft and helicopter repair,"Serviaéreo S.A.S., Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,FlyTecno MRO,Bogotá,Colombia,Maintenance and overhaul,"FlyTecno MRO, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,AERO Colombia Systems,Bogotá,Colombia,Composite aerospace panels,"AERO Colombia Systems, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,MAINT Colombia,Bogotá,Colombia,Aircraft structural repair,"MAINT Colombia, Bogotá, Colombia",4.6533844,-74.0836331
+Supplier,Denel Aeronautics,Kempton Park,South Africa,Aircraft manufacturing and MRO services,"Denel Aeronautics, Kempton Park, South Africa",-26.0964372,28.2336325
+Supplier,Aerosud Aviation,Pretoria,South Africa,Aerostructure manufacturing and aerospace components,"Aerosud Aviation, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Paramount Aerospace Industries,Johannesburg,South Africa,Aircraft systems and defense aerospace manufacturing,"Paramount Aerospace Industries, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Safomar Aviation,Johannesburg,South Africa,"Aviation sales, MRO, and avionics","Safomar Aviation, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Airforce Base Langebaanweg,Langebaan,South Africa,Military aircraft maintenance,"Airforce Base Langebaanweg, Langebaan, South Africa",-33.090717,18.034889
+Supplier,South African Airways Technical,Johannesburg,South Africa,Aircraft maintenance and engineering,"South African Airways Technical, Johannesburg, South Africa",-26.205,28.049722
+Supplier,CTC Aviation Training,Cape Town,South Africa,Flight training and aircraft engineering,"CTC Aviation Training, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,National Aerospace Centre,Johannesburg,South Africa,Aerospace research and development,"National Aerospace Centre, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Rheinmetall Denel Munition,Somerset West,South Africa,Defense aerospace components and munitions,"Rheinmetall Denel Munition, Somerset West, South Africa",-34.0822195,18.8489342
+Supplier,Alpine Aviation,Johannesburg,South Africa,Aviation solutions and helicopter services,"Alpine Aviation, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Mistral Aviation,Johannesburg,South Africa,Aircraft support and services,"Mistral Aviation, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Cobham Aviation Services,Cape Town,South Africa,Aerospace surveillance and communication systems,"Cobham Aviation Services, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,South African Civil Aviation Authority,Midrand,South Africa,Aircraft regulation and aerospace services,"South African Civil Aviation Authority, Midrand, South Africa",-25.999262,28.125912
+Supplier,Aerospace Industry Support Initiative (AISI),Pretoria,South Africa,Aerospace cluster development,"Aerospace Industry Support Initiative (AISI), Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,SA Airlink Engineering,Johannesburg,South Africa,Aircraft maintenance services,"SA Airlink Engineering, Johannesburg, South Africa",-26.205,28.049722
+Supplier,South African Air Force Base Waterkloof,Pretoria,South Africa,Military aircraft MRO,"South African Air Force Base Waterkloof, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,The Avionics Shop,Johannesburg,South Africa,Avionics installation and repair,"The Avionics Shop, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Global Aviation Operations,Johannesburg,South Africa,MRO and aircraft fleet management,"Global Aviation Operations, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Dart Aeronautical Services,Cape Town,South Africa,Aircraft maintenance and inspection,"Dart Aeronautical Services, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Comair Engineering,Johannesburg,South Africa,Aircraft repair and maintenance,"Comair Engineering, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Wings 'n Things,Johannesburg,South Africa,Aircraft accessories and equipment,"Wings 'n Things, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Aero Electrical Services,Cape Town,South Africa,Avionics and electrical repairs,"Aero Electrical Services, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Sakhikamva Foundation,Cape Town,South Africa,Aerospace education and outreach,"Sakhikamva Foundation, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Avcon Jet Africa,Cape Town,South Africa,Aircraft management and engineering,"Avcon Jet Africa, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,ExecuJet MRO Services,Johannesburg,South Africa,Business jet maintenance and modifications,"ExecuJet MRO Services, Johannesburg, South Africa",-26.205,28.049722
+Supplier,DC Aviation Group,Cape Town,South Africa,Business aviation and MRO,"DC Aviation Group, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,AVIC International South Africa,Johannesburg,South Africa,Aircraft and component supply,"AVIC International South Africa, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Pegasus Universal Aerospace,Pretoria,South Africa,VTOL aircraft development,"Pegasus Universal Aerospace, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Cavok Aviation Training,Johannesburg,South Africa,Aircraft systems and technical training,"Cavok Aviation Training, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Zingela Avionics,Johannesburg,South Africa,Avionics testing and certification,"Zingela Avionics, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Trac-Tech,Cape Town,South Africa,Airport systems and runway monitoring,"Trac-Tech, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,MegChem,Secunda,South Africa,Engineering for aerospace and aviation,"MegChem, Secunda, South Africa",-26.516111,29.202778
+Supplier,Avex Air,Johannesburg,South Africa,Aircraft maintenance and avionics,"Avex Air, Johannesburg, South Africa",-26.205,28.049722
+Supplier,DCD Protected Mobility,Isando,South Africa,Defense and aerospace vehicle integration,"DCD Protected Mobility, Isando, South Africa",-26.1353958,28.2218742
+Supplier,Qwest Airparts,Johannesburg,South Africa,Aircraft parts supply,"Qwest Airparts, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Universal Avionics Africa,Pretoria,South Africa,Advanced avionics systems,"Universal Avionics Africa, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,SA Express Technical,Johannesburg,South Africa,Regional aircraft maintenance,"SA Express Technical, Johannesburg, South Africa",-26.205,28.049722
+Supplier,SAA Aircraft Maintenance Academy,Johannesburg,South Africa,Technical training,"SAA Aircraft Maintenance Academy, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Aviation Training Academy,Boksburg,South Africa,Aircraft maintenance education,"Aviation Training Academy, Boksburg, South Africa",-26.2124639,28.2617471
+Supplier,South African Aviation Academy,Cape Town,South Africa,Aviation maintenance training,"South African Aviation Academy, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,AHRLAC Manufacturing,Pretoria,South Africa,Light attack and surveillance aircraft,"AHRLAC Manufacturing, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Armscor Aerospace R&D,Pretoria,South Africa,Defense aerospace research,"Armscor Aerospace R&D, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,National Metrology Institute of South Africa,Pretoria,South Africa,Aerospace metrology and calibration,"National Metrology Institute of South Africa, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Futronics Avionics,Cape Town,South Africa,Aircraft control systems,"Futronics Avionics, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Aviaserve,Cape Town,South Africa,Airport ground handling and services,"Aviaserve, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,NAC Maintenance,Lanseria,South Africa,General aviation MRO,"NAC Maintenance, Lanseria, South Africa",47.4037419,-2.4933511
+Supplier,Overberg Test Range,Overberg,South Africa,Aerospace and defense testing,"Overberg Test Range, Overberg, South Africa",52.0390484,5.4964645
+Supplier,Orbital Airspace Technologies,Durban,South Africa,UAV and aerospace systems,"Orbital Airspace Technologies, Durban, South Africa",-29.861825,31.009909
+Supplier,Reutech Radar Systems,Stellenbosch,South Africa,Aerospace and surveillance radar,"Reutech Radar Systems, Stellenbosch, South Africa",-33.934444,18.869167
+Supplier,Mistral Aviation Maintenance,Lanseria,South Africa,Aircraft MRO and inspections,"Mistral Aviation Maintenance, Lanseria, South Africa",47.4037419,-2.4933511
+Supplier,Fusion Aviation,Cape Town,South Africa,Business aircraft and services,"Fusion Aviation, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,SAT Systems,Johannesburg,South Africa,Aircraft satellite tracking and systems,"SAT Systems, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Skyclass Aviation,Johannesburg,South Africa,Vintage aircraft restoration and services,"Skyclass Aviation, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Scully Aviation,Pretoria,South Africa,Aircraft maintenance and acrobatics support,"Scully Aviation, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Aero Precision Africa,Cape Town,South Africa,Military aerospace parts and logistics,"Aero Precision Africa, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Pal Aerospace Africa,Cape Town,South Africa,Surveillance and ISR aircraft support,"Pal Aerospace Africa, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Lanseria Aircraft Maintenance,Lanseria,South Africa,Line maintenance services,"Lanseria Aircraft Maintenance, Lanseria, South Africa",47.4037419,-2.4933511
+Supplier,Impulse Aerospace,Cape Town,South Africa,Engineering and design services,"Impulse Aerospace, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Aeronautical Aviation,Lanseria,South Africa,Avionics and aircraft upgrades,"Aeronautical Aviation, Lanseria, South Africa",47.4037419,-2.4933511
+Supplier,Cirrus South Africa,Cape Town,South Africa,Aircraft dealership and maintenance,"Cirrus South Africa, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Pilot Training and Aviation Maintenance School,Pretoria,South Africa,Aviation vocational education,"Pilot Training and Aviation Maintenance School, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Stream Avionics,Cape Town,South Africa,Instrumentation and software,"Stream Avionics, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Eagle Air Maintenance,Pretoria,South Africa,Aircraft inspections and line checks,"Eagle Air Maintenance, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Comair Flight Services,Johannesburg,South Africa,Charter and aircraft maintenance,"Comair Flight Services, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Skyhawk Aviation,Pretoria,South Africa,Light aircraft maintenance,"Skyhawk Aviation, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,Avtech Aircraft Maintenance,Durban,South Africa,General aviation services,"Avtech Aircraft Maintenance, Durban, South Africa",-29.861825,31.009909
+Supplier,Westline Aviation,Bloemfontein,South Africa,Flight training and technical services,"Westline Aviation, Bloemfontein, South Africa",-29.116395,26.215496
+Supplier,Blue Sky Aviation,East London,South Africa,Aircraft inspections and services,"Blue Sky Aviation, East London, South Africa",-33.0191604,27.8998573
+Supplier,Summit Avionics,Cape Town,South Africa,Cockpit upgrades and avionics,"Summit Avionics, Cape Town, South Africa",-33.9288301,18.4172197
+Supplier,Aero Engineering Services,Durban,South Africa,Component machining and design,"Aero Engineering Services, Durban, South Africa",-29.861825,31.009909
+Supplier,Rex Avionics,Johannesburg,South Africa,Instrument calibration,"Rex Avionics, Johannesburg, South Africa",-26.205,28.049722
+Supplier,Legend Aviation,Pretoria,South Africa,MRO and aircraft operations,"Legend Aviation, Pretoria, South Africa",-25.7459277,28.1879101
+Supplier,SEDA (Servicios Industriales de la Marina),Callao,Peru,Aircraft maintenance and naval aerospace systems,"SEDA (Servicios Industriales de la Marina), Callao, Peru",-12.0864633,-77.2234463
+Supplier,FAP - Servicio de Mantenimiento del Perú (SEMAN),Lima,Peru,Military and civilian aircraft MRO,"FAP - Servicio de Mantenimiento del Perú (SEMAN), Lima, Peru",-12.0621065,-77.0365256
+Supplier,AeroPerú Aerospace,Lima,Peru,Aerospace services and component repairs,"AeroPerú Aerospace, Lima, Peru",-12.0621065,-77.0365256
+Supplier,AviaSur,Lima,Peru,Aviation engineering and parts,"AviaSur, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Peruvian Air Force Base Las Palmas,Lima,Peru,Military aviation maintenance,"Peruvian Air Force Base Las Palmas, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Aero Transporte S.A. (ATSA),Lima,Peru,Corporate aviation and MRO,"Aero Transporte S.A. (ATSA), Lima, Peru",-12.0621065,-77.0365256
+Supplier,Servicios Aeroportuarios Andinos S.A.,Cusco,Peru,Airport and aircraft services,"Servicios Aeroportuarios Andinos S.A., Cusco, Peru",-13.5170887,-71.9785356
+Supplier,Aeroservicios Peruanos (Aeroper),Callao,Peru,Aircraft ground support and handling,"Aeroservicios Peruanos (Aeroper), Callao, Peru",-12.0864633,-77.2234463
+Supplier,Tecnología Aeroespacial Peruana,Lima,Peru,UAV and aerospace research,"Tecnología Aeroespacial Peruana, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Servicios Industriales Aeronáuticos,Lima,Peru,Aircraft components and maintenance,"Servicios Industriales Aeronáuticos, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Universidad Nacional de Ingeniería (UNI) Aerospace Division,Lima,Peru,Aerospace engineering education and research,"Universidad Nacional de Ingeniería (UNI) Aerospace Division, Lima, Peru",-12.0621065,-77.0365256
+Supplier,AeroTal,Arequipa,Peru,Aircraft maintenance and services,"AeroTal, Arequipa, Peru",-16.3988667,-71.5369607
+Supplier,Corporación Peruana de Aeropuertos y Aviación Comercial (CORPAC),Lima,Peru,Air navigation systems,"Corporación Peruana de Aeropuertos y Aviación Comercial (CORPAC), Lima, Peru",-12.0621065,-77.0365256
+Supplier,Helicentro Perú,Lima,Peru,Helicopter maintenance and support,"Helicentro Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Grupo Alas Peruanas,Lima,Peru,Pilot and aerospace training,"Grupo Alas Peruanas, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Servicios Aeronáuticos Generales,Lima,Peru,General aviation support,"Servicios Aeronáuticos Generales, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Aeronaves del Perú,Iquitos,Peru,Regional aircraft maintenance,"Aeronaves del Perú, Iquitos, Peru",-3.749365,-73.2444145
+Supplier,Servicios Aéreos Ejecutivos,Lima,Peru,Business jet operations and support,"Servicios Aéreos Ejecutivos, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Aerotécnica S.A.C.,Lima,Peru,Aerospace component testing,"Aerotécnica S.A.C., Lima, Peru",-12.0621065,-77.0365256
+Supplier,Aerodiana,Nazca,Peru,Scenic flight services and aircraft maintenance,"Aerodiana, Nazca, Peru",-14.8277203,-74.9370624
+Supplier,Aeroandes,Cusco,Peru,Charter and aircraft maintenance,"Aeroandes, Cusco, Peru",-13.5170887,-71.9785356
+Supplier,AeroTec Perú,Lima,Peru,Aviation training and technical services,"AeroTec Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Peruvian Technical Aerospace Center,Callao,Peru,MRO and R&D center,"Peruvian Technical Aerospace Center, Callao, Peru",-12.0864633,-77.2234463
+Supplier,Industrias Aeroespaciales de Perú,Callao,Peru,Manufacturing of aerospace parts,"Industrias Aeroespaciales de Perú, Callao, Peru",-12.0864633,-77.2234463
+Supplier,Flight Check S.A.C.,Lima,Peru,Avionics inspection and calibration,"Flight Check S.A.C., Lima, Peru",-12.0621065,-77.0365256
+Supplier,Aeromanía,Lima,Peru,Aircraft detailing and minor repairs,"Aeromanía, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Advanced Aerospace Peru,Lima,Peru,High-tech aerospace components,"Advanced Aerospace Peru, Lima, Peru",-12.0621065,-77.0365256
+Supplier,UniAero S.A.C.,Lima,Peru,Engineering for aircraft maintenance,"UniAero S.A.C., Lima, Peru",-12.0621065,-77.0365256
+Supplier,SIMA Perú Aerospace Division,Callao,Peru,Structural aerospace repair,"SIMA Perú Aerospace Division, Callao, Peru",-12.0864633,-77.2234463
+Supplier,Peruvian Aviation Technical Services,Lima,Peru,Inspection and engineering,"Peruvian Aviation Technical Services, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Servicios Integrales Aeronáuticos,Trujillo,Peru,Airplane mechanical and electronic systems,"Servicios Integrales Aeronáuticos, Trujillo, Peru",-8.1116778,-79.0287742
+Supplier,Air Logistics Perú,Callao,Peru,Aerospace supply chain,"Air Logistics Perú, Callao, Peru",-12.0864633,-77.2234463
+Supplier,Mantenimiento Aeronáutico del Perú,Lima,Peru,Aircraft maintenance services,"Mantenimiento Aeronáutico del Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,DGAC Peru Aerospace Unit,Lima,Peru,Government aerospace systems,"DGAC Peru Aerospace Unit, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Academia de Mantenimiento Aeronáutico,Lima,Peru,Aerospace education,"Academia de Mantenimiento Aeronáutico, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Flight Support Group Perú,Lima,Peru,Flight operations support and services,"Flight Support Group Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Technic Avionics,Callao,Peru,Avionics repair and diagnostics,"Technic Avionics, Callao, Peru",-12.0864633,-77.2234463
+Supplier,INICTEL-UNI Aerospace Systems,Lima,Peru,Telecommunications and aerospace R&D,"INICTEL-UNI Aerospace Systems, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Aeronautical Technical Services,Callao,Peru,Component testing and certification,"Aeronautical Technical Services, Callao, Peru",-12.0864633,-77.2234463
+Supplier,FlightPerú Aerospace,Lima,Peru,Flight operations and engineering,"FlightPerú Aerospace, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Sky Support Perú,Lima,Peru,Aircraft repair and supply,"Sky Support Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Escuela Técnica Aeronáutica del Perú,Lima,Peru,Aircraft technician training,"Escuela Técnica Aeronáutica del Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,PeruAvia Maintenance,Lima,Peru,Aircraft component overhaul,"PeruAvia Maintenance, Lima, Peru",-12.0621065,-77.0365256
+Supplier,UAV Peru Systems,Arequipa,Peru,Drone development and support,"UAV Peru Systems, Arequipa, Peru",-16.3988667,-71.5369607
+Supplier,Serviaéreo Perú,Cusco,Peru,Regional aircraft support,"Serviaéreo Perú, Cusco, Peru",-13.5170887,-71.9785356
+Supplier,Flight Avionics Center,Lima,Peru,Cockpit system repair,"Flight Avionics Center, Lima, Peru",-12.0621065,-77.0365256
+Supplier,SkyParts Perú,Lima,Peru,Aerospace spare parts distribution,"SkyParts Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,AeroRescue Perú,Lima,Peru,Emergency and mission aircraft support,"AeroRescue Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Aviotec,Lima,Peru,Technical support for aerospace,"Aviotec, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Fuerza Aérea del Perú - Centro de Mantenimiento,Lima,Peru,Military aircraft maintenance,"Fuerza Aérea del Perú - Centro de Mantenimiento, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Centro de Innovación Tecnológica Aeronáutica,Lima,Peru,Aerospace innovation hub,"Centro de Innovación Tecnológica Aeronáutica, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Airtech Perú,Lima,Peru,Engineering and avionics integration,"Airtech Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Avionics Perú,Lima,Peru,Electronics and control systems,"Avionics Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,TecnoAvia Perú,Lima,Peru,Light aircraft systems,"TecnoAvia Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Precision Engineering Perú,Callao,Peru,Machining and part manufacturing,"Precision Engineering Perú, Callao, Peru",-12.0864633,-77.2234463
+Supplier,DroneX Perú,Cusco,Peru,Autonomous UAV systems,"DroneX Perú, Cusco, Peru",-13.5170887,-71.9785356
+Supplier,Innova Aero Perú,Arequipa,Peru,New aerospace technologies,"Innova Aero Perú, Arequipa, Peru",-16.3988667,-71.5369607
+Supplier,Flight Service Perú,Lima,Peru,Ground and technical support,"Flight Service Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Control Avionics,Callao,Peru,Repair and calibration,"Control Avionics, Callao, Peru",-12.0864633,-77.2234463
+Supplier,Mechatronics Perú,Lima,Peru,Engineering for aerospace applications,"Mechatronics Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,SkyParts Aero Supply,Lima,Peru,Aircraft component logistics,"SkyParts Aero Supply, Lima, Peru",-12.0621065,-77.0365256
+Supplier,South Sky Peru,Lima,Peru,Private aviation and technical support,"South Sky Peru, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Advanced Flight Academy Perú,Lima,Peru,Flight and technical education,"Advanced Flight Academy Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,AviPerú Engineering,Lima,Peru,Maintenance and certification,"AviPerú Engineering, Lima, Peru",-12.0621065,-77.0365256
+Supplier,SkyLink MRO,Callao,Peru,Component and aircraft MRO,"SkyLink MRO, Callao, Peru",-12.0864633,-77.2234463
+Supplier,AeroInspecciones Perú,Trujillo,Peru,Aircraft inspections and quality assurance,"AeroInspecciones Perú, Trujillo, Peru",-8.1116778,-79.0287742
+Supplier,Servicios Electromecánicos de Aviación,Lima,Peru,Electrical aerospace services,"Servicios Electromecánicos de Aviación, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Centro de Entrenamiento en Mantenimiento de Aeronaves,Lima,Peru,Aircraft maintenance training,"Centro de Entrenamiento en Mantenimiento de Aeronaves, Lima, Peru",-12.0621065,-77.0365256
+Supplier,AviaTech Mantenimiento,Cusco,Peru,Aircraft servicing,"AviaTech Mantenimiento, Cusco, Peru",-13.5170887,-71.9785356
+Supplier,AviaLog Perú,Callao,Peru,Parts and aircraft logistics,"AviaLog Perú, Callao, Peru",-12.0864633,-77.2234463
+Supplier,Precision Aero Perú,Lima,Peru,Parts manufacturing and supply,"Precision Aero Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Sistemas Aéreos de Perú,Lima,Peru,UAV and aerospace platforms,"Sistemas Aéreos de Perú, Lima, Peru",-12.0621065,-77.0365256
+Supplier,Fokker Technologies (GKN Aerospace),Papendrecht,Netherlands,Aerostructures and landing gear systems,"Fokker Technologies (GKN Aerospace), Papendrecht, Netherlands",51.834667,4.7046883
+Supplier,GKN Aerospace Fokker Landing Gear,Helmond,Netherlands,Landing gear systems and maintenance,"GKN Aerospace Fokker Landing Gear, Helmond, Netherlands",51.4736023,5.6670321
+Supplier,Fokker Elmo,Hoogerheide,Netherlands,Electrical wiring interconnection systems (EWIS),"Fokker Elmo, Hoogerheide, Netherlands",51.424339,4.323838
+Supplier,Fokker Services Group,Hoofddorp,Netherlands,MRO services and aircraft modification,"Fokker Services Group, Hoofddorp, Netherlands",52.305554,4.6926644
+Supplier,Stork Aerospace,Papendrecht,Netherlands,Aerospace components and systems,"Stork Aerospace, Papendrecht, Netherlands",51.834667,4.7046883
+Supplier,Royal Netherlands Aerospace Centre (NLR),Amsterdam,Netherlands,Aerospace research and development,"Royal Netherlands Aerospace Centre (NLR), Amsterdam, Netherlands",52.3730796,4.8924534
+Supplier,Airborne International,The Hague,Netherlands,Advanced composites for aerospace,"Airborne International, The Hague, Netherlands",52.0749456,4.2696802
+Supplier,Damen Shipyards Group Aerospace Division,Gorinchem,Netherlands,Naval and aerospace systems,"Damen Shipyards Group Aerospace Division, Gorinchem, Netherlands",51.8296133,4.9738743
+Supplier,TenCate Advanced Composites,Nijverdal,Netherlands,Composite materials for aircraft,"TenCate Advanced Composites, Nijverdal, Netherlands",52.359431,6.466514
+Supplier,KMWE Aerospace,Eindhoven,Netherlands,Precision components and assemblies,"KMWE Aerospace, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,Thales Nederland,Hengelo,Netherlands,Avionics and radar systems,"Thales Nederland, Hengelo, Netherlands",52.2658726,6.7924049
+Supplier,Netherlands Space Office (NSO),The Hague,Netherlands,Space and satellite programs,"Netherlands Space Office (NSO), The Hague, Netherlands",52.0749456,4.2696802
+Supplier,Micromega Dynamics,Haarlem,Netherlands,Vibration control in aerospace systems,"Micromega Dynamics, Haarlem, Netherlands",52.3837058,4.6435597
+Supplier,Dutch Drone Company,Rotterdam,Netherlands,UAV development and manufacturing,"Dutch Drone Company, Rotterdam, Netherlands",51.9244424,4.47775
+Supplier,Aeronamic B.V.,Almelo,Netherlands,Aircraft engine components and systems,"Aeronamic B.V., Almelo, Netherlands",52.3563585,6.6636219
+Supplier,Trumpf Netherlands,s-Hertogenbosch,Netherlands,Precision tools and aerospace parts,"Trumpf Netherlands, 's-Hertogenbosch, Netherlands",51.6889387,5.303116
+Supplier,NLR Marknesse,Marknesse,Netherlands,Aerospace testing and certification,"NLR Marknesse, Marknesse, Netherlands",52.7086116,5.8626733
+Supplier,Technobis Fibre Technologies,Alkmaar,Netherlands,Sensing systems for aerospace,"Technobis Fibre Technologies, Alkmaar, Netherlands",52.6008538,4.8170994
+Supplier,Vanderlande Industries,Veghel,Netherlands,Airport automation systems,"Vanderlande Industries, Veghel, Netherlands",51.6134636,5.5446455
+Supplier,GKN Aerospace Additive Manufacturing,Papendrecht,Netherlands,Additive manufacturing for aerospace,"GKN Aerospace Additive Manufacturing, Papendrecht, Netherlands",51.834667,4.7046883
+Supplier,Pekago Covering Technology,Goirle,Netherlands,Plastic aerospace housings,"Pekago Covering Technology, Goirle, Netherlands",51.5056266,5.0337741
+Supplier,Besi Netherlands,Duiven,Netherlands,Semiconductors for aerospace electronics,"Besi Netherlands, Duiven, Netherlands",51.9470218,6.0230325
+Supplier,KVE Composites Group,The Hague,Netherlands,Composite parts for aerospace,"KVE Composites Group, The Hague, Netherlands",52.0749456,4.2696802
+Supplier,Rheinmetall Defence Nederland,Ede,Netherlands,Aerospace and defense integration,"Rheinmetall Defence Nederland, Ede, Netherlands",52.0716825,5.7455106
+Supplier,Avion Group,Amsterdam,Netherlands,Aerospace training and simulation,"Avion Group, Amsterdam, Netherlands",52.3730796,4.8924534
+Supplier,Inholland University of Applied Sciences,Delft,Netherlands,Aerospace engineering education,"Inholland University of Applied Sciences, Delft, Netherlands",51.9994572,4.3627245
+Supplier,Technische Universiteit Delft (TU Delft),Delft,Netherlands,Aeronautics and astronautics R&D,"Technische Universiteit Delft (TU Delft), Delft, Netherlands",51.9994572,4.3627245
+Supplier,Airborne Services B.V.,The Hague,Netherlands,Advanced manufacturing services,"Airborne Services B.V., The Hague, Netherlands",52.0749456,4.2696802
+Supplier,Vacuüm Specialisten B.V.,Barneveld,Netherlands,Vacuum technology for aerospace,"Vacuüm Specialisten B.V., Barneveld, Netherlands",52.1715066,5.6454392
+Supplier,Vacuair Engineering,Amersfoort,Netherlands,Pneumatic systems for aerospace,"Vacuair Engineering, Amersfoort, Netherlands",52.1637702,5.4088845
+Supplier,Philips Aerospace Systems,Eindhoven,Netherlands,Aerospace electronics and controls,"Philips Aerospace Systems, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,DARE!! (Dutch Analysis Research and Exploration),Delft,Netherlands,Rocketry and aerospace engineering,"DARE!! (Dutch Analysis Research and Exploration), Delft, Netherlands",51.9994572,4.3627245
+Supplier,"TNO Defense, Safety and Security",The Hague,Netherlands,Aerospace defense research,"TNO Defense, Safety and Security, The Hague, Netherlands",52.0749456,4.2696802
+Supplier,SPECTO Aerospace,Lelystad,Netherlands,Composite repair and MRO,"SPECTO Aerospace, Lelystad, Netherlands",52.5150949,5.4768915
+Supplier,MLA Aircraft,Lelystad,Netherlands,Light aircraft manufacturing,"MLA Aircraft, Lelystad, Netherlands",52.5150949,5.4768915
+Supplier,NL Aerospace Cluster,The Hague,Netherlands,Aerospace industry networking,"NL Aerospace Cluster, The Hague, Netherlands",52.0749456,4.2696802
+Supplier,UNIS Group,Gorinchem,Netherlands,Electronic aerospace systems repair,"UNIS Group, Gorinchem, Netherlands",51.8296133,4.9738743
+Supplier,IDE Group Netherlands,Utrecht,Netherlands,Design and product development for aerospace,"IDE Group Netherlands, Utrecht, Netherlands",52.0907006,5.1215634
+Supplier,MOOG B.V.,Nieuw-Vennep,Netherlands,Flight control systems,"MOOG B.V., Nieuw-Vennep, Netherlands",52.2646243,4.6340331
+Supplier,Air France-KLM Engineering & Maintenance,Amsterdam,Netherlands,Commercial aircraft maintenance,"Air France-KLM Engineering & Maintenance, Amsterdam, Netherlands",52.3730796,4.8924534
+Supplier,TNO Aerospace & Electronics,Eindhoven,Netherlands,Sensor systems for aviation,"TNO Aerospace & Electronics, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,Nedaero Components,Alphen aan den Rijn,Netherlands,Aircraft parts and avionics,"Nedaero Components, Alphen aan den Rijn, Netherlands",52.1131403,4.6408412
+Supplier,Microflown AVISA,Arnhem,Netherlands,Acoustic sensors for aerospace,"Microflown AVISA, Arnhem, Netherlands",52.0056642,5.8762345
+Supplier,DHV Engineering,Amstelveen,Netherlands,Aerospace engineering services,"DHV Engineering, Amstelveen, Netherlands",52.3028209,4.8596844
+Supplier,Meggitt Netherlands,Eindhoven,Netherlands,Engine sensors and aerospace safety systems,"Meggitt Netherlands, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,Broekman Logistics Aerospace Division,Rotterdam,Netherlands,Aerospace logistics,"Broekman Logistics Aerospace Division, Rotterdam, Netherlands",51.9244424,4.47775
+Supplier,Promolding,The Hague,Netherlands,High-precision molding for aerospace,"Promolding, The Hague, Netherlands",52.0749456,4.2696802
+Supplier,DAF Trucks Aerospace Components,Eindhoven,Netherlands,Structural and mobile aerospace parts,"DAF Trucks Aerospace Components, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,Stork Turbo Blading,Sneek,Netherlands,Jet engine turbine components,"Stork Turbo Blading, Sneek, Netherlands",53.033548,5.6611029
+Supplier,Avi-Tech Netherlands,Drachten,Netherlands,Avionics installation and support,"Avi-Tech Netherlands, Drachten, Netherlands",53.1091111,6.0948102
+Supplier,TechnoHUB Netherlands,Woerden,Netherlands,Vocational aerospace education,"TechnoHUB Netherlands, Woerden, Netherlands",52.0859261,4.8832939
+Supplier,KLM Jet Center,Amsterdam,Netherlands,Business jet maintenance and handling,"KLM Jet Center, Amsterdam, Netherlands",52.3730796,4.8924534
+Supplier,GKN Aerospace Engine Systems,Papendrecht,Netherlands,Turbomachinery for aircraft,"GKN Aerospace Engine Systems, Papendrecht, Netherlands",51.8348695,4.6937293
+Supplier,Avion Simulators,Schiphol,Netherlands,Flight simulators and pilot training,"Avion Simulators, Schiphol, Netherlands",52.3080392,4.7621975
+Supplier,Heli Holland Technics,Emmer Compascuum,Netherlands,Helicopter maintenance,"Heli Holland Technics, Emmer Compascuum, Netherlands",52.8115315,7.046206
+Supplier,VDL Groep,Eindhoven,Netherlands,Aerospace manufacturing and systems,"VDL Groep, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,Sirius Aviation Technologies,Delft,Netherlands,Electric propulsion and hybrid aircraft,"Sirius Aviation Technologies, Delft, Netherlands",51.9994572,4.3627245
+Supplier,Euro-Composites Netherlands,Heerlen,Netherlands,Aerospace-grade composites,"Euro-Composites Netherlands, Heerlen, Netherlands",50.8775239,5.9815066
+Supplier,STEMMER IMAGING Netherlands,Houten,Netherlands,Aerospace imaging systems,"STEMMER IMAGING Netherlands, Houten, Netherlands",52.0271433,5.1620637
+Supplier,DAF Special Products,Eindhoven,Netherlands,Machining and aerospace components,"DAF Special Products, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,NLR Aerospace Incubator,Amsterdam,Netherlands,Startup support in aerospace,"NLR Aerospace Incubator, Amsterdam, Netherlands",52.3730796,4.8924534
+Supplier,TMC Aerospace,Eindhoven,Netherlands,Engineering and consulting,"TMC Aerospace, Eindhoven, Netherlands",51.4392648,5.478633
+Supplier,Aircastle Netherlands,Amsterdam,Netherlands,Aircraft leasing and support,"Aircastle Netherlands, Amsterdam, Netherlands",52.3730796,4.8924534
+Supplier,Helin Data Management,Rotterdam,Netherlands,Sensor and aerospace data systems,"Helin Data Management, Rotterdam, Netherlands",51.9244424,4.47775
+Supplier,Feadship Technological Center,Makkum,Netherlands,Advanced manufacturing for aerospace,"Feadship Technological Center, Makkum, Netherlands",53.0572965,5.4048682
+Supplier,HRM Aero,Leeuwarden,Netherlands,UAV and aerospace systems,"HRM Aero, Leeuwarden, Netherlands",53.2005936,5.7918548
+Supplier,IHC Defence,Kinderdijk,Netherlands,Naval and aerospace technology,"IHC Defence, Kinderdijk, Netherlands",51.8886955,4.6356972
+Supplier,HyET Hydrogen,Arnhem,Netherlands,Hydrogen systems for aerospace,"HyET Hydrogen, Arnhem, Netherlands",52.0056642,5.8762345
+Supplier,AviaVox B.V.,Alphen aan den Rijn,Netherlands,Airport aerospace communication systems,"AviaVox B.V., Alphen aan den Rijn, Netherlands",52.1131403,4.6408412
+Supplier,TU Delft MAVLab,Delft,Netherlands,Miniature aerial vehicles and research,"TU Delft MAVLab, Delft, Netherlands",51.9994572,4.3627245
+Supplier,Radiall Netherlands,Nijmegen,Netherlands,Connectors for avionics,"Radiall Netherlands, Nijmegen, Netherlands",51.8474946,5.8637771
+Supplier,Skysense Systems,Utrecht,Netherlands,Aerospace radar and sensing,"Skysense Systems, Utrecht, Netherlands",52.0907006,5.1215634
+Supplier,Control Techniques Netherlands,Rotterdam,Netherlands,Aerospace motors and control systems,"Control Techniques Netherlands, Rotterdam, Netherlands",51.9244424,4.47775
+Supplier,Avion Graphics,"Carson, CA",USA,Aerospace marking and decals,,,
+Supplier,Pacific Propeller International,"Kent, WA",USA,Propeller overhaul and repair,,,
+Supplier,Crane Aerospace & Electronics,"Lynnwood, WA",USA,"Power, sensing, and fluid systems",,,
+Supplier,Esterline Technologies,"Bellevue, WA",USA,Cockpit controls and avionics,,,
+Supplier,Eaton Aerospace,"Cleveland, OH",USA,Hydraulic and fuel systems,,,
+Supplier,ITT Cannon,"Irvine, CA",USA,Aerospace connectors and interconnects,,,
+Supplier,ITT Enidine,"Orchard Park, NY",USA,Vibration and motion control devices,,,
+Supplier,ITT Aerospace Controls,"Valencia, CA",USA,Fluid control and environmental systems,,,
+Supplier,Jabil Defense and Aerospace Services,"St. Petersburg, FL",USA,Electronics manufacturing services,,,
+Supplier,Benchmark Electronics,"Tempe, AZ",USA,Aerospace product design and manufacturing,,,
+Supplier,Sanmina Corporation,"San Jose, CA",USA,Electronic manufacturing services,,,
+Supplier,Universal Synaptics,"Ogden, UT",USA,Intermittent fault detection systems,,,
+Supplier,Sypris Electronics,"Tampa, FL",USA,Secure communication systems,,,
+Supplier,Sierra Nevada Corporation,"Sparks, NV",USA,Integrated mission systems,,,
+Supplier,FLIR Systems,"Wilsonville, OR",USA,Thermal imaging and sensing technology,,,
+Supplier,Astronics Corporation,"East Aurora, NY",USA,Aircraft lighting and electrical power systems,,,
+Supplier,CubCrafters,"Yakima, WA",USA,Light aircraft manufacturing,,,
+Supplier,Consolidated Precision Products,"Cleveland, OH",USA,Cast components for aerospace,,,
+Supplier,Avcorp US Holdings,"Los Angeles, CA",USA,Structural aerospace components,,,
+Supplier,Cobham Advanced Electronic Solutions,"San Diego, CA",USA,Aerospace communication systems,,,
+Supplier,Kearfott Corporation,"Black Mountain, NC",USA,Navigation and guidance systems,,,
+Supplier,Meggitt USA,"Simi Valley, CA",USA,Braking and control systems,,,
+Supplier,Triumph Group Inc.,"Berwyn, PA",USA,Integrated aerospace systems and structures,,,
+Supplier,RTI International Metals,"Pittsburgh, PA",USA,Titanium and metal products,,,
+Supplier,SAFRAN USA,"Dallas, TX",USA,Aircraft engines and aerospace systems,,,
+Supplier,Daher Aerospace USA,"Fort Worth, TX",USA,Aerospace manufacturing and logistics,,,
+Supplier,Comtek Advanced Structures,"Burlington, VT",USA,Composite aerospace structures,,,
+Supplier,Ducommun LaBarge Technologies,"Joplin, MO",USA,High-reliability electronics,,,
+Supplier,Fairchild Controls,"Frederick, MD",USA,Thermal management systems,,,
+Supplier,Goodrich Pump & Engine Control Systems,"West Hartford, CT",USA,Fuel and engine control,,,
+Supplier,Hartzell Propeller Inc.,"Piqua, OH",USA,Propeller design and manufacturing,,,
+Supplier,HEICO Corporation,"Hollywood, FL",USA,Aerospace components and repair services,,,
+Supplier,Innovative Solutions & Support,"Exton, PA",USA,Avionics and cockpit displays,,,
+Supplier,Interface Inc.,"Scottsdale, AZ",USA,Load cells and force measurement,,,
+Supplier,Korry Electronics,"Everett, WA",USA,Cockpit display and control systems,,,
+Supplier,Leach International,"Buena Park, CA",USA,Relays and power switching devices,,,
+Supplier,Lockheed Martin RMS,"Owego, NY",USA,Radar and mission systems,,,
+Supplier,Marotta Controls,"Montville, NJ",USA,Control systems for aerospace,,,
+Supplier,Pacific Scientific Energetic Materials Company,"Hollister, CA",USA,Aerospace energetic devices,,,
+Supplier,Wyman-Gordon,"North Grafton, MA",USA,Titanium and superalloy forgings for aircraft engines and structures,,,
+Supplier,DuPont Aerospace,"El Segundo, CA",USA,Advanced materials and composites for aerospace,,,
+Supplier,AvtechTyee,"Everett, WA",USA,"Avionics, cabin electronics, and crew alert systems",,,
+Supplier,Ametek Aerospace & Defense,"Wilmington, MA",USA,Sensors and monitoring systems for aerospace,,,
+Supplier,Consolidated Tooling,"Burbank, CA",USA,Precision tools and aerospace jigs/fixtures,,,
+Supplier,Exlar Corp (Curtiss-Wright),"Chanhassen, MN",USA,Actuation systems for aerospace control,,,
+Supplier,TIGHITCO Inc.,"Charleston, SC",USA,Aerospace insulation and composite assemblies,,,
+Supplier,Phoenix Logistics,"Tempe, AZ",USA,Integrated cable and data systems for aerospace,,,
+Supplier,TE Connectivity,"Middletown, PA",USA,Connectors and sensor solutions for aerospace systems,,,
+Supplier,American BOA Inc.,"Cumming, GA",USA,Flexible metal components for aerospace engines,,,
+Supplier,Curtiss-Wright Controls,"Charlotte, NC",USA,Flight control and power management systems,,,
+Supplier,Blair-HSM,"Cincinnati, OH",USA,Advanced manufacturing for jet engine components,,,
+Supplier,Barrett Machine Inc.,"Seattle, WA",USA,Precision aerospace machining and fabrication,,,
+Supplier,Aluminum Precision Products,"Santa Ana, CA",USA,Aluminum forgings for aircraft structures,,,
+Supplier,Lynde-Ordway Co.,"San Jose, CA",USA,Aircraft hardware and aerospace supply,,,
+Supplier,FlightSafety International,"Flushing, NY",USA,Flight simulation and pilot training,,,
+Supplier,BETA Technologies,"South Burlington, VT",USA,Electric aircraft development and systems,,,
+Supplier,RTI Remmele Engineering,"Coon Rapids, MN",USA,Precision machining for aerospace and defense,,,
+Supplier,Wesco Aircraft Hardware,"Valencia, CA",USA,Aircraft fasteners and supply chain services,,,
+Supplier,"Therm, Inc.","Ithaca, NY",USA,Aerospace heating systems and components,,,
+Supplier,Masten Space Systems,"Mojave, CA",USA,Rocket systems and aerospace R&D,,,
+Supplier,IMMI (Indiana Mills & Mfg Inc.),"Westfield, IN",USA,Aircraft seating and restraint systems,,,
+Supplier,RSI Inc.,"Boise, ID",USA,Electronic aerospace systems integration,,,
+Supplier,Advanced Atomization Technologies,"Clyde, NY",USA,Fuel nozzles for aerospace engines,,,
+Supplier,Klune Industries,"Spanish Fork, UT",USA,Aerospace structural assemblies and components,,,
+Supplier,Albany Engineered Composites,"Rochester, NH",USA,Composite aerospace engine components,,,
+Supplier,Carpenter Technology Corp,"Philadelphia, PA",USA,Specialty alloys and materials for aerospace,,,
+Supplier,TransDigm Group Inc.,"Cleveland, OH",USA,High-performance aerospace components,,,
+Supplier,Hydra Electric Company,"Burbank, CA",USA,Sensing and switching systems for aerospace,,,
+Supplier,AeroControlex,"Cleveland, OH",USA,Fluid management systems for aerospace,,,
+Supplier,AVIC Aircraft,Beijing,China,Aircraft manufacturing and assemblies,,,
+Supplier,AVIC Composites Co.,"Wuxi, Jiangsu",China,Composite aerostructures,,,
+Supplier,AVIC Engine Co.,"Harbin, Heilongjiang",China,Jet engines and components,,,
+Supplier,AVIC Xi’an Flight Automatic Control Research Institute,"Xi'an, Shaanxi",China,Avionics and flight control systems,,,
+Supplier,AVIC Zhongtian Technology,"Changsha, Hunan",China,Aerospace fasteners and parts,,,
+Supplier,AECC Aero-Engine Controls,"Shenyang, Liaoning",China,Engine control systems,,,
+Supplier,SEEC (Shanghai Eastern Aircraft Engine Co.),Shanghai,China,Engine MRO and parts,,,
+Supplier,Suntime Precision Metal,"Suzhou, Jiangsu",China,Precision aerospace machining,,,
+Supplier,Xi’an AARTC Co.,"Xi'an, Shaanxi",China,Research & testing of aero engines,,,
+Supplier,Shenyang Aircraft Manufacturing Co.,"Shenyang, Liaoning",China,Military aircraft & components,,,
+Supplier,China General Aviation Service,"Wuhan, Hubei",China,Light aircraft maintenance,,,
+Supplier,Shenzhen Aerospace Dongfanghong,"Shenzhen, Guangdong",China,Aerospace electronics,,,
+Supplier,AVIC Lightweight Materials,"Jiangyin, Jiangsu",China,Composite materials,,,
+Supplier,AVIC Aerospace Changfeng,Beijing,China,Aerostructures,,,
+Supplier,AVIC Chengdu Aircraft Research,"Chengdu, Sichuan",China,Aircraft systems R&D,,,
+Supplier,AVIC Xi’an Aircraft Industry,"Xi'an, Shaanxi",China,Regional aircraft manufacturing,,,
+Supplier,BUAA Aero-Engine Testing Center,Beijing,China,Engine testing,,,
+Supplier,Poly Technologies,"Langfang, Hebei",China,Aerostructures,,,
+Supplier,Harbin Aircraft Industry,"Harbin, Heilongjiang",China,Aircraft manufacturing & MRO,,,
+Supplier,Yuzhou Gear,"Yuzhou, Henan",China,Aerospace gear systems,,,
+Supplier,AVIC PJ Airline Product,Tianjin,China,Cabin interiors,,,
+Supplier,AVIC Electric,Beijing,China,Aerospace electrical systems,,,
+Supplier,Haite Precision Machining,Tianjin,China,Precision parts,,,
+Supplier,China National Aero-Technology Import & Export,Beijing,China,International aerospace supply,,,
+Supplier,AVIC Helicopter Co.,"Harbin, Heilongjiang",China,Helicopter manufacturing,,,
+Supplier,Dadong Machinery,"Shenyang, Liaoning",China,Engine test stands,,,
+Supplier,Beijing One-Power,Beijing,China,Aircraft power systems,,,
+Supplier,AVIC Xi’an Aero-Engine Control System Co.,"Xi’an, Shaanxi",China,Engine control,,,
+Supplier,Beijing Tech-E&R Group,Beijing,China,Avionics & electronics,,,
+Supplier,AVIC Helicopter Support Co.,"Harbin, Heilongjiang",China,Helicopter MRO,,,
+Supplier,Shaanxi Aero-Engine,"Xianyang, Shaanxi",China,Engine components,,,
+Supplier,Shenyang Liming Aero-Engine,"Shenyang, Liaoning",China,Engine MRO,,,
+Supplier,AVIC Composite Material,"Wuxi, Jiangsu",China,Fiber composites,,,
+Supplier,AVIC Universal Aerospace,Chongqing,China,Aircraft parts,,,
+Supplier,Wuhan Aero-Science,"Wuhan, Hubei",China,Aero engineering services,,,
+Supplier,AVIC Changhe Aircraft Industry,"Nanchang, Jiangxi",China,Helicopter systems,,,
+Supplier,AVIC Wuhan Aviation Precision,"Wuhan, Hubei",China,Precision machining,,,
+Supplier,AVIC Xi’an Flight Control,"Xi'an, Shaanxi",China,Flight controls,,,
+Supplier,Harbin Glorious Aviation,"Harbin, Heilongjiang",China,Aircraft structures,,,
+Supplier,AVIC Shanghai Aircraft Design & Research,Shanghai,China,Design & research,,,
+Supplier,XAC Academy of Military Science,"Xi'an, Shaanxi",China,Aerospace tech R&D,,,
+Supplier,AVIC Flight Technologies,Beijing,China,Flight systems & simulation,,,
+Supplier,Sichuan AVIC Aerospace,"Chengdu, Sichuan",China,Regional aircraft systems,,,
+Supplier,AVIC Nanjing Light Aircraft Company,"Nanjing, Jiangsu",China,Light aircraft,,,
+Supplier,AVIC Chengdu Aircraft Industries,"Chengdu, Sichuan",China,Fuselage & wing manufacturing,,,
+Supplier,Beijing Aerospace Great Wall General Aviation,Beijing,China,GA services,,,
+Supplier,AVIC Xi’an Dashu Aircraft Repair,"Xi'an, Shaanxi",China,Aircraft MRO,,,
+Supplier,AVIC Xi’an Aircraft Maintenance,"Xi'an, Shaanxi",China,Maintenance services,,,
+Supplier,AVIC AVICORP,Beijing,China,International aerospace trade,,,
+Supplier,AVIC Aviation Industry Xi’an Aviation,"Xi'an, Shaanxi",China,Aircraft produc,,,
+Supplier,Mitsubishi Heavy Industries,"Nagoya, Aichi",Japan,Aircraft structures and engines,,,
+Supplier,IHI Corporation,"Chofu, Tokyo",Japan,Jet engine components,,,
+Supplier,Kawasaki Heavy Industries,"Akashi, Hyogo",Japan,Aero structures and hydraulics,,,
+Supplier,Fuji Heavy Industries (Subaru),"Oyama, Shizuoka",Japan,Composite aerospace parts,,,
+Supplier,Nippon Steel & Sumitomo Metal,"Kimitsu, Chiba",Japan,Aerospace-grade steel products,,,
+Supplier,ShinMaywa Industries,"Takarazuka, Hyogo",Japan,Floatplanes and aerospace systems,,,
+Supplier,Sumitomo Electric Industries,"Chiba, Chiba",Japan,Aerospace wiring and cables,,,
+Supplier,NGK Spark Plug Co.,"Toyota, Aichi",Japan,Ceramic components for aerospace sensors,,,
+Supplier,Toyoda Gosei Co.,"Kariya, Aichi",Japan,Aircraft seals and rubber components,,,
+Supplier,Daikin Industries,"Osaka, Osaka",Japan,Environmental control systems,,,
+Supplier,Kubota Corporation,"Osaka, Osaka",Japan,Precision machined parts,,,
+Supplier,NGK Insulators,"Nagoya, Aichi",Japan,Insulators and ceramic aerospace parts,,,
+Supplier,Toshiba Infrastructure Systems,"Nasu, Tochigi",Japan,Aerospace electronics,,,
+Supplier,SEIREN Co.,"Komaki, Aichi",Japan,Aircraft textiles and insulation,,,
+Supplier,Okuma Corporation,"Niwa, Aichi",Japan,CNC machines for aerospace manufacturing,,,
+Supplier,Mitsubishi Electric,"Shiojiri, Nagano",Japan,Avionics and control systems,,,
+Supplier,Nippon Gasket Co.,"Suzuka, Mie",Japan,Sealing systems for aerospace,,,
+Supplier,JFE Steel Corporation,"Chita, Aichi",Japan,High strength steel components,,,
+Supplier,Asahi Intecc Co.,"Komaki, Aichi",Japan,Fine tubing and precision parts,,,
+Supplier,Azbil Corporation,"Tokyo, Tokyo",Japan,Flight control instrumentation,,,
+Supplier,NTN Corporation,"Osaka, Osaka",Japan,Aerospace bearings,,,
+Supplier,HBM Machining,"Kobe, Hyogo",Japan,Precision aerospace machining,,,
+Supplier,Nippon Kayaku Co.,"Tokyo, Tokyo",Japan,Aerospace adhesives and chemicals,,,
+Supplier,MagneMotion Japan,"Osaka, Osaka",Japan,Automation systems for aerospace,,,
+Supplier,RICOH Industrial Solutions,"Tokyo, Tokyo",Japan,Inspection and imaging for aerospace,,,
+Supplier,Shimadzu Corporation,"Kyoto, Kyoto",Japan,Material testing for aerospace,,,
+Supplier,Yokohama Rubber Co.,"Yokohama, Kanagawa",Japan,Aircraft tire manufacturing,,,
+Supplier,NTN-SNR Japan,"Tokyo, Tokyo",Japan,Bearings and aerospace systems,,,
+Supplier,NAC Co. (Nippon Avionics),"Tokyo, Tokyo",Japan,Avionics systems,,,
+Supplier,THK Co.,"Tokyo, Tokyo",Japan,Linear motion guides for aerospace,,,
+Supplier,Sumitomo Heavy Industries,"Funabashi, Chiba",Japan,Pumps and hydraulic systems,,,
+Supplier,FUJIFILM,"Minami-Alps, Yamanashi",Japan,Aerospace imaging and materials,,,
+Supplier,Canon Industrial,"Tokyo, Tokyo",Japan,Optical systems and sensors,,,
+Supplier,Yaskawa Electric,"Kitakyushu, Fukuoka",Japan,Robotics in aerospace manufacturing,,,
+Supplier,Hitachi Metals,"Chiba, Chiba",Japan,Specialty alloys for aerospace,,,
+Supplier,Toppan Printing Co.,"Tokyo, Tokyo",Japan,Circuit board substrates,,,
+Supplier,Mori Seiki (DMG Mori),"Nagoya, Aichi",Japan,Machine tools for aerospace parts,,,
+Supplier,Nidec Corporation,"Kyoto, Kyoto",Japan,Electric motors for aerospace systems,,,
+Supplier,Yokogawa Electric Corporation,"Tokyo, Tokyo",Japan,Instrumentation and controls,,,
+Supplier,Fuji Electric,"Tokyo, Tokyo",Japan,Power electronics for aerospace,,,
+Supplier,Mitsui Chemicals,"Tokyo, Tokyo",Japan,Composite resins and materials,,,
+Supplier,Sharp Corporation,"Osaka, Osaka",Japan,Displays and cockpit electronics,,,
+Supplier,OKUMA Robotics,"Niwa, Aichi",Japan,Automation solutions for aerospace,,,
+Supplier,Kuraray Co.,"Tokuyama, Yamaguchi",Japan,Advanced polymers and composites,,,
+Supplier,Toyota Industries,"Kariya, Aichi",Japan,Precision mechanical components,,,
+Supplier,JTEKT Corporation,"Nagoya, Aichi",Japan,Steering systems and bearings,,,
+Supplier,MHI Aircraft Engines,"Komaki, Aichi",Japan,Turbofan engine manufacturing,,,
+Supplier,Shimadzu Precision Engineering,"Kyoto, Kyoto",Japan,Measurement systems for aerospace,,,
+Supplier,Furukawa Electric Co.,"Tokyo, Tokyo",Japan,Aerospace wiring harnesses,,,
+Supplier,NTT Data Corporation,"Tokyo, Tokyo",Japan,Digital systems for aerospace,,,
+Supplier,Sumitomo Precision Products,"Amagasaki, Hyogo",Japan,Precision aerospace machining,,,
+Supplier,TE Connectivity Japan,"Tokyo, Tokyo",Japan,Connectors and aerospace sensors,,,
+Supplier,Panasonic Avionics,"Osaka, Osaka",Japan,In-flight entertainment systems,,,
+Supplier,Mitsubishi Paper Mills,"Tokyo, Tokyo",Japan,Specialty papers for aerospace uses,,,
+Supplier,Toray Industries,"Tokyo, Tokyo",Japan,Carbon fiber composites,,,
+Supplier,Asahi Kasei,"Tokyo, Tokyo",Japan,High-performance fibers and materials,,,
+Supplier,Nippon Petroleum & Energy,"Tokyo, Tokyo",Japan,Jet fuel and lubricants,,,
+Supplier,Seiko Instruments,"Chiba, Chiba",Japan,Precision sensors and timing devices,,,
+Supplier,Oki Electric Industry,"Tokyo, Tokyo",Japan,Communication systems for aerospace,,,
+Supplier,FANUC Japan,"Yamanashi, Japan",Japan,Industrial robots for aerospace assembly,,,
+Supplier,Yamaha Motor Company,"Shizuoka, Shizuoka",Japan,Small propulsion systems,,,
+Supplier,Mazak Corporation,"Ōguchi, Aichi",Japan,Advanced CNC machine tools,,,
+Supplier,Komatsu Industries,"Tokyo, Tokyo",Japan,Construction of aerospace manufacturing systems,,,
+Supplier,NEC Corporation,"Tokyo, Tokyo",Japan,Air traffic control and avionics,,,
+Supplier,Kyocera Corporation,"Kyoto, Kyoto",Japan,Ceramic components for aerospace,,,
+Supplier,Suzuki Aerospace Division,"Tokyo, Tokyo",Japan,Light aircraft compo,,,
+Supplier,Korea Aerospace Industries (KAI),"Gimhae, Gyeongsangnam-do",South Korea,Aircraft and helicopter manufacturing,,,
+Supplier,Hanwha Aerospace,"Changwon, Gyeongsangnam-do",South Korea,Aircraft engines and components,,,
+Supplier,LIG Nex1,"Seongnam, Gyeonggi-do",South Korea,Aerospace electronics and sensors,,,
+Supplier,Korea Engine Industries,Incheon,South Korea,Engine maintenance and components,,,
+Supplier,Hyundai Mobis Aerospace Division,Seoul,South Korea,Automotive‑aerospace systems convergence,,,
+Supplier,Doosan DST,"Changwon, Gyeongsangnam-do",South Korea,Aerospace parts and structural machining,,,
+Supplier,STX Engine,"Changwon, Gyeongsangnam‑do",South Korea,Jet engine components,,,
+Supplier,KT&G Aerospace,Gwangju,South Korea,Aerospace materials and composites,,,
+Supplier,SKS AeroTech,"Cheongju, Chungcheongbuk-do",South Korea,Composite aerospace parts,,,
+Supplier,Seoul Precision Industry,"Seongnam, Gyeonggi-do",South Korea,Precision machining for aerospace,,,
+Supplier,Samwoo Immersion,"Gimpo, Gyeonggi-do",South Korea,Surface treatment and coatings,,,
+Supplier,SNT Dynamics,"Changwon, Gyeongsangnam-do",South Korea,Hydraulic systems for aerospace,,,
+Supplier,Kyungwon Precision Machinery,"Pyeongtaek, Gyeonggi-do",South Korea,Gear systems for aerospace,,,
+Supplier,Dongsung FineTec,Incheon,South Korea,Fasteners and precision parts,,,
+Supplier,Yujin Metal,"Gimhae, Gyeongsangnam-do",South Korea,Titanium aerospace forgings,,,
+Supplier,Woojin Industrial Systems,"Goyang, Gyeonggi-do",South Korea,Aircraft hydraulic components,,,
+Supplier,"MST Co., Ltd.","Seongnam, Gyeonggi-do",South Korea,Flight control actuation systems,,,
+Supplier,Korea Instrumentation & Control,Incheon,South Korea,Avionics instruments,,,
+Supplier,Maxon Precision,"Bucheon, Gyeonggi-do",South Korea,Precision molds for aerospace composites,,,
+Supplier,Firstec,"Gimcheon, Gyeongsangbuk-do",South Korea,NDT inspection systems,,,
+Supplier,Kolon Aerospace,Seoul,South Korea,Composite materials for aerospace,,,
+Supplier,Dongwon Hitech,Busan,South Korea,Engine part manufacturing,,,
+Supplier,Hyundai Rotem Aerospace,"Changwon, Gyeongsangnam-do",South Korea,Aircraft components,,,
+Supplier,SeAH Besteel Aerospace Division,"Pohang, Gyeongsangbuk-do",South Korea,High‑strength steel parts,,,
+Supplier,KGC Electronics Aerospace,"Cheongju, Chungcheongbuk-do",South Korea,Avionics modules,,,
+Supplier,Elcom Tech,Gwangju,South Korea,Electrical harnesses for aircraft,,,
+Supplier,Daesung Aero Tech,Ulsan,South Korea,Aircraft structural components,,,
+Supplier,TAT Technologies Korea,Incheon,South Korea,Precision tubes and hoses,,,
+Supplier,Namsung Precision,"Seongnam, Gyeonggi-do",South Korea,Machined aerospace parts,,,
+Supplier,HanmiMicron,"Dongtan, Gyeonggi-do",South Korea,Microelectronic aerospace sensors,,,
+Supplier,Posco Aerospace,"Pohang, Gyeongsangbuk-do",South Korea,Aerospace-grade alloys,,,
+Supplier,NURI Aerospace,"Cheonan, Chungcheongnam-do",South Korea,Rocket and propulsion systems,,,
+Supplier,EMWIN Tech,Incheon,South Korea,Ground support equipment,,,
+Supplier,Daeho Precision Machinery,Seoul,South Korea,Precision molds and fixtures,,,
+Supplier,JK Tech,"Hwaseong, Gyeonggi-do",South Korea,Aerospace CNC machining,,,
+Supplier,STX-heavy industries,"Changwon, Gyeongsangnam-do",South Korea,Ship and aerospace structures,,,
+Supplier,Doowon Precision,Sejong,South Korea,Aircraft fasteners,,,
+Supplier,Daewon PSC,"Gimpo, Gyeonggi-do",South Korea,Panel assemblers for aircraft,,,
+Supplier,Dongwoo Fine-Chem,Ulsan,South Korea,Specialty coatings for aerospace,,,
+Supplier,BAE Systems Korea,Seoul,South Korea,Defense and aerospace systems,,,
+Supplier,Cobham Korea,"Goyang, Gyeonggi-do",South Korea,Landing gear and safety systems,,,
+Supplier,EWT Coatings Korea,Busan,South Korea,Aerospace surface coatings,,,
+Supplier,Halla Climate Control,"Cheonan, Chungcheongnam-do",South Korea,Environmental control systems,,,
+Supplier,Kaisertech,"Seongnam, Gyeonggi-do",South Korea,Tooling for aerospace manufacturing,,,
+Supplier,KNF Tech Korea,Seoul,South Korea,Vacuum pumps for aerospace,,,
+Supplier,NDT Korea,Daejeon,South Korea,Non‑destructive testing services,,,
+Supplier,Jentec Precision,Incheon,South Korea,Machined structural parts,,,
+Supplier,Doosan Machine Tools Aerospace Division,"Changwon, Gyeongsangnam-do",South Korea,Machine tools,,,
+Supplier,Sungwoo Precision,"Pyeongtaek, Gyeonggi-do",South Korea,High‑precision machining,,,
+Supplier,KRISS (Korea Research Institute of Standards and Science),Daejeon,South Korea,Aerospace calibration and metrology,,,
+Supplier,SK hynix Aerospace Division,"Icheon, Gyeonggi-do",South Korea,Memory components for avionics,,,
+Supplier,"SMT Co., Ltd.",Gwangju,South Korea,Structural machining,,,
+Supplier,ISA Aero,"Ansan, Gyeonggi-do",South Korea,Aircraft interiors,,,
+Supplier,Donghee Precision,Seoul,South Korea,Fasteners and precision parts,,,
+Supplier,Kopu Engineering,"Gwangmyeong, Gyeonggi-do",South Korea,Aerospace fluid systems,,,
+Supplier,Dongwoo Mechatronics,Busan,South Korea,Automation for aerospace assembly,,,
+Supplier,Hanon Systems Aerospace,"Seongnam, Gyeonggi-do",South Korea,Thermal management systems,,,
+Supplier,Nova AeroTech,"Gimpo, Gyeonggi-do",South Korea,Composite fabrication for aerospace,,,
+Supplier,Woori Precision,Sejong,South Korea,Precision machinings,,,
+Supplier,Solitech Coatings,Busan,South Korea,Protective coatings,,,
+Supplier,KCC Aerospace Coatings,"Gyeongsan, Gyeongsangbuk-do",South Korea,Paints/coatings for aircraft,,,
+Supplier,LS Mtron Aerospace Division,"Changwon, Gyeongsangnam-do",South Korea,Hydraulic components,,,
+Supplier,SK Innovation Aerospace,Seoul,South Korea,Lubricants,,,
+Supplier,Hyundai Wia Aerospace,"Changwon, Gyeongsangnam-do",South Korea,Gear systems,,,
+Supplier,Korea Ground Research Institute,Seoul,South Korea,GTW testing and aerospace R&D,,,
+Supplier,SP Component Co.,"Pyeongtaek, Gyeonggi-do",South Korea,Satellite component parts,,,
+Supplier,Daeduck Aero Tech,"Cheonan, Chungcheongnam-do",South Korea,Aircraft engine components,,,
+Supplier,Jeil Precision Inspection,Ulsan,South Korea,Inspection systems,,,
+Supplier,Hanwha Corporation Aerospace,Daejeon,South Korea,Defense aerospace systems,,,
+Supplier,Galan Tech,Busan,South Korea,Composite repair services,,,
+Supplier,Hwashin Precision,Incheon,South Korea,Fine machining,,,
+Supplier,K-water Aerospace,Busan,South Korea,Hydraulic testing systems,,,
+Supplier,Celvo Technologies,Seoul,South Korea,Satellite payload structures,,,
+Supplier,Huvis Aerospace,"Gumi, Gyeongsangbuk-do",South Korea,Fiber composites,,,
+Supplier,COBRA Aerospace,Seoul,South Korea,Aircraft brake systems,,,
+Supplier,Dokrim Precision,"Asan, Chungcheongnam-do",South Korea,Structural fasteners,,,
+Supplier,Daelim Aero,Incheon,South Korea,Aircraft landing gear components,,,
+Supplier,KAI Components,"Gimhae, Gyeongsangnam-do",South Korea,Sub‑assemblies for aircraft,,,
+Supplier,Cosmo Advanced Materials,"Cheonan, Chungcheongnam-do",South Korea,Adhesives and composite materials,,,
+Supplier,Seoyon E-Hwa Aerospace,"Cheonan, Chungcheongnam-do",South Korea,Seat systems for aircraft,,,
+Supplier,Daejeon Fly Inspection,Daejeon,South Korea,Flight inspection and calibration,,,
+Supplier,DST NanoCoatings,Seoul,South Korea,Nano-coatings fo,,,

@@ -1,0 +1,39 @@
+{
+  "brand_info": {
+    "id": "1",
+    "brand_name": "ABARTH",
+    "brand_url": "https://www.rockauto.com/en/catalog/abarth"
+  },
+  "total_files": 1,
+  "max_file_size_mb": 5,
+  "files": [
+    {
+      "file_number": 1,
+      "filename": "rockauto_catalog_schema_format.json",
+      "file_size_mb": 1.16,
+      "years_included": [
+        "1969",
+        "1968",
+        "1967",
+        "1966",
+        "1965",
+        "1964",
+        "1963",
+        "1962",
+        "1961",
+        "1960",
+        "1959",
+        "1958",
+        "1957",
+        "1956",
+        "1955",
+        "1954",
+        "1953",
+        "1952",
+        "1951",
+        "1950"
+      ],
+      "year_count": 20
+    }
+  ]
+}

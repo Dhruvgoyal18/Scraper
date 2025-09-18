@@ -1,0 +1,515 @@
+MIDSTATE TOOL PRODUCT SCRAPING SESSION REPORT
+============================================================
+
+SESSION SUMMARY:
+--------------------
+Start Time: 2025-09-03T14:43:47.630367
+End Time: 2025-09-04T02:54:24.352960
+Total Brands: 81
+Successful Brands: 75
+Total Products: 21260
+Successful Products: 19240
+Failed Products: 2020
+Overall Success Rate: 90.5%
+
+============================================================
+
+BRAND BREAKDOWN:
+--------------------
+
+Brand: AU-VE-CO - AV _ W&E FASTENERS - WE
+  Total Products: 1560
+  Successful: 1554
+  Failed: 6
+  Success Rate: 99.6%
+
+Brand: BADGER AIR BRUSH - BA
+  Total Products: 180
+  Successful: 175
+  Failed: 5
+  Success Rate: 97.2%
+
+Brand: BAYCO PRODUCTS - BY
+  Total Products: 120
+  Successful: 120
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BINKS - BK
+  Total Products: 60
+  Successful: 60
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BLACKHAWK _ PORTO-POWER (SHINN FU) - AW
+  Total Products: 100
+  Successful: 98
+  Failed: 2
+  Success Rate: 98.0%
+
+Brand: BLAIR EQUIPMENT - BL
+  Total Products: 165
+  Successful: 165
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BLAIR PLASTICS - BT
+  Total Products: 23
+  Successful: 23
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BLASTER - BE
+  Total Products: 17
+  Successful: 17
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BOND CORP - BON
+  Total Products: 2
+  Successful: 2
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BONDHUS - BH
+  Total Products: 369
+  Successful: 367
+  Failed: 2
+  Success Rate: 99.5%
+
+Brand: BONE (SHINN FU) - BO
+  Total Products: 6
+  Successful: 6
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BOOSTER-PAC (CLORE) - TB
+  Total Products: 72
+  Successful: 72
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BOSCH (Robert Bosch) - BOS
+  Total Products: 12
+  Successful: 12
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BRANICK - BI
+  Total Products: 103
+  Successful: 102
+  Failed: 1
+  Success Rate: 99.0%
+
+Brand: BRIGHT SOLUTIONS (DIVERSITECH) - BG
+  Total Products: 24
+  Successful: 24
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BROWN AVIATION TOOLS - BAT
+  Total Products: 566
+  Successful: 564
+  Failed: 2
+  Success Rate: 99.6%
+
+Brand: BRUSH RESEARCH - BS
+  Total Products: 624
+  Successful: 624
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BRUT MFG - BR
+  Total Products: 61
+  Successful: 61
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: BUFF & SHINE - BUF
+  Total Products: 50
+  Successful: 50
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: CAL-VAN (HORIZON TOOL) - CV
+  Total Products: 374
+  Successful: 372
+  Failed: 2
+  Success Rate: 99.5%
+
+Brand: CanDo INTERNATIONAL - CAN
+  Total Products: 6
+  Successful: 6
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: CENTRAL TOOLS _ MOODY TOOLS, STORM - CE
+  Total Products: 266
+  Successful: 265
+  Failed: 1
+  Success Rate: 99.6%
+
+Brand: CH HANSON - CH
+  Total Products: 24
+  Successful: 24
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: CHAMPION PNEUMATIC - GD
+  Total Products: 14
+  Successful: 14
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: CHANNELLOCK - CL
+  Total Products: 164
+  Successful: 163
+  Failed: 1
+  Success Rate: 99.4%
+
+Brand: CHICAGO PNEUMATIC - CP
+  Total Products: 701
+  Successful: 77
+  Failed: 624
+  Success Rate: 11.0%
+
+Brand: CHICAGO PNEUMATIC COMPRESSORS - CP
+  Total Products: 5
+  Successful: 0
+  Failed: 5
+  Success Rate: 0.0%
+
+Brand: CLIPLIGHT (DIVERSITECH) - CU
+  Total Products: 98
+  Successful: 0
+  Failed: 98
+  Success Rate: 0.0%
+
+Brand: CLORE AUTOMOTIVE - CLR
+  Total Products: 72
+  Successful: 0
+  Failed: 72
+  Success Rate: 0.0%
+
+Brand: COATS (HENNESSY INDUSTRIES) - CC
+  Total Products: 41
+  Successful: 0
+  Failed: 41
+  Success Rate: 0.0%
+
+Brand: COILHOSE (ACME) - AMA
+  Total Products: 359
+  Successful: 0
+  Failed: 359
+  Success Rate: 0.0%
+
+Brand: COLEMAN CABLE (SOUTHWIRE) - CM
+  Total Products: 13
+  Successful: 0
+  Failed: 13
+  Success Rate: 0.0%
+
+Brand: COOPER (APEX BITS) - AP
+  Total Products: 983
+  Successful: 203
+  Failed: 780
+  Success Rate: 20.7%
+
+Brand: COWLES _ CAL-STRIPE _ ARLON - AN
+  Total Products: 142
+  Successful: 142
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: COWLES _ PROTEKTO-TRIM - PS
+  Total Products: 204
+  Successful: 204
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: COXREELS - CX
+  Total Products: 41
+  Successful: 41
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: CPS PRODUCTS - CS
+  Total Products: 244
+  Successful: 242
+  Failed: 2
+  Success Rate: 99.2%
+
+Brand: CRESCENT (APEX TOOL GROUP) - CNT
+  Total Products: 68
+  Successful: 68
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: CRUSHPROOF TUBING - CT
+  Total Products: 59
+  Successful: 59
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: CTA MANUFACTURING - CTA
+  Total Products: 1054
+  Successful: 1054
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DAREX (DRILL DOCTOR) - DD
+  Total Products: 10
+  Successful: 10
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DENT FIX (SPITZNAGEL) - DF
+  Total Products: 272
+  Successful: 272
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DIVERSITECH (CLIPLIGHT) - CU
+  Total Products: 98
+  Successful: 98
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DIVERSITECH (STRIDE TOOL _ BRIGHT SOLUTIONS _ IMPERIAL) - BG - IM
+  Total Products: 766
+  Successful: 766
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DEWALT - DW
+  Total Products: 474
+  Successful: 474
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DREMEL (ROBERT BOSCH) - DE
+  Total Products: 99
+  Successful: 99
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DRILL DOCTOR (DAREX) - DD
+  Total Products: 10
+  Successful: 10
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DURSTON (VIM) - VI
+  Total Products: 454
+  Successful: 453
+  Failed: 1
+  Success Rate: 99.8%
+
+Brand: DYNABRADE _ NATIONAL DETROIT - DB
+  Total Products: 629
+  Successful: 629
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: DYNATRON (3M _ MARSON) - DY
+  Total Products: 18
+  Successful: 18
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: EEZER PRODUCTS - EE
+  Total Products: 52
+  Successful: 52
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: ELECTRONIC SPECIALTIES - ES
+  Total Products: 109
+  Successful: 109
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: ENCON SAFETY PRODUCTS - ENC
+  Total Products: 49
+  Successful: 49
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: ESAB (VICTOR - FIREPOWER) VQ
+  Total Products: 157
+  Successful: 157
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: EVERCOAT (FIBRE GLASS EVERCOAT) - FE
+  Total Products: 8
+  Successful: 8
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: EXTREME - EXT
+  Total Products: 20
+  Successful: 20
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: EZ RED - EZ
+  Total Products: 158
+  Successful: 158
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FEDPRO _ TUB O' TOWELS - FPR
+  Total Products: 26
+  Successful: 26
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FERRO INDUSTRIES - FR
+  Total Products: 20
+  Successful: 20
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FIBRE GLASS EVERCOAT (EVERCOAT) - FE
+  Total Products: 8
+  Successful: 8
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FIREPOWER (ESAB _ VICTOR) - VQ
+  Total Products: 157
+  Successful: 157
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FIX-A-THREAD (HOWMET) - FIX
+  Total Products: 21
+  Successful: 21
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FJC PRODUCTS - FJC
+  Total Products: 172
+  Successful: 172
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FLEXZILLA (LEGACY MFG) - LM
+  Total Products: 95
+  Successful: 95
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FLORIDA PNEUMATIC _ AIRCAT - ACA
+  Total Products: 258
+  Successful: 258
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FLUKE CORP - FL
+  Total Products: 147
+  Successful: 147
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: FRED V FOWLER CO - FW
+  Total Products: 47
+  Successful: 47
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GARDNER DENVER _ CHAMPION - GD
+  Total Products: 14
+  Successful: 14
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GEARWRENCH (APEX TOOL GROUP) - GWR
+  Total Products: 1622
+  Successful: 1620
+  Failed: 2
+  Success Rate: 99.9%
+
+Brand: GEDORE _ KLANN - KL
+  Total Products: 88
+  Successful: 88
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GEMTEX - GT
+  Total Products: 158
+  Successful: 158
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GENERAL TOOLS & INSTRUMENT - GN
+  Total Products: 182
+  Successful: 182
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GERSON LOUIS M CO - GE
+  Total Products: 38
+  Successful: 37
+  Failed: 1
+  Success Rate: 97.4%
+
+Brand: GL ENTERPRISES _ COSTER - CO
+  Total Products: 31
+  Successful: 31
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GOJAK _ UNITEC (ZENDEX) - UT
+  Total Products: 92
+  Successful: 92
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GOODALL (VANAIR) - GO
+  Total Products: 152
+  Successful: 152
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GRACO INDUSTRIAL - GRA
+  Total Products: 616
+  Successful: 616
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: GREY PNEUMATIC - GP
+  Total Products: 3679
+  Successful: 3679
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: H&S AUTOSHOT - HS
+  Total Products: 164
+  Successful: 164
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: HANSON (IRWIN) - HN
+  Total Products: 1015
+  Successful: 1015
+  Failed: 0
+  Success Rate: 100.0%
+
+Brand: HEIN WERNER (SHINN FU) - HW
+  Total Products: 29
+  Successful: 29
+  Failed: 0
+  Success Rate: 100.0%
+
+============================================================
+FILES CREATED:
+---------------
+• Individual brand files: scraped_data/by_brand/[brand_name].json
+• Session summary: scraped_data/scraping_session_[timestamp].json
+• This report: scraped_data/scraping_report_[timestamp].txt
+• Logs: logs/scraping_log_[timestamp].log
+• Error logs: logs/errors_[timestamp].log
+
+NEW FEATURE: Features/Benefits data now extracted from product pages

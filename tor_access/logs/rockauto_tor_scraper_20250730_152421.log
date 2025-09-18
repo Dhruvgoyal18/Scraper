@@ -1,0 +1,29 @@
+2025-07-30 15:24:21,457 - RockAutoTorScraper - INFO - _setup_logging:481 - ============================================================
+2025-07-30 15:24:21,457 - RockAutoTorScraper - INFO - _setup_logging:482 - RockAutoTorScraper initialized
+2025-07-30 15:24:21,457 - RockAutoTorScraper - INFO - _setup_logging:483 - Log file: logs/rockauto_tor_scraper_20250730_152421.log
+2025-07-30 15:24:21,458 - RockAutoTorScraper - INFO - _setup_logging:484 - Base URL: https://www.rockauto.com
+2025-07-30 15:24:21,458 - RockAutoTorScraper - INFO - _setup_logging:485 - Request delay: 3s
+2025-07-30 15:24:21,458 - RockAutoTorScraper - INFO - _setup_logging:486 - Headless mode: False
+2025-07-30 15:24:21,459 - RockAutoTorScraper - INFO - _setup_logging:487 - ============================================================
+2025-07-30 15:24:21,459 - RockAutoTorScraper - WARNING - main:1104 - rockauto_categories_final.json not found. Using example URLs.
+2025-07-30 15:24:21,459 - RockAutoTorScraper - INFO - main:1115 - Current Progress - Status: completed, Processed: 2/2 URLs
+2025-07-30 15:24:21,460 - RockAutoTorScraper - INFO - main:1118 - Completion: 100.0%
+2025-07-30 15:24:21,460 - RockAutoTorScraper - INFO - scrape_multiple_urls:925 - Starting batch scrape of 2 URLs through Tor
+2025-07-30 15:24:21,460 - RockAutoTorScraper - INFO - start_tor_browser:492 - Starting Tor Browser...
+2025-07-30 15:24:31,221 - RockAutoTorScraper - INFO - start_tor_browser:507 - Tor is working correctly!
+2025-07-30 15:24:45,592 - RockAutoTorScraper - INFO - load_existing_results:909 - Loaded existing results from rockauto_products_tor.json
+2025-07-30 15:24:45,592 - RockAutoTorScraper - INFO - scrape_multiple_urls:954 - Resuming from index 2 (already scraped 2 URLs)
+2025-07-30 15:24:45,592 - RockAutoTorScraper - INFO - scrape_multiple_urls:965 - Processing 0 remaining URLs
+2025-07-30 15:24:45,593 - RockAutoTorScraper - INFO - save_results_to_file:893 - Created backup: rockauto_products_tor.json.backup_20250730_152445
+2025-07-30 15:24:45,594 - RockAutoTorScraper - INFO - save_results_to_file:898 - Results saved to rockauto_products_tor.json
+2025-07-30 15:24:45,594 - RockAutoTorScraper - INFO - scrape_multiple_urls:1004 - ============================================================
+2025-07-30 15:24:45,595 - RockAutoTorScraper - INFO - scrape_multiple_urls:1005 - SCRAPING COMPLETED
+2025-07-30 15:24:45,595 - RockAutoTorScraper - INFO - scrape_multiple_urls:1006 - Total URLs processed: 2
+2025-07-30 15:24:45,596 - RockAutoTorScraper - INFO - scrape_multiple_urls:1007 - Successful: 2
+2025-07-30 15:24:45,596 - RockAutoTorScraper - INFO - scrape_multiple_urls:1008 - Failed: 0
+2025-07-30 15:24:45,596 - RockAutoTorScraper - INFO - scrape_multiple_urls:1009 - Success rate: 100.0%
+2025-07-30 15:24:45,597 - RockAutoTorScraper - INFO - scrape_multiple_urls:1010 - ============================================================
+2025-07-30 15:24:48,097 - RockAutoTorScraper - INFO - stop_tor_browser:528 - Tor browser stopped
+2025-07-30 15:24:48,098 - RockAutoTorScraper - INFO - main:1129 - Last 5 Product Summaries:
+2025-07-30 15:24:48,098 - RockAutoTorScraper - INFO - main:1132 - -2. Brand: FEL-PRO, Part: ES70356 | Description: Set... | Images: 1 available
+2025-07-30 15:24:48,098 - RockAutoTorScraper - INFO - main:1132 - -1. Brand: RockAuto, Part: 404

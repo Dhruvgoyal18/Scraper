@@ -1,0 +1,494 @@
+{
+    "brand_name": "INTERNATIONAL (SPG INTERNATIONAL) - INB",
+    "brand_info": {
+        "name": "INTERNATIONAL (SPG INTERNATIONAL) - INB",
+        "url": "https://www.midstatetool.com/catalog/shop/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV?a=1",
+        "products": [
+            {
+                "title": "INVRT5606RD-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/invrt5606rd-international-tool/CLENC9e7526d19576027623e59ef63cdb178c?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INBR848-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inbr848-international-tool/CLENC6fcb206004e3ab91?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INSRB4205BK-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/insrb4205bk-international-tool/CLENCc826c24defb3c2d9ee5ca5daa19a24b6?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INSRT4200-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/insrt4200-international-tool/CLENCb460aa02c0576a29dc7b3848763525f4?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "IN3618-C-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/in3618-c-international-tool/CLENC2ea1b6c514b493bf970c59e3d4f194b7?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INB488-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb488-international-tool/CLENC4c92adb889eeb087?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INB522-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb522-international-tool/CLENCa628f0c4c3eaabb7?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INB528-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb528-international-tool/CLENC8f8222aa61737f38?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INB849B-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb849b-international-tool/CLENCdd8d78cb1ad0c153?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INB861-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb861-international-tool/CLENC8a0d956a979c4db0?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INBR350-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inbr350-international-tool/CLENCf11fc076e3831176?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            {
+                "title": "INBR790-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inbr790-international-tool/CLENC601ceea955f2d6fe?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-02T03:36:01.365800",
+    "total_products": 12,
+    "successful_scrapes": 12,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/invrt5606rd-international-tool/CLENC9e7526d19576027623e59ef63cdb178c?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:01.936174",
+            "original_product_data": {
+                "title": "INVRT5606RD-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/invrt5606rd-international-tool/CLENC9e7526d19576027623e59ef63cdb178c?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INVRT5606RD-INTERNATIONAL TOOL",
+            "description_short": "+CHEST 6 DRAWER - RD FOB*",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$1,200.74 / EA",
+            "availability": "Your Price:$1,200.74 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INVRT5606RD_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INVRT5606RD",
+                "Item Desc": "+CHEST 6 DRAWER - RD FOB*",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CN",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GBUILDING",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINVRT5606RD-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inbr848-international-tool/CLENC6fcb206004e3ab91?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:03.969482",
+            "original_product_data": {
+                "title": "INBR848-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inbr848-international-tool/CLENC6fcb206004e3ab91?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INBR848-INTERNATIONAL TOOL",
+            "description_short": "\"37\"\" 8 Drawer HD Side Bx R/B RD W/CHRM*\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$657.73 / EA",
+            "availability": "Your Price:$657.73 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INBR848_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INBR848",
+                "Item Desc": "\"37\"\" 8 Drawer HD Side Bx R/B RD W/CHRM*\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GF132",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINBR848-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/insrb4205bk-international-tool/CLENCc826c24defb3c2d9ee5ca5daa19a24b6?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:06.008782",
+            "original_product_data": {
+                "title": "INSRB4205BK-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/insrb4205bk-international-tool/CLENCc826c24defb3c2d9ee5ca5daa19a24b6?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INSRB4205BK-INTERNATIONAL TOOL",
+            "description_short": "FIVE DRAWER CAB- BLK- PPD FCTY*",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$2,091.17 / EA",
+            "availability": "Your Price:$2,091.17 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INSRB4205BK_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INSRB4205BK",
+                "Item Desc": "FIVE DRAWER CAB- BLK- PPD FCTY*",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GBUILDING",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINSRB4205BK-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/insrt4200-international-tool/CLENCb460aa02c0576a29dc7b3848763525f4?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:08.045384",
+            "original_product_data": {
+                "title": "INSRT4200-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/insrt4200-international-tool/CLENCb460aa02c0576a29dc7b3848763525f4?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INSRT4200-INTERNATIONAL TOOL",
+            "description_short": "\"+42\"\" X 24\"\" DP CANOPY BX-RD FOB FCTY*\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$732.17 / EA",
+            "availability": "Your Price:$732.17 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INSRT4200_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INSRT4200",
+                "Item Desc": "\"+42\"\" X 24\"\" DP CANOPY BX-RD FOB FCTY*\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GB072",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINSRT4200-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/in3618-c-international-tool/CLENC2ea1b6c514b493bf970c59e3d4f194b7?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:10.043749",
+            "original_product_data": {
+                "title": "IN3618-C-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/in3618-c-international-tool/CLENC2ea1b6c514b493bf970c59e3d4f194b7?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "IN3618-C-INTERNATIONAL TOOL",
+            "description_short": "SLIDERS FOR VRB2707RD*",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$27.62 / EA",
+            "availability": "Your Price:$27.62 / EAAvailability:2 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "IN3618-C",
+                "Item Desc": "SLIDERS FOR VRB2707RD*",
+                "Product Group Id": "IN01",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBIN3618-C-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inb488-international-tool/CLENC4c92adb889eeb087?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:12.239895",
+            "original_product_data": {
+                "title": "INB488-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb488-international-tool/CLENC4c92adb889eeb087?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INB488-INTERNATIONAL TOOL",
+            "description_short": "\"EFB-2703RD 27\"\" 3 DRAWER DIY CAB*\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$366.71 / EA",
+            "availability": "Your Price:$366.71 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INB488_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INB488",
+                "Item Desc": "\"EFB-2703RD 27\"\" 3 DRAWER DIY CAB*\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GBUILDING",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINB488-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inb522-international-tool/CLENCa628f0c4c3eaabb7?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:14.275531",
+            "original_product_data": {
+                "title": "INB522-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb522-international-tool/CLENCa628f0c4c3eaabb7?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INB522-INTERNATIONAL TOOL",
+            "description_short": "\"(HBB-2600RD) 26\"\" Metal Hand Box*\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$89.02 / EA",
+            "availability": "Your Price:$89.02 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INB522_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INB522",
+                "Item Desc": "\"(HBB-2600RD) 26\"\" Metal Hand Box*\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CN",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GB131",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINB522-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inb528-international-tool/CLENC8f8222aa61737f38?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:16.292664",
+            "original_product_data": {
+                "title": "INB528-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb528-international-tool/CLENC8f8222aa61737f38?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INB528-INTERNATIONAL TOOL",
+            "description_short": "\"(HBB-1900SP) 19\"\" Metal Hand Box*\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$41.25 / EA",
+            "availability": "Your Price:$41.25 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INB528_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INB528",
+                "Item Desc": "\"(HBB-1900SP) 19\"\" Metal Hand Box*\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CN",
+                "Harmonization Code": "94032000",
+                "Bin Code": "MTS001",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINB528-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inb849b-international-tool/CLENCdd8d78cb1ad0c153?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:18.315130",
+            "original_product_data": {
+                "title": "INB849B-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb849b-international-tool/CLENCdd8d78cb1ad0c153?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INB849B-INTERNATIONAL TOOL",
+            "description_short": "\"37\"\" 1 shelf HD Side Bx-Tall-BLK*\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$361.08 / EA",
+            "availability": "Your Price:$361.08 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INB849B_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INB849B",
+                "Item Desc": "\"37\"\" 1 shelf HD Side Bx-Tall-BLK*\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GB154",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINB849B-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inb861-international-tool/CLENC8a0d956a979c4db0?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:20.369791",
+            "original_product_data": {
+                "title": "INB861-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inb861-international-tool/CLENC8a0d956a979c4db0?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INB861-INTERNATIONAL TOOL",
+            "description_short": "\"+42\"\" 9 Drawer H.D.Top Chest w/fwd*\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$688.44 / EA",
+            "availability": "Your Price:$688.44 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INB861_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INB861",
+                "Item Desc": "\"+42\"\" 9 Drawer H.D.Top Chest w/fwd*\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GC022",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINB861-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inbr350-international-tool/CLENCf11fc076e3831176?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:22.450835",
+            "original_product_data": {
+                "title": "INBR350-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inbr350-international-tool/CLENCf11fc076e3831176?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INBR350-INTERNATIONAL TOOL",
+            "description_short": "BODY SHOP MOBILE WORK STATION*",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$1,191.84 / EA",
+            "availability": "Your Price:$1,191.84 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INBR350_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INBR350",
+                "Item Desc": "BODY SHOP MOBILE WORK STATION*",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GC021",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINBR350-INTERNATIONAL TOOL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/inbr790-international-tool/CLENC601ceea955f2d6fe?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV",
+            "scraped_timestamp": "2025-09-02T03:36:24.703911",
+            "original_product_data": {
+                "title": "INBR790-INTERNATIONAL TOOL",
+                "url": "https://www.midstatetool.com/buy/product/inbr790-international-tool/CLENC601ceea955f2d6fe?ID=/INTERNATIONAL-SPG-INTERNATIONAL-INB/mfr-7GV"
+            },
+            "product_name": "INBR790-INTERNATIONAL TOOL",
+            "description_short": "\"(BL02790R) 27\"\" 10 DrwR HDTop Chest R/B\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$641.03 / EA",
+            "availability": "Your Price:$641.03 / EAAvailability:2 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/INBR790_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "INBR790",
+                "Item Desc": "\"(BL02790R) 27\"\" 10 DrwR HDTop Chest R/B\"",
+                "Product Group Id": "IN01",
+                "Country of Origin": "CA",
+                "Harmonization Code": "94032000",
+                "Bin Code": "GB162",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "INTERNATIONAL TOOL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersINTERNATIONAL (SPG INTERNATIONAL) - INBINBR790-INTERNATIONAL TOOL"
+        }
+    ],
+    "failed_urls": []
+}

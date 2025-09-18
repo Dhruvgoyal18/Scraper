@@ -1,0 +1,36 @@
+{
+    "brand_name": "BERKELEY",
+    "brand_url": "https://www.rockauto.com/en/catalog/berkeley",
+    "years": [
+        {
+            "year": "1961",
+            "year_url": "https://www.rockauto.com/en/catalog/berkeley,1961",
+            "models": []
+        },
+        {
+            "year": "1960",
+            "year_url": "https://www.rockauto.com/en/catalog/berkeley,1960",
+            "models": []
+        },
+        {
+            "year": "1959",
+            "year_url": "https://www.rockauto.com/en/catalog/berkeley,1959",
+            "models": []
+        },
+        {
+            "year": "1958",
+            "year_url": "https://www.rockauto.com/en/catalog/berkeley,1958",
+            "models": []
+        },
+        {
+            "year": "1957",
+            "year_url": "https://www.rockauto.com/en/catalog/berkeley,1957",
+            "models": []
+        },
+        {
+            "year": "1956",
+            "year_url": "https://www.rockauto.com/en/catalog/berkeley,1956",
+            "models": []
+        }
+    ]
+}

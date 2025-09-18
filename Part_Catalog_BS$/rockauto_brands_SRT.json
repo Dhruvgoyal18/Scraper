@@ -1,0 +1,16 @@
+{
+    "brand_name": "SRT",
+    "brand_url": "https://www.rockauto.com/en/catalog/srt",
+    "years": [
+        {
+            "year": "2014",
+            "year_url": "https://www.rockauto.com/en/catalog/srt,2014",
+            "models": []
+        },
+        {
+            "year": "2013",
+            "year_url": "https://www.rockauto.com/en/catalog/srt,2013",
+            "models": []
+        }
+    ]
+}

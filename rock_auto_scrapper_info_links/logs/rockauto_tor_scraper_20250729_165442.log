@@ -1,0 +1,26 @@
+2025-07-29 16:54:42,436 - RockAutoTorScraper - INFO - _setup_logging:81 - ============================================================
+2025-07-29 16:54:42,436 - RockAutoTorScraper - INFO - _setup_logging:82 - RockAutoTorScraper initialized
+2025-07-29 16:54:42,437 - RockAutoTorScraper - INFO - _setup_logging:83 - Log file: logs/rockauto_tor_scraper_20250729_165442.log
+2025-07-29 16:54:42,437 - RockAutoTorScraper - INFO - _setup_logging:84 - Base URL: https://www.rockauto.com
+2025-07-29 16:54:42,437 - RockAutoTorScraper - INFO - _setup_logging:85 - Request delay: 3s
+2025-07-29 16:54:42,444 - RockAutoTorScraper - INFO - _setup_logging:86 - ============================================================
+2025-07-29 16:54:42,660 - RockAutoTorScraper - INFO - main:791 - Loaded 24363 URLs from rockauto_categories_final.json
+2025-07-29 16:54:42,661 - RockAutoTorScraper - INFO - main:808 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-29 16:54:42,663 - RockAutoTorScraper - INFO - setup_tor_driver:93 - Setting up Tor Browser driver...
+2025-07-29 16:54:42,663 - RockAutoTorScraper - ERROR - setup_tor_driver:139 - Failed to setup Tor Browser driver: TorBrowserDriver.__init__() got an unexpected keyword argument 'tbb_dir'
+Traceback (most recent call last):
+  File "C:\Scraper\rock_auto_scrapper_info_links\scrapy_url4_tor.py", line 116, in setup_tor_driver
+    self.driver = TorBrowserDriver(**driver_kwargs)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+TypeError: TorBrowserDriver.__init__() got an unexpected keyword argument 'tbb_dir'
+2025-07-29 16:54:42,666 - RockAutoTorScraper - ERROR - main:835 - Unexpected error in main function: Failed to setup Tor browser driver
+Traceback (most recent call last):
+  File "C:\Scraper\rock_auto_scrapper_info_links\scrapy_url4_tor.py", line 815, in main
+    results = scraper.scrape_multiple_urls(
+        urls,
+    ...<3 lines>...
+        new_identity_interval=10  # Get new Tor identity every 10 URLs
+    )
+  File "C:\Scraper\rock_auto_scrapper_info_links\scrapy_url4_tor.py", line 590, in scrape_multiple_urls
+    raise Exception("Failed to setup Tor browser driver")
+Exception: Failed to setup Tor browser driver

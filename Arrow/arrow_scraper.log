@@ -1,0 +1,2 @@
+2025-08-01 19:33:05,513 - ERROR - Critical error in main: 
+2025-08-01 19:33:15,069 - ERROR - Error creating browser: module 'nodriver' has no attribute 'start'

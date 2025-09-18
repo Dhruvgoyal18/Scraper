@@ -1,0 +1,8 @@
+2025-07-30 16:34:04,153 - RockAutoTorScraper - INFO - _setup_logging:481 - ============================================================
+2025-07-30 16:34:04,155 - RockAutoTorScraper - INFO - _setup_logging:482 - RockAutoTorScraper initialized
+2025-07-30 16:34:04,156 - RockAutoTorScraper - INFO - _setup_logging:483 - Log file: logs/rockauto_tor_complete_scraper_20250730_163404.log
+2025-07-30 16:34:04,156 - RockAutoTorScraper - INFO - _setup_logging:484 - Base URL: https://www.rockauto.com
+2025-07-30 16:34:04,157 - RockAutoTorScraper - INFO - _setup_logging:485 - Request delay: 3s
+2025-07-30 16:34:04,169 - RockAutoTorScraper - INFO - _setup_logging:486 - Headless mode: False
+2025-07-30 16:34:04,171 - RockAutoTorScraper - INFO - _setup_logging:487 - ============================================================
+2025-07-30 16:34:04,172 - RockAutoTorScraper - WARNING - main:1418 - rockauto_categories_final.json not found. Using example URLs.

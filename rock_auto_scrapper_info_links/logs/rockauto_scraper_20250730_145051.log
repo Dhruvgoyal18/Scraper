@@ -1,0 +1,63 @@
+2025-07-30 14:50:51,348 - RockAutoScraper - INFO - _setup_logging:74 - ============================================================
+2025-07-30 14:50:51,348 - RockAutoScraper - INFO - _setup_logging:75 - RockAutoScraper initialized
+2025-07-30 14:50:51,349 - RockAutoScraper - INFO - _setup_logging:76 - Log file: logs/rockauto_scraper_20250730_145051.log
+2025-07-30 14:50:51,349 - RockAutoScraper - INFO - _setup_logging:77 - Base URL: https://www.rockauto.com
+2025-07-30 14:50:51,349 - RockAutoScraper - INFO - _setup_logging:78 - Request delay: 1s
+2025-07-30 14:50:51,356 - RockAutoScraper - INFO - _setup_logging:79 - ============================================================
+2025-07-30 14:50:51,545 - RockAutoScraper - INFO - main:641 - Loaded 24363 URLs from rockauto_categories_final.json
+2025-07-30 14:50:51,689 - RockAutoScraper - INFO - main:655 - Current Progress - Status: in_progress, Processed: 3000/24363 URLs
+2025-07-30 14:50:51,689 - RockAutoScraper - INFO - main:658 - Completion: 12.3%
+2025-07-30 14:50:51,690 - RockAutoScraper - INFO - scrape_multiple_urls:479 - Starting batch scrape of 24363 URLs
+2025-07-30 14:50:51,800 - RockAutoScraper - INFO - load_existing_results:463 - Loaded existing results from rockauto_products.json
+2025-07-30 14:50:51,801 - RockAutoScraper - INFO - scrape_multiple_urls:501 - Resuming from index 3000 (already scraped 3000 URLs)
+2025-07-30 14:50:51,803 - RockAutoScraper - INFO - scrape_multiple_urls:512 - Processing 21363 remaining URLs
+2025-07-30 14:50:51,804 - RockAutoScraper - INFO - scrape_multiple_urls:515 - Processing 3001/24363: https://www.rockauto.com/en/moreinfo.php?pk=8105652&cc=0&pt=15431
+2025-07-30 14:50:51,804 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=8105652&cc=0&pt=15431
+2025-07-30 14:50:52,822 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'TRUCK', 'part_number': '72020'}
+2025-07-30 14:50:52,823 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 20" LED Light Bar; Straight; Double Row; Combo Flood/Beam 120w; 9,600 Lumens; DT Harness 79900 Requi...
+2025-07-30 14:50:52,824 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 122 characters
+2025-07-30 14:50:52,824 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-30 14:50:52,825 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-30 14:50:52,825 - RockAutoScraper - DEBUG - extract_warning_information:233 - Extracted 1 warnings
+2025-07-30 14:50:52,826 - RockAutoScraper - DEBUG - extract_oem_numbers:243 - No OEM numbers section found
+2025-07-30 14:50:52,826 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': '', 'duration': 'Warranty Information:3 Year: LED Light and Brackets (Covers bulb outage, casing, wiring harness/switch)'}
+2025-07-30 14:50:52,828 - RockAutoScraper - DEBUG - extract_all_image_links:334 - Extracted 1 image links
+2025-07-30 14:50:52,828 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-30 14:50:52,828 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=8105652&cc=0&pt=15431 (took 1.02s)
+2025-07-30 14:50:53,829 - RockAutoScraper - INFO - scrape_multiple_urls:515 - Processing 3002/24363: https://www.rockauto.com/en/moreinfo.php?pk=8105684&cc=0&pt=15431
+2025-07-30 14:50:53,830 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=8105684&cc=0&pt=15431
+2025-07-30 14:50:54,121 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'TRUCK', 'part_number': '74020'}
+2025-07-30 14:50:54,121 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 20" LED Light Bar; Curved; Double Row; Combo Flood/Beam 120w; 9,600 Lumens; DT Harness 79900 Require...
+2025-07-30 14:50:54,122 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 122 characters
+2025-07-30 14:50:54,123 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-30 14:50:54,123 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-30 14:50:54,124 - RockAutoScraper - DEBUG - extract_warning_information:233 - Extracted 1 warnings
+2025-07-30 14:50:54,124 - RockAutoScraper - DEBUG - extract_oem_numbers:243 - No OEM numbers section found
+2025-07-30 14:50:54,124 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': '', 'duration': 'Warranty Information:3 Year: LED Light and Brackets (Covers bulb outage, casing, wiring harness/switch)'}
+2025-07-30 14:50:54,125 - RockAutoScraper - DEBUG - extract_all_image_links:334 - Extracted 1 image links
+2025-07-30 14:50:54,125 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-30 14:50:54,125 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=8105684&cc=0&pt=15431 (took 0.29s)
+2025-07-30 14:50:55,127 - RockAutoScraper - INFO - scrape_multiple_urls:515 - Processing 3003/24363: https://www.rockauto.com/en/moreinfo.php?pk=8652372&cc=0&pt=15431
+2025-07-30 14:50:55,127 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=8652372&cc=0&pt=15431
+2025-07-30 14:50:55,483 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ARIES', 'part_number': '1501262'}
+2025-07-30 14:50:55,484 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 20" Single-Row LED Light Bar; Aluminum...
+2025-07-30 14:50:55,484 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 786 characters
+2025-07-30 14:50:55,484 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-30 14:50:55,485 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-30 14:50:55,486 - RockAutoScraper - DEBUG - extract_warning_information:233 - Extracted 1 warnings
+2025-07-30 14:50:55,486 - RockAutoScraper - DEBUG - extract_oem_numbers:243 - No OEM numbers section found
+2025-07-30 14:50:55,487 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': '', 'duration': 'Warranty Information:12 Months'}
+2025-07-30 14:50:55,488 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 8 specifications
+2025-07-30 14:50:55,488 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=8652372&cc=0&pt=15431 (took 0.36s)
+2025-07-30 14:50:56,490 - RockAutoScraper - INFO - scrape_multiple_urls:515 - Processing 3004/24363: https://www.rockauto.com/en/moreinfo.php?pk=8177996&cc=0&pt=15431
+2025-07-30 14:50:56,492 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=8177996&cc=0&pt=15431
+2025-07-30 14:50:56,858 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'WESTIN', 'part_number': '091221240C'}
+2025-07-30 14:50:56,859 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Stealth LED Light Bar; Black; Double Row; 20 inch Combo w/3W Cree...
+2025-07-30 14:50:56,859 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 193 characters
+2025-07-30 14:50:56,860 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-30 14:50:56,860 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-30 14:50:56,861 - RockAutoScraper - DEBUG - extract_warning_information:233 - Extracted 1 warnings
+2025-07-30 14:50:56,861 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-30 14:50:56,862 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': '', 'duration': 'Warranty Information:Limited Lifetime'}
+2025-07-30 14:50:56,863 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 1 specifications
+2025-07-30 14:50:56,863 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=8177996&cc=0&pt=15431 (took 0.37s)

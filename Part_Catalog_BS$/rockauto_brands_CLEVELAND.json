@@ -1,0 +1,46 @@
+{
+    "brand_name": "CLEVELAND",
+    "brand_url": "https://www.rockauto.com/en/catalog/cleveland",
+    "years": [
+        {
+            "year": "1926",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1926",
+            "models": []
+        },
+        {
+            "year": "1925",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1925",
+            "models": []
+        },
+        {
+            "year": "1924",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1924",
+            "models": []
+        },
+        {
+            "year": "1923",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1923",
+            "models": []
+        },
+        {
+            "year": "1922",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1922",
+            "models": []
+        },
+        {
+            "year": "1921",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1921",
+            "models": []
+        },
+        {
+            "year": "1920",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1920",
+            "models": []
+        },
+        {
+            "year": "1919",
+            "year_url": "https://www.rockauto.com/en/catalog/cleveland,1919",
+            "models": []
+        }
+    ]
+}

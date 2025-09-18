@@ -1,0 +1,21 @@
+{
+    "brand_name": "PANTHER",
+    "brand_url": "https://www.rockauto.com/en/catalog/panther",
+    "years": [
+        {
+            "year": "1974",
+            "year_url": "https://www.rockauto.com/en/catalog/panther,1974",
+            "models": []
+        },
+        {
+            "year": "1973",
+            "year_url": "https://www.rockauto.com/en/catalog/panther,1973",
+            "models": []
+        },
+        {
+            "year": "1972",
+            "year_url": "https://www.rockauto.com/en/catalog/panther,1972",
+            "models": []
+        }
+    ]
+}

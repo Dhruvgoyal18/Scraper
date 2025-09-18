@@ -1,0 +1,472 @@
+{
+    "brand_name": "STEALTHMOUNTS BY METALMARK INDUSTRIAL - MEM",
+    "brand_info": {
+        "name": "STEALTHMOUNTS BY METALMARK INDUSTRIAL - MEM",
+        "url": "https://www.midstatetool.com/catalog/shop/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6?a=1",
+        "products": [
+            {
+                "title": "MEMBH-MW18-RED-2-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membh-mw18-red-2-metalmark-industrial/CLENCee6922a699f5b3c7a576d829c0edbbccdd24c3475c451fb6?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMBM-MW18-RED-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-mw18-red-6-metalmark-industrial/CLENC087f3167077fca45aa754e7a8cf40a7aa2b1b1dc51843826?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMBM-MW12-BLK-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-mw12-blk-6-metalmark-industrial/CLENC087f3167077fca451dd74e18e50e1e63f1cb2fe4ad05d065?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMTM-MW12-BLK-3-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/memtm-mw12-blk-3-metalmark-industrial/CLENC7555d963fa9c005443910ac4c27ca668c5d0e091b9f44373?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMTM-DW18-YLW-4-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/memtm-dw18-ylw-4-metalmark-industrial/CLENC88542351718ef7cdfe9cdf0bc9ab60ddb42c958648633ab3?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMBH-MW12-RED-2-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membh-mw12-red-2-metalmark-industrial/CLENCee6922a699f5b3c787a59525dda4e0dbe8980f92eb893a4d?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMBM-DW20-YLW-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-dw20-ylw-6-metalmark-industrial/CLENCb5629b66dcd5e2e041226af142b31e72d3a0be3e2a5ca068?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMBH-DW-YLW-2-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membh-dw-ylw-2-metalmark-industrial/CLENCa477e7f5372ccd50728ed805295f5730?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMTM-MW18-RED-4-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/memtm-mw18-red-4-metalmark-industrial/CLENC7555d963fa9c0054f116c15d35c5929dba6f34128932cdc0?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            {
+                "title": "MEMBM-DW12-BLK-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-dw12-blk-6-metalmark-industrial/CLENCb5629b66dcd5e2e0e3899e66bc6d2f234c7d66aac08b4abd?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-02T20:03:25.365664",
+    "total_products": 10,
+    "successful_scrapes": 10,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/membh-mw18-red-2-metalmark-industrial/CLENCee6922a699f5b3c7a576d829c0edbbccdd24c3475c451fb6?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:25.779337",
+            "original_product_data": {
+                "title": "MEMBH-MW18-RED-2-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membh-mw18-red-2-metalmark-industrial/CLENCee6922a699f5b3c7a576d829c0edbbccdd24c3475c451fb6?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMBH-MW18-RED-2-METALMARK INDUSTRIAL",
+            "description_short": "MILWAUKEE BIT HOLDER M18 RED 2PK",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$23.44 / PK",
+            "availability": "Your Price:$23.44 / PKAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MEMBH-MW18-RED-2",
+                "Item Desc": "MILWAUKEE BIT HOLDER M18 RED 2PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMBH-MW18-RED-2-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/membm-mw18-red-6-metalmark-industrial/CLENC087f3167077fca45aa754e7a8cf40a7aa2b1b1dc51843826?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:27.728957",
+            "original_product_data": {
+                "title": "MEMBM-MW18-RED-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-mw18-red-6-metalmark-industrial/CLENC087f3167077fca45aa754e7a8cf40a7aa2b1b1dc51843826?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMBM-MW18-RED-6-METALMARK INDUSTRIAL",
+            "description_short": "MILWAUKEE BATTERY MOUNTS M18 RED 6PK",
+            "description_list": [],
+            "features_benefits": [
+                "Batteries are locked in and secured with a click",
+                "Can be mounted in many different directions allowing maximum use of space",
+                "Made in Great Britain",
+                "Made with strong injection molded ABS plastic",
+                "Keep your workshop and work vehicles organized",
+                "Never loose your batteries again!"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$24.89 / PK",
+            "availability": "12 PK",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMBM-MW18-RED-6_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MEMBM-MW18-RED-6",
+                "Item Desc": "MILWAUKEE BATTERY MOUNTS M18 RED 6PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "CC114",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMBM-MW18-RED-6-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/membm-mw12-blk-6-metalmark-industrial/CLENC087f3167077fca451dd74e18e50e1e63f1cb2fe4ad05d065?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:29.706891",
+            "original_product_data": {
+                "title": "MEMBM-MW12-BLK-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-mw12-blk-6-metalmark-industrial/CLENC087f3167077fca451dd74e18e50e1e63f1cb2fe4ad05d065?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMBM-MW12-BLK-6-METALMARK INDUSTRIAL",
+            "description_short": "MILWAUKEE BATTERY MOUNTS BLK M12 6PK",
+            "description_list": [],
+            "features_benefits": [
+                "Batteries are locked in and secured with a click",
+                "Can be mounted in many different directions allowing maximum use of space",
+                "Made in Great Britain",
+                "Made with strong injection molded ABS plastic",
+                "Keep your workshop and work vehicles organized",
+                "Never loose your batteries again!"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$24.89 / PK",
+            "availability": "Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMBM-MW12-BLK-6_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MEMBM-MW12-BLK-6",
+                "Item Desc": "MILWAUKEE BATTERY MOUNTS BLK M12 6PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMBM-MW12-BLK-6-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/memtm-mw12-blk-3-metalmark-industrial/CLENC7555d963fa9c005443910ac4c27ca668c5d0e091b9f44373?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:31.680470",
+            "original_product_data": {
+                "title": "MEMTM-MW12-BLK-3-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/memtm-mw12-blk-3-metalmark-industrial/CLENC7555d963fa9c005443910ac4c27ca668c5d0e091b9f44373?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMTM-MW12-BLK-3-METALMARK INDUSTRIAL",
+            "description_short": "MILWAUKEE M12 TOOL MOUNTS BLK 3PK",
+            "description_list": [],
+            "features_benefits": [
+                "Tools lock into place securely perfect for workshops, tool trailers and work vehicles",
+                "Allows for maximum use of space in your work area",
+                "Made in Great Britain",
+                "Made with strong injection molded ABS plastic",
+                "Protect your tools by keeping them up and out of the way",
+                "Saves precious workshop space!"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$24.89 / PK",
+            "availability": "Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMTM-MW12-BLK-3_L.jpg",
+                "additional_images": [
+                    "https://www.midstatetool.com/images/MTS_Images_Large/MEMTM-MW12-BLK-3_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MEMTM-MW12-BLK-3",
+                "Item Desc": "MILWAUKEE M12 TOOL MOUNTS BLK 3PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMTM-MW12-BLK-3-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/memtm-dw18-ylw-4-metalmark-industrial/CLENC88542351718ef7cdfe9cdf0bc9ab60ddb42c958648633ab3?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:33.676698",
+            "original_product_data": {
+                "title": "MEMTM-DW18-YLW-4-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/memtm-dw18-ylw-4-metalmark-industrial/CLENC88542351718ef7cdfe9cdf0bc9ab60ddb42c958648633ab3?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMTM-DW18-YLW-4-METALMARK INDUSTRIAL",
+            "description_short": "DEWALT TOOL MOUNTS 20V XR YLW 4PK",
+            "description_list": [],
+            "features_benefits": [
+                "Tools lock into place securely perfect for workshops, tool trailers and work vehicles",
+                "Allows for maximum use of space in your work area",
+                "Made in Great Britain",
+                "Made with strong injection moulded ABS plastic",
+                "Protect tools by keeping them up and out of the way Saves precious workshop space!"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$24.89 / PK",
+            "availability": "Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMTM-DW18-YLW-4_L.jpg",
+                "additional_images": [
+                    "https://www.midstatetool.com/images/MTS_Images_Large/MEMTM-DW18-YLW-4_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MEMTM-DW18-YLW-4",
+                "Item Desc": "DEWALT TOOL MOUNTS 20V XR YLW 4PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "CC113",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMTM-DW18-YLW-4-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/membh-mw12-red-2-metalmark-industrial/CLENCee6922a699f5b3c787a59525dda4e0dbe8980f92eb893a4d?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:35.649369",
+            "original_product_data": {
+                "title": "MEMBH-MW12-RED-2-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membh-mw12-red-2-metalmark-industrial/CLENCee6922a699f5b3c787a59525dda4e0dbe8980f92eb893a4d?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMBH-MW12-RED-2-METALMARK INDUSTRIAL",
+            "description_short": "MILWAUKEE BIT HOLDER M12 RED 2PK",
+            "description_list": [],
+            "features_benefits": [
+                "Package of 2 Bit Holders",
+                "Comes with the mounting screw for Milwaukee Tools",
+                "Injection Molded ABS Plastic",
+                "Magnetic bar on the side of the bit holder for extra bits, screws, etc."
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$23.44 / PK",
+            "availability": "15 PK",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMBH-MW12-RED-2_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MEMBH-MW12-RED-2",
+                "Item Desc": "MILWAUKEE BIT HOLDER M12 RED 2PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "CC114",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMBH-MW12-RED-2-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/membm-dw20-ylw-6-metalmark-industrial/CLENCb5629b66dcd5e2e041226af142b31e72d3a0be3e2a5ca068?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:37.617490",
+            "original_product_data": {
+                "title": "MEMBM-DW20-YLW-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-dw20-ylw-6-metalmark-industrial/CLENCb5629b66dcd5e2e041226af142b31e72d3a0be3e2a5ca068?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMBM-DW20-YLW-6-METALMARK INDUSTRIAL",
+            "description_short": "DEWALT BATTERY MOUNTS 20V/60V YLW 6PK",
+            "description_list": [],
+            "features_benefits": [
+                "Batteries are locked in and secured with a click",
+                "Can be mounted in many different directions allowing maximum use of space",
+                "Made in Great Britain",
+                "Made with strong injection molded ABS plastic",
+                "Keep your workshop and work vehicles organized",
+                "Never lose your batteries again!"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$24.89 / PK",
+            "availability": "2 PK",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMBM-DW20-YLW-6_L.jpg",
+                "additional_images": [
+                    "https://www.midstatetool.com/images/MTS_Images_Large/MEMBM-DW20-YLW-6_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MEMBM-DW20-YLW-6",
+                "Item Desc": "DEWALT BATTERY MOUNTS 20V/60V YLW 6PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "CC114",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMBM-DW20-YLW-6-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/membh-dw-ylw-2-metalmark-industrial/CLENCa477e7f5372ccd50728ed805295f5730?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:39.696612",
+            "original_product_data": {
+                "title": "MEMBH-DW-YLW-2-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membh-dw-ylw-2-metalmark-industrial/CLENCa477e7f5372ccd50728ed805295f5730?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMBH-DW-YLW-2-METALMARK INDUSTRIAL",
+            "description_short": "DEWALT BIT HOLDER YLW 2PK",
+            "description_list": [],
+            "features_benefits": [
+                "Package of 2 Bit Holders",
+                "Comes with the mounting screw for Dewalt XR & Flexvolt Tools",
+                "Injection Moulded ABS Plastic",
+                "Magnetic bar on the side of the bit holder for extra bits, screws, etc."
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$23.44 / PK",
+            "availability": "2 PK",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMBH-DW-YLW-2_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MEMBH-DW-YLW-2",
+                "Item Desc": "DEWALT BIT HOLDER YLW 2PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMBH-DW-YLW-2-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/memtm-mw18-red-4-metalmark-industrial/CLENC7555d963fa9c0054f116c15d35c5929dba6f34128932cdc0?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:41.680486",
+            "original_product_data": {
+                "title": "MEMTM-MW18-RED-4-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/memtm-mw18-red-4-metalmark-industrial/CLENC7555d963fa9c0054f116c15d35c5929dba6f34128932cdc0?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMTM-MW18-RED-4-METALMARK INDUSTRIAL",
+            "description_short": "MILWAUKEE M18 TOOL MOUNTS RED 4PK",
+            "description_list": [],
+            "features_benefits": [
+                "Tools lock into place securely perfect for workshops, tool trailers and work vehicles",
+                "Allows for maximum use of space in your work area.",
+                "Made in Great Britain",
+                "Made with strong injection molded ABS plastic",
+                "Protect tools by keeping them up and out of the way",
+                "Saves precious workshop space!"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$24.89 / PK",
+            "availability": "17 PK",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMTM-MW18-RED-4_L.jpg",
+                "additional_images": [
+                    "https://www.midstatetool.com/images/MTS_Images_Large/MEMTM-MW18-RED-4_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MEMTM-MW18-RED-4",
+                "Item Desc": "MILWAUKEE M18 TOOL MOUNTS RED 4PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "CC114",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMTM-MW18-RED-4-METALMARK INDUSTRIAL"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/membm-dw12-blk-6-metalmark-industrial/CLENCb5629b66dcd5e2e0e3899e66bc6d2f234c7d66aac08b4abd?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6",
+            "scraped_timestamp": "2025-09-02T20:03:43.646085",
+            "original_product_data": {
+                "title": "MEMBM-DW12-BLK-6-METALMARK INDUSTRIAL",
+                "url": "https://www.midstatetool.com/buy/product/membm-dw12-blk-6-metalmark-industrial/CLENCb5629b66dcd5e2e0e3899e66bc6d2f234c7d66aac08b4abd?ID=/STEALTHMOUNTS-BY-METALMARK-INDUSTRIAL-MEM/mfr-7H6"
+            },
+            "product_name": "MEMBM-DW12-BLK-6-METALMARK INDUSTRIAL",
+            "description_short": "DEWALT BATTERY MOUNTS 12V BLK 6PK",
+            "description_list": [],
+            "features_benefits": [
+                "Batteries are locked in and secured with a click",
+                "Can be mounted in many different directions allowing maximum use of space",
+                "Made in Great Britain",
+                "Made with strong injection molded ABS plastic",
+                "Keep your workshop and work vehicles organized",
+                "Never lose your batteries again!"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$24.89 / PK",
+            "availability": "6 PK",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MEMBM-DW12-BLK-6_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MEMBM-DW12-BLK-6",
+                "Item Desc": "DEWALT BATTERY MOUNTS 12V BLK 6PK",
+                "Product Group Id": "MEM00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "METALMARK INDUSTRIAL"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSTEALTHMOUNTS BY METALMARK INDUSTRIAL - MEMMEMBM-DW12-BLK-6-METALMARK INDUSTRIAL"
+        }
+    ],
+    "failed_urls": []
+}

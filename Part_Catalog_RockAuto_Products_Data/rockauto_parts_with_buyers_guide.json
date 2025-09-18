@@ -1,0 +1,582 @@
+[
+  {
+    "container_id": "listingcontainer[8]",
+    "manufacturer": "RAYBESTOS",
+    "part_number": "MGD9M",
+    "partnumber_id": "vew_partnumber[8]",
+    "onclick_attr": "if (cataloglite.IsMobileAndNotExpanded(\"8\")) { return; } cataloglite.ShowBuyersGuidePopup(\"8\");",
+    "has_buyers_guide": true,
+    "description": "R-Line; Semi-Metallic",
+    "info_url": "https://www.rockauto.com/en/moreinfo.php?pk=11751273&cc=1436035&pt=1684",
+    "price": "$12.72",
+    "total_price": "",
+    "pack_info": "Sold in packs of 1",
+    "pack_size": 1,
+    "market_flags": [
+      "US"
+    ],
+    "market_flags_detailed": [
+      {
+        "market": "US",
+        "flag_src": "https://www.rockauto.com/catalog/images/flag_us.png",
+        "flag_title": "Flag indicates this part fits vehicles sold in the USA. It does not indicate where the part was made -- manufacturers produce parts in multiple factories worldwide.",
+        "flag_alt": "Flag indicates this part fits vehicles sold in the USA. It does not indicate where the part was made -- manufacturers produce parts in multiple factories worldwide.",
+        "flag_type": "US",
+        "associated_text": "Rear",
+        "href": "https://www.rockauto.com/help/?page=2#FLAGS",
+        "onclick": "return FAQpopup(this);",
+        "target": "_blank"
+      }
+    ],
+    "category": "Unknown",
+    "category_description": null,
+    "shipping_available": false,
+    "shipping_info": null,
+    "image_url": "https://www.rockauto.com/info/27/MGD9M_FRO__ra_m.jpg",
+    "has_image": true,
+    "options": [],
+    "has_multiple_options": false,
+    "alternate_part_numbers": [],
+    "alternate_count": 0,
+    "essential_data": {
+      "groupindex": "8",
+      "carcode": "1436035",
+      "parttype": "1684",
+      "partkey": "11751273",
+      "opts": {
+        "0-0-0-1": {
+          "warehouse": "11377",
+          "whpartnum": "RS MGD9M",
+          "optionlist": "0",
+          "paramcode": "0",
+          "notekey": "0",
+          "multiple": "1"
+        }
+      }
+    },
+    "part_key": "11751273",
+    "car_code": "1436035",
+    "part_type": "1684",
+    "default_quantity": 1,
+    "can_add_to_cart": true,
+    "add_to_cart_text": "Add to Cart >",
+    "buyers_guide": {
+      "status": "success",
+      "message": "Buyer's guide data found",
+      "vehicle_compatibility": [
+        [
+          "ABARTH",
+          "1000",
+          "1962-1969"
+        ],
+        [
+          "ABARTH",
+          "850",
+          "1962-1966"
+        ],
+        [
+          "ABARTH",
+          "SIMCA",
+          "1962-1969"
+        ],
+        [
+          "AC",
+          "428",
+          "1967-1973"
+        ],
+        [
+          "ALFA ROMEO",
+          "2600",
+          "1963-1968"
+        ],
+        [
+          "ASTON MARTIN",
+          "DB5",
+          "1963-1965"
+        ],
+        [
+          "ASTON MARTIN",
+          "DB6",
+          "1965-1970"
+        ],
+        [
+          "ASTON MARTIN",
+          "DB7",
+          "1997"
+        ],
+        [
+          "ASTON MARTIN",
+          "LAGONDA",
+          "1977-1989"
+        ],
+        [
+          "ASTON MARTIN",
+          "V-8",
+          "1972-1989"
+        ],
+        [
+          "ASTON MARTIN",
+          "VANTAGE",
+          "1972-1974"
+        ],
+        [
+          "ASTON MARTIN",
+          "VIRAGE",
+          "1989-1994"
+        ],
+        [
+          "ASTON MARTIN",
+          "ZAGATO",
+          "1987-1988"
+        ],
+        [
+          "BRISTOL",
+          "409",
+          "1965-1967"
+        ],
+        [
+          "BRISTOL",
+          "410",
+          "1967-1969"
+        ],
+        [
+          "BRISTOL",
+          "411",
+          "1969-1970"
+        ],
+        [
+          "DELOREAN",
+          "DMC 12",
+          "1982-1983"
+        ],
+        [
+          "DETOMASO",
+          "MANGUSTA",
+          "1967-1972"
+        ],
+        [
+          "DETOMASO",
+          "PANTERA",
+          "1971-1974"
+        ],
+        [
+          "FERRARI",
+          "275 GT",
+          "1968"
+        ],
+        [
+          "FERRARI",
+          "275 GTB",
+          "1967-1968"
+        ],
+        [
+          "FERRARI",
+          "330 GT",
+          "1968"
+        ],
+        [
+          "FERRARI",
+          "330 GTC",
+          "1967-1968"
+        ],
+        [
+          "FERRARI",
+          "330 GTS",
+          "1968"
+        ],
+        [
+          "FERRARI",
+          "365 GT",
+          "1967-1968"
+        ],
+        [
+          "FIAT",
+          "1500",
+          "1964-1967"
+        ],
+        [
+          "JAGUAR",
+          "420",
+          "1967"
+        ],
+        [
+          "JAGUAR",
+          "VANDEN PLAS",
+          "1982-1987"
+        ],
+        [
+          "JAGUAR",
+          "XJ",
+          "1968-1971"
+        ],
+        [
+          "JAGUAR",
+          "XJ12",
+          "1973-1979"
+        ],
+        [
+          "JAGUAR",
+          "XJ6",
+          "1972-1987"
+        ],
+        [
+          "JAGUAR",
+          "XJRS",
+          "1993"
+        ],
+        [
+          "JAGUAR",
+          "XJS",
+          "1976-1993"
+        ],
+        [
+          "JAGUAR",
+          "XKE",
+          "1969-1974"
+        ],
+        [
+          "JENSEN",
+          "INTERCEPTOR",
+          "1968-1975"
+        ],
+        [
+          "MASERATI",
+          "BORA",
+          "1971-1983"
+        ],
+        [
+          "MASERATI",
+          "GHIBLI",
+          "1967-1973"
+        ],
+        [
+          "MASERATI",
+          "INDY",
+          "1969-1974"
+        ],
+        [
+          "MASERATI",
+          "KHAMSIN",
+          "1974-1979"
+        ],
+        [
+          "MASERATI",
+          "MEXICO",
+          "1968-1973"
+        ],
+        [
+          "MASERATI",
+          "MISTRAL",
+          "1968-1970"
+        ],
+        [
+          "MASERATI",
+          "QUATTROPORTE",
+          "1968-1986"
+        ],
+        [
+          "PEUGEOT",
+          "404",
+          "1967-1968"
+        ],
+        [
+          "SHELBY",
+          "COBRA",
+          "1963-1973"
+        ]
+      ],
+      "notes": [],
+      "title": "Buyer's Guide : RAYBESTOS MGD9M Brake Pad"
+    }
+  },
+  {
+    "container_id": "listingcontainer[9]",
+    "manufacturer": "RAYBESTOS",
+    "part_number": "PGD9M",
+    "partnumber_id": "vew_partnumber[9]",
+    "onclick_attr": "if (cataloglite.IsMobileAndNotExpanded(\"9\")) { return; } cataloglite.ShowBuyersGuidePopup(\"9\");",
+    "has_buyers_guide": true,
+    "description": "Element 3; Semi-Metallic",
+    "info_url": "https://www.rockauto.com/en/moreinfo.php?pk=298881&cc=1436035&pt=1684",
+    "price": "$17.80",
+    "total_price": "",
+    "pack_info": "Sold in packs of 1",
+    "pack_size": 1,
+    "market_flags": [
+      "US"
+    ],
+    "market_flags_detailed": [
+      {
+        "market": "US",
+        "flag_src": "https://www.rockauto.com/catalog/images/flag_us.png",
+        "flag_title": "Flag indicates this part fits vehicles sold in the USA. It does not indicate where the part was made -- manufacturers produce parts in multiple factories worldwide.",
+        "flag_alt": "Flag indicates this part fits vehicles sold in the USA. It does not indicate where the part was made -- manufacturers produce parts in multiple factories worldwide.",
+        "flag_type": "US",
+        "associated_text": "Rear",
+        "href": "https://www.rockauto.com/help/?page=2#FLAGS",
+        "onclick": "return FAQpopup(this);",
+        "target": "_blank"
+      }
+    ],
+    "category": "Unknown",
+    "category_description": null,
+    "shipping_available": false,
+    "shipping_info": null,
+    "image_url": "https://www.rockauto.com/info/27/PGD9M_FRO__ra_m.jpg",
+    "has_image": true,
+    "options": [],
+    "has_multiple_options": false,
+    "alternate_part_numbers": [],
+    "alternate_count": 0,
+    "essential_data": {
+      "groupindex": "9",
+      "carcode": "1436035",
+      "parttype": "1684",
+      "partkey": "298881",
+      "opts": {
+        "0-0-0-1": {
+          "warehouse": "11377",
+          "whpartnum": "RS PGD9M",
+          "optionlist": "0",
+          "paramcode": "0",
+          "notekey": "0",
+          "multiple": "1"
+        }
+      }
+    },
+    "part_key": "298881",
+    "car_code": "1436035",
+    "part_type": "1684",
+    "default_quantity": 1,
+    "can_add_to_cart": true,
+    "add_to_cart_text": "Add to Cart >",
+    "buyers_guide": {
+      "status": "success",
+      "message": "Buyer's guide data found",
+      "vehicle_compatibility": [
+        [
+          "ABARTH",
+          "1000",
+          "1962-1969"
+        ],
+        [
+          "ABARTH",
+          "850",
+          "1962-1966"
+        ],
+        [
+          "ABARTH",
+          "SIMCA",
+          "1962-1969"
+        ],
+        [
+          "AC",
+          "428",
+          "1967-1973"
+        ],
+        [
+          "ALFA ROMEO",
+          "2600",
+          "1963-1968"
+        ],
+        [
+          "ASTON MARTIN",
+          "DB5",
+          "1963-1965"
+        ],
+        [
+          "ASTON MARTIN",
+          "DB6",
+          "1965-1970"
+        ],
+        [
+          "ASTON MARTIN",
+          "DB7",
+          "1997"
+        ],
+        [
+          "ASTON MARTIN",
+          "LAGONDA",
+          "1977-1989"
+        ],
+        [
+          "ASTON MARTIN",
+          "V-8",
+          "1972-1989"
+        ],
+        [
+          "ASTON MARTIN",
+          "VANTAGE",
+          "1972-1974"
+        ],
+        [
+          "ASTON MARTIN",
+          "VIRAGE",
+          "1989-1994"
+        ],
+        [
+          "ASTON MARTIN",
+          "ZAGATO",
+          "1987-1988"
+        ],
+        [
+          "BRISTOL",
+          "409",
+          "1965-1967"
+        ],
+        [
+          "BRISTOL",
+          "410",
+          "1967-1969"
+        ],
+        [
+          "BRISTOL",
+          "411",
+          "1969-1970"
+        ],
+        [
+          "DELOREAN",
+          "DMC 12",
+          "1982-1983"
+        ],
+        [
+          "DETOMASO",
+          "MANGUSTA",
+          "1967-1972"
+        ],
+        [
+          "DETOMASO",
+          "PANTERA",
+          "1971-1974"
+        ],
+        [
+          "FERRARI",
+          "275 GT",
+          "1968"
+        ],
+        [
+          "FERRARI",
+          "275 GTB",
+          "1967-1968"
+        ],
+        [
+          "FERRARI",
+          "330 GT",
+          "1968"
+        ],
+        [
+          "FERRARI",
+          "330 GTC",
+          "1967-1968"
+        ],
+        [
+          "FERRARI",
+          "330 GTS",
+          "1968"
+        ],
+        [
+          "FERRARI",
+          "365 GT",
+          "1967-1968"
+        ],
+        [
+          "FIAT",
+          "1500",
+          "1964-1967"
+        ],
+        [
+          "JAGUAR",
+          "420",
+          "1967"
+        ],
+        [
+          "JAGUAR",
+          "VANDEN PLAS",
+          "1982-1987"
+        ],
+        [
+          "JAGUAR",
+          "XJ",
+          "1968-1971"
+        ],
+        [
+          "JAGUAR",
+          "XJ12",
+          "1973-1979"
+        ],
+        [
+          "JAGUAR",
+          "XJ6",
+          "1972-1987"
+        ],
+        [
+          "JAGUAR",
+          "XJRS",
+          "1993"
+        ],
+        [
+          "JAGUAR",
+          "XJS",
+          "1976-1993"
+        ],
+        [
+          "JAGUAR",
+          "XKE",
+          "1969-1974"
+        ],
+        [
+          "JENSEN",
+          "INTERCEPTOR",
+          "1968-1975"
+        ],
+        [
+          "MASERATI",
+          "BORA",
+          "1971-1983"
+        ],
+        [
+          "MASERATI",
+          "GHIBLI",
+          "1967-1973"
+        ],
+        [
+          "MASERATI",
+          "INDY",
+          "1969-1974"
+        ],
+        [
+          "MASERATI",
+          "KHAMSIN",
+          "1974-1979"
+        ],
+        [
+          "MASERATI",
+          "MEXICO",
+          "1968-1973"
+        ],
+        [
+          "MASERATI",
+          "MISTRAL",
+          "1968-1970"
+        ],
+        [
+          "MASERATI",
+          "QUATTROPORTE",
+          "1968-1986"
+        ],
+        [
+          "PEUGEOT",
+          "404",
+          "1967-1968"
+        ],
+        [
+          "SHELBY",
+          "COBRA",
+          "1963-1973"
+        ]
+      ],
+      "notes": [],
+      "title": "Buyer's Guide : RAYBESTOS PGD9M Brake Pad"
+    }
+  }
+]

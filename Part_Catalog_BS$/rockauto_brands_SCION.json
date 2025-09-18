@@ -1,0 +1,71 @@
+{
+    "brand_name": "SCION",
+    "brand_url": "https://www.rockauto.com/en/catalog/scion",
+    "years": [
+        {
+            "year": "2016",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2016",
+            "models": []
+        },
+        {
+            "year": "2015",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2015",
+            "models": []
+        },
+        {
+            "year": "2014",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2014",
+            "models": []
+        },
+        {
+            "year": "2013",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2013",
+            "models": []
+        },
+        {
+            "year": "2012",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2012",
+            "models": []
+        },
+        {
+            "year": "2011",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2011",
+            "models": []
+        },
+        {
+            "year": "2010",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2010",
+            "models": []
+        },
+        {
+            "year": "2009",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2009",
+            "models": []
+        },
+        {
+            "year": "2008",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2008",
+            "models": []
+        },
+        {
+            "year": "2007",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2007",
+            "models": []
+        },
+        {
+            "year": "2006",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2006",
+            "models": []
+        },
+        {
+            "year": "2005",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2005",
+            "models": []
+        },
+        {
+            "year": "2004",
+            "year_url": "https://www.rockauto.com/en/catalog/scion,2004",
+            "models": []
+        }
+    ]
+}

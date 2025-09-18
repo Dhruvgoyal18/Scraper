@@ -1,0 +1,16 @@
+{
+    "brand_name": "BYD",
+    "brand_url": "https://www.rockauto.com/en/catalog/byd",
+    "years": [
+        {
+            "year": "2024",
+            "year_url": "https://www.rockauto.com/en/catalog/byd,2024",
+            "models": []
+        },
+        {
+            "year": "2023",
+            "year_url": "https://www.rockauto.com/en/catalog/byd,2023",
+            "models": []
+        }
+    ]
+}

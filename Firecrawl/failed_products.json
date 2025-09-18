@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:42:01.246698"
+  },
+  {
+    "id": 2,
+    "url": "https://www.arrow.com/en/products/tc814-tb/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:42:03.587291"
+  },
+  {
+    "id": 3,
+    "url": "https://www.arrow.com/en/products/tbm0750/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:42:05.629824"
+  },
+  {
+    "id": 1,
+    "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:42:50.152207"
+  },
+  {
+    "id": 1,
+    "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:43:00.277225"
+  },
+  {
+    "id": 1,
+    "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:43:08.568170"
+  },
+  {
+    "id": 1,
+    "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:43:18.912564"
+  },
+  {
+    "id": 1,
+    "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:43:47.822030"
+  },
+  {
+    "id": 1,
+    "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+    "error": "Failed to get HTML content from Firecrawl",
+    "failed_at": "2025-08-03T19:43:55.284424"
+  }
+]

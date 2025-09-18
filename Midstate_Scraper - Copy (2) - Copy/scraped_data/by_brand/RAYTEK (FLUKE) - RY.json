@@ -1,0 +1,392 @@
+{
+    "brand_name": "RAYTEK (FLUKE) - RY",
+    "brand_info": {
+        "name": "RAYTEK (FLUKE) - RY",
+        "url": "https://www.midstatetool.com/catalog/shop/RAYTEK-FLUKE-RY/mfr-7AX?a=1",
+        "products": [
+            {
+                "title": "RYMTAPK-Infrared Thermometer Holster-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymtapk-infrared-thermometer-holster-raytek/CLENC9e86a02aa1ba23da?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            {
+                "title": "RYST61-Infrared Thermometer-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/ryst61-infrared-thermometer-raytek/CLENC2d1f537ef1942be6?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            {
+                "title": "RYST81-Infrared Thermometer-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/ryst81-infrared-thermometer-raytek/CLENC3d898c0a8a7163ee?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            {
+                "title": "RYMX2TDCFU-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymx2tdcfu-raytek/CLENC79d4ed53c7e72131ff454778b242d036?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            {
+                "title": "RYXXXSTACPR1-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/ryxxxstacpr1-raytek/CLENC886c89d928b3e00a07fb69403735ff37?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            {
+                "title": "RYMT4UVB-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymt4uvb-raytek/CLENC0bb759cd391a02666c5c5dd157f9c093?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            {
+                "title": "RYMT6UVB-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymt6uvb-raytek/CLENCc74952df6b6ea7ccfeb54f3e781bd906?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-02T15:39:13.210838",
+    "total_products": 7,
+    "successful_scrapes": 7,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/rymtapk-infrared-thermometer-holster-raytek/CLENC9e86a02aa1ba23da?ID=/RAYTEK-FLUKE-RY/mfr-7AX",
+            "scraped_timestamp": "2025-09-02T15:39:13.801654",
+            "original_product_data": {
+                "title": "RYMTAPK-Infrared Thermometer Holster-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymtapk-infrared-thermometer-holster-raytek/CLENC9e86a02aa1ba23da?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            "product_name": "RYMTAPK-Infrared Thermometer Holster-RAYTEK",
+            "description_short": "$ASSY KIT w/WRIST STRAP/POUCH",
+            "description_list": [
+                "Infrared Thermometer Holster",
+                "Material Nylon",
+                "Used On Raytek MiniTemp Series"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "RAYMTAPK",
+            "manufacturer_part_number": "RAYMTAPK",
+            "unspsc": "41112200",
+            "price": "Your Price:$35.89 / KIT",
+            "availability": "Your Price:$35.89 / KITAvailability:25 KIT",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Raytek.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/RYMTAPK_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Raytek-Direct_RAYMTAPK_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "RYMTAPK",
+                "Item Desc": "$ASSY KIT w/WRIST STRAP/POUCH",
+                "MANUFACTURER LONG NAME": "Fluke Process Instruments (Raytek)",
+                "ADDITIONAL INFORMATION": "Used On Raytek MiniTemp Series",
+                "MANUFACTURER PART NUMBER": "RAYMTAPK",
+                "Product Group Id": "RY00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "42021220",
+                "Bin Code": "AH272",
+                "Default Selling Unit": "KIT",
+                "Product Group Desc": "RAYTEK"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersRAYTEK (FLUKE) - RYRYMTAPK-Infrared Thermometer Holster-RAYTEK"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ryst61-infrared-thermometer-raytek/CLENC2d1f537ef1942be6?ID=/RAYTEK-FLUKE-RY/mfr-7AX",
+            "scraped_timestamp": "2025-09-02T15:39:15.782062",
+            "original_product_data": {
+                "title": "RYST61-Infrared Thermometer-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/ryst61-infrared-thermometer-raytek/CLENC2d1f537ef1942be6?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            "product_name": "RYST61-Infrared Thermometer-RAYTEK",
+            "description_short": "\"$RAYST61, IR THERMOMETER\"",
+            "description_list": [
+                "Infrared Thermometer",
+                "Minimum Measurable Temperature -25 Deg F",
+                "Maximum Measurable Temperature 1100 Deg F",
+                "Selectable Scale Deg F, Deg C",
+                "Resolution 0.1 Deg F",
+                "Accuracy -454 to -40 Deg F, 2 Deg F, + 0.2 Deg F, -40 to 2501 Deg F +/- 1 Percent of Reading or +/- 2 Deg F",
+                "Operating Temperature Range -25 to 1100 Deg F",
+                "Supplied with Battery Yes",
+                "Repeatability +/- 0.5 Percent or +/- 2 Deg F",
+                "Emissivity 0.1 to 1 By 0.01",
+                "Optical Resolution 30:1",
+                "Response Time 500 Millisecond",
+                "Type K Wire Probe Temperature Range -40 to 500 Deg F",
+                "Includes Infrared Thermometer, 40 Inch Type K Thermocouple Wire Bead Probe, (2) AA Battery, Hard Case"
+            ],
+            "features_benefits": [
+                "Compact, rugged and easy-to-use infrared with laser sighting for fast, accurate non-contact temperature measurements, also performs contact measurements with the included Type K thermocouple wire probe",
+                "Quickly, accurately and safely measure surface temperatures of hot, hazardous, moving, or hard-to-reach objects without contact",
+                "Simple to use, just point and pull the trigger",
+                "Laser guided sighting system for easy targeting with 1% accuracy",
+                "Advanced optics to measure smaller targets at greater distances",
+                "Adjustable emissivity for more accurate temperature measurements",
+                "Built-in table of emissivity values for most common materials",
+                "Selectable MAX, MIN, DIFF and AVG functions that display values instantly with Hi/Lo Alarm",
+                "Display Hold and backlight with two brightness levels",
+                "Expanded measurement range up to 1100Deg F (600Deg C)",
+                "Data logging up to 20 records, including time, date, emissivity and temperature data",
+                "Included probe accessory for dual contact and non-contact temperature measurements"
+            ],
+            "upc": null,
+            "part_number": "RAYST61",
+            "manufacturer_part_number": "RAYST61",
+            "unspsc": "41112224",
+            "price": "Your Price:$965.54 / EA",
+            "availability": "Your Price:$965.54 / EAAvailability:3 ea",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Raytek.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/RYST61_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Raytek-Direct_RAYST61_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "RYST61",
+                "Item Desc": "\"$RAYST61, IR THERMOMETER\"",
+                "MANUFACTURER LONG NAME": "Fluke Process Instruments (Raytek)",
+                "ADDITIONAL INFORMATION": "Repeatability +/- 0.5 Percent or +/- 2 Deg F; Emissivity 0.1 to 1 By 0.01; Optical Resolution 30:1; Response Time 500 Millisecond; Type K Wire Probe Temperature Range -40 to 500 Deg F; Includes Infrared Thermometer, 40 Inch Type K Thermocouple Wire Bead Probe, (2) AA Battery, Hard Case",
+                "MANUFACTURER PART NUMBER": "RAYST61",
+                "Product Group Id": "RY00",
+                "Country of Origin": "CN",
+                "Bin Code": "AH272",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "RAYTEK"
+            },
+            "resources": [
+                {
+                    "title": "Additional Specification Sheet",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Raytek-Direct_00002_1_2_DATA.pdf"
+                },
+                {
+                    "title": "Other Document 1",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Raytek-Direct_00004_1-95_OTHER1.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersRAYTEK (FLUKE) - RYRYST61-Infrared Thermometer-RAYTEK"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ryst81-infrared-thermometer-raytek/CLENC3d898c0a8a7163ee?ID=/RAYTEK-FLUKE-RY/mfr-7AX",
+            "scraped_timestamp": "2025-09-02T15:39:17.808657",
+            "original_product_data": {
+                "title": "RYST81-Infrared Thermometer-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/ryst81-infrared-thermometer-raytek/CLENC3d898c0a8a7163ee?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            "product_name": "RYST81-Infrared Thermometer-RAYTEK",
+            "description_short": "\"RAYST81, IR THERMOMETER\"",
+            "description_list": [
+                "Infrared Thermometer",
+                "Minimum Measurable Temperature -25 Deg F",
+                "Maximum Measurable Temperature 1400 Deg F",
+                "Selectable Scale Deg F, Deg C",
+                "Resolution 0.1 Deg F",
+                "Accuracy 32 Deg F, 2 Deg F, + 0.1 Deg F, 32 Deg F, +/- 1 Percent of Reading or +/- 2 Deg F",
+                "Operating Temperature Range -25 to 1400 Deg F",
+                "Supplied with Battery Yes",
+                "Repeatability +/- 0.5 Percent or +/- 2 Deg F",
+                "Emissivity 0.1 to 1 By 0.01",
+                "Optical Resolution 50:1",
+                "Response Time 500 Millisecond",
+                "Type K Wire Probe Temperature Range -40 to 500 Deg F",
+                "Spectral Response 8 to 14 Micrometer",
+                "Includes Infrared Thermometer, 40 Inch Type K Thermocouple Wire Bead Probe, (2) AA Battery, Hard Case"
+            ],
+            "features_benefits": [
+                "Compact, rugged and easy-to-use infrared with laser sighting for fast, accurate non-contact temperature measurements, also performs contact measurements with the included Type K thermocouple wire probe",
+                "Quickly, accurately and safely measure surface temperatures of hot, hazardous, moving, or hard-to-reach objects without contact",
+                "Simple to use, just point and pull the trigger",
+                "Laser guided sighting system for easy targeting with 1% accuracy",
+                "Advanced optics to measure smaller targets at greater distances",
+                "Adjustable emissivity for more accurate temperature measurements",
+                "Built-in table of emissivity values for most common materials",
+                "Selectable MAX, MIN, DIFF and AVG functions that display values instantly with Hi/Lo Alarm",
+                "Display Hold and backlight with two brightness levels",
+                "Expanded measurement range up to 1100Deg F (600Deg C)",
+                "Data logging up to 20 records, including time, date, emissivity and temperature data",
+                "Included probe accessory for dual contact and non-contact temperature measurements"
+            ],
+            "upc": null,
+            "part_number": "RAYST81",
+            "manufacturer_part_number": "RAYST81",
+            "unspsc": "41112224",
+            "price": "Your Price:$1,615.72 / EA",
+            "availability": "Your Price:$1,615.72 / EAAvailability:2 ea",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Raytek.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/RYST81_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Raytek-Direct_RAYST81_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "RYST81",
+                "Item Desc": "\"RAYST81, IR THERMOMETER\"",
+                "MANUFACTURER LONG NAME": "Fluke Process Instruments (Raytek)",
+                "ADDITIONAL INFORMATION": "Repeatability +/- 0.5 Percent or +/- 2 Deg F; Emissivity 0.1 to 1 By 0.01; Optical Resolution 50:1; Response Time 500 Millisecond; Type K Wire Probe Temperature Range -40 to 500 Deg F; Spectral Response 8 to 14 Micrometer; Includes Infrared Thermometer, 40 Inch Type K Thermocouple Wire Bead Probe, (2) AA Battery, Hard Case",
+                "MANUFACTURER PART NUMBER": "RAYST81",
+                "Product Group Id": "RY00",
+                "Country of Origin": "CN",
+                "Bin Code": "AH272",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "RAYTEK"
+            },
+            "resources": [
+                {
+                    "title": "Additional Specification Sheet",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Raytek-Direct_00002_1_2_DATA.pdf"
+                },
+                {
+                    "title": "Other Document 1",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Raytek-Direct_00004_1-95_OTHER1.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersRAYTEK (FLUKE) - RYRYST81-Infrared Thermometer-RAYTEK"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/rymx2tdcfu-raytek/CLENC79d4ed53c7e72131ff454778b242d036?ID=/RAYTEK-FLUKE-RY/mfr-7AX",
+            "scraped_timestamp": "2025-09-02T15:39:19.796003",
+            "original_product_data": {
+                "title": "RYMX2TDCFU-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymx2tdcfu-raytek/CLENC79d4ed53c7e72131ff454778b242d036?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            "product_name": "RYMX2TDCFU-RAYTEK",
+            "description_short": "MX2 IR THERM CLOSE FOCUS ENG*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$1,174.07 / EA",
+            "availability": "Your Price:$1,174.07 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "RYMX2TDCFU",
+                "Item Desc": "MX2 IR THERM CLOSE FOCUS ENG*",
+                "Product Group Id": "RY00",
+                "Bin Code": "AH272",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "RAYTEK"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersRAYTEK (FLUKE) - RYRYMX2TDCFU-RAYTEK"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ryxxxstacpr1-raytek/CLENC886c89d928b3e00a07fb69403735ff37?ID=/RAYTEK-FLUKE-RY/mfr-7AX",
+            "scraped_timestamp": "2025-09-02T15:39:21.760089",
+            "original_product_data": {
+                "title": "RYXXXSTACPR1-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/ryxxxstacpr1-raytek/CLENC886c89d928b3e00a07fb69403735ff37?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            "product_name": "RYXXXSTACPR1-RAYTEK",
+            "description_short": "17577 RTD TEMP PROBE",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$107.20 / EA",
+            "availability": "Your Price:$107.20 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "RYXXXSTACPR1",
+                "Item Desc": "17577 RTD TEMP PROBE",
+                "Product Group Id": "RY00",
+                "Country of Origin": "CN",
+                "Bin Code": "AH272",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "RAYTEK"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersRAYTEK (FLUKE) - RYRYXXXSTACPR1-RAYTEK"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/rymt4uvb-raytek/CLENC0bb759cd391a02666c5c5dd157f9c093?ID=/RAYTEK-FLUKE-RY/mfr-7AX",
+            "scraped_timestamp": "2025-09-02T15:39:23.719154",
+            "original_product_data": {
+                "title": "RYMT4UVB-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymt4uvb-raytek/CLENC0bb759cd391a02666c5c5dd157f9c093?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            "product_name": "RYMT4UVB-RAYTEK",
+            "description_short": "$RAYMT4UVB MINI-TEMP IR THERMOMETER",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$290.07 / EA",
+            "availability": "Your Price:$290.07 / EAAvailability:4 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/RYMT4UVB_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "RYMT4UVB",
+                "Item Desc": "$RAYMT4UVB MINI-TEMP IR THERMOMETER",
+                "Product Group Id": "RY00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "90251980",
+                "Bin Code": "AH272",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "RAYTEK"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersRAYTEK (FLUKE) - RYRYMT4UVB-RAYTEK"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/rymt6uvb-raytek/CLENCc74952df6b6ea7ccfeb54f3e781bd906?ID=/RAYTEK-FLUKE-RY/mfr-7AX",
+            "scraped_timestamp": "2025-09-02T15:39:25.689203",
+            "original_product_data": {
+                "title": "RYMT6UVB-RAYTEK",
+                "url": "https://www.midstatetool.com/buy/product/rymt6uvb-raytek/CLENCc74952df6b6ea7ccfeb54f3e781bd906?ID=/RAYTEK-FLUKE-RY/mfr-7AX"
+            },
+            "product_name": "RYMT6UVB-RAYTEK",
+            "description_short": "$RAYMT6UVB MINI-TEMP IR UTIL THERMOMETR",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$290.07 / EA",
+            "availability": "Your Price:$290.07 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/RYMT6UVB_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "RYMT6UVB",
+                "Item Desc": "$RAYMT6UVB MINI-TEMP IR UTIL THERMOMETR",
+                "Product Group Id": "RY00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "90251988",
+                "Bin Code": "AC055",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "RAYTEK"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersRAYTEK (FLUKE) - RYRYMT6UVB-RAYTEK"
+        }
+    ],
+    "failed_urls": []
+}

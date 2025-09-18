@@ -1,0 +1,16 @@
+{
+    "brand_name": "ROOSEVELT",
+    "brand_url": "https://www.rockauto.com/en/catalog/roosevelt",
+    "years": [
+        {
+            "year": "1930",
+            "year_url": "https://www.rockauto.com/en/catalog/roosevelt,1930",
+            "models": []
+        },
+        {
+            "year": "1929",
+            "year_url": "https://www.rockauto.com/en/catalog/roosevelt,1929",
+            "models": []
+        }
+    ]
+}

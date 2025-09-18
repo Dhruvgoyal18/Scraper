@@ -1,0 +1,1295 @@
+2025-07-29 09:21:04,038 - RockAutoScraper - INFO - _setup_logging:74 - ============================================================
+2025-07-29 09:21:04,039 - RockAutoScraper - INFO - _setup_logging:75 - RockAutoScraper initialized
+2025-07-29 09:21:04,039 - RockAutoScraper - INFO - _setup_logging:76 - Log file: logs/rockauto_scraper_20250729_092104.log
+2025-07-29 09:21:04,040 - RockAutoScraper - INFO - _setup_logging:77 - Base URL: https://www.rockauto.com
+2025-07-29 09:21:04,040 - RockAutoScraper - INFO - _setup_logging:78 - Request delay: 1s
+2025-07-29 09:21:04,048 - RockAutoScraper - INFO - _setup_logging:79 - ============================================================
+2025-07-29 09:21:04,212 - RockAutoScraper - INFO - main:641 - Loaded 24363 URLs from rockauto_categories_final.json
+2025-07-29 09:21:04,213 - RockAutoScraper - INFO - main:655 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-29 09:21:04,213 - RockAutoScraper - INFO - scrape_multiple_urls:478 - Starting batch scrape of 24363 URLs
+2025-07-29 09:21:04,214 - RockAutoScraper - INFO - scrape_multiple_urls:511 - Processing 24363 remaining URLs
+2025-07-29 09:21:04,215 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 1/24363: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131
+2025-07-29 09:21:04,215 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131
+2025-07-29 09:21:07,232 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'BLACKHAT'}
+2025-07-29 09:21:07,232 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Unstructured Cap; Black...
+2025-07-29 09:21:07,233 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 187 characters
+2025-07-29 09:21:07,234 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:07,235 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:07,237 - RockAutoScraper - DEBUG - extract_oem_numbers:243 - No OEM numbers section found
+2025-07-29 09:21:07,237 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:07,239 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:07,239 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131 (took 3.02s)
+2025-07-29 09:21:08,240 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2/24363: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131
+2025-07-29 09:21:08,241 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131
+2025-07-29 09:21:08,597 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'B1'}
+2025-07-29 09:21:08,598 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 12" Cuffed Beanie; Heather Charcoal...
+2025-07-29 09:21:08,599 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 370 characters
+2025-07-29 09:21:08,599 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:08,600 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:08,601 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:08,602 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:08,603 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:08,603 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131 (took 0.36s)
+2025-07-29 09:21:09,604 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 3/24363: https://www.rockauto.com/en/moreinfo.php?pk=15108561&cc=0&pt=131
+2025-07-29 09:21:09,605 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15108561&cc=0&pt=131
+2025-07-29 09:21:09,961 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'B2'}
+2025-07-29 09:21:09,961 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 12" Cuffed Beanie; Heather Navy...
+2025-07-29 09:21:09,962 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 296 characters
+2025-07-29 09:21:09,963 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:09,963 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:09,964 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:09,965 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:09,966 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:09,966 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15108561&cc=0&pt=131 (took 0.36s)
+2025-07-29 09:21:10,967 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 4/24363: https://www.rockauto.com/en/moreinfo.php?pk=15108565&cc=0&pt=131
+2025-07-29 09:21:10,968 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15108565&cc=0&pt=131
+2025-07-29 09:21:15,013 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'B3'}
+2025-07-29 09:21:15,014 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 12" Cuffed Beanie; Maroon...
+2025-07-29 09:21:15,014 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 294 characters
+2025-07-29 09:21:15,015 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:15,015 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:15,016 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:15,017 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:15,018 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:15,018 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15108565&cc=0&pt=131 (took 4.05s)
+2025-07-29 09:21:16,020 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 5/24363: https://www.rockauto.com/en/moreinfo.php?pk=16215297&cc=0&pt=131
+2025-07-29 09:21:16,021 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16215297&cc=0&pt=131
+2025-07-29 09:21:16,340 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'B4'}
+2025-07-29 09:21:16,341 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 12" Cuffed Beanie; Black...
+2025-07-29 09:21:16,342 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 173 characters
+2025-07-29 09:21:16,342 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:16,343 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:16,344 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:16,345 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:16,347 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:16,347 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16215297&cc=0&pt=131 (took 0.32s)
+2025-07-29 09:21:17,348 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 6/24363: https://www.rockauto.com/en/moreinfo.php?pk=16215301&cc=0&pt=131
+2025-07-29 09:21:17,349 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16215301&cc=0&pt=131
+2025-07-29 09:21:17,667 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'B5'}
+2025-07-29 09:21:17,667 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 12" Cuffed Beanie; Navy...
+2025-07-29 09:21:17,668 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 137 characters
+2025-07-29 09:21:17,668 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:17,668 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:17,669 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:17,670 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:17,671 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:17,671 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16215301&cc=0&pt=131 (took 0.32s)
+2025-07-29 09:21:18,672 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 7/24363: https://www.rockauto.com/en/moreinfo.php?pk=16317845&cc=0&pt=1002098
+2025-07-29 09:21:18,672 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16317845&cc=0&pt=1002098
+2025-07-29 09:21:19,006 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'H3'}
+2025-07-29 09:21:19,007 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Midweight Hoodie; 55/45 Blend; Army Heather...
+2025-07-29 09:21:19,007 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 213 characters
+2025-07-29 09:21:19,008 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:19,008 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:19,009 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:19,010 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:19,011 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:19,011 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16317845&cc=0&pt=1002098 (took 0.33s)
+2025-07-29 09:21:20,013 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 8/24363: https://www.rockauto.com/en/moreinfo.php?pk=16317849&cc=0&pt=1002098
+2025-07-29 09:21:20,014 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16317849&cc=0&pt=1002098
+2025-07-29 09:21:20,367 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'H4'}
+2025-07-29 09:21:20,368 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Midweight Hoodie; 70/30 Blend; Storm Blue...
+2025-07-29 09:21:20,368 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 213 characters
+2025-07-29 09:21:20,369 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:20,369 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:20,370 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 09:21:20,371 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:20,372 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:20,372 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16317849&cc=0&pt=1002098 (took 0.35s)
+2025-07-29 09:21:21,374 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 9/24363: https://www.rockauto.com/en/moreinfo.php?pk=16322133&cc=0&pt=1002098
+2025-07-29 09:21:21,375 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16322133&cc=0&pt=1002098
+2025-07-29 09:21:21,706 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'H5'}
+2025-07-29 09:21:21,707 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Midweight Hoodie; 80/20 Blend; Maroon...
+2025-07-29 09:21:21,708 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 213 characters
+2025-07-29 09:21:21,708 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:21,709 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:21,710 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:21,710 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:21,712 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:21,712 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16322133&cc=0&pt=1002098 (took 0.33s)
+2025-07-29 09:21:22,714 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 10/24363: https://www.rockauto.com/en/moreinfo.php?pk=15104205&cc=0&pt=1002098
+2025-07-29 09:21:22,716 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15104205&cc=0&pt=1002098
+2025-07-29 09:21:23,479 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'H1'}
+2025-07-29 09:21:23,479 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Lightweight Hoodie; 100% Ringspun Cotton; Black...
+2025-07-29 09:21:23,480 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 610 characters
+2025-07-29 09:21:23,481 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:23,481 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:23,482 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:23,483 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:23,484 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:23,484 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15104205&cc=0&pt=1002098 (took 0.76s)
+2025-07-29 09:21:23,485 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 10 URLs...
+2025-07-29 09:21:23,487 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:21:23,495 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 10/24363 URLs (Success: 10, Failed: 0)
+2025-07-29 09:21:24,496 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 11/24363: https://www.rockauto.com/en/moreinfo.php?pk=15104209&cc=0&pt=1002098
+2025-07-29 09:21:24,497 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15104209&cc=0&pt=1002098
+2025-07-29 09:21:24,830 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'H2'}
+2025-07-29 09:21:24,831 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Lightweight Hoodie; 60/40 Blend; Classic Navy Heather...
+2025-07-29 09:21:24,831 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 616 characters
+2025-07-29 09:21:24,832 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:24,832 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:24,833 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:24,834 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:24,836 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:24,836 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15104209&cc=0&pt=1002098 (took 0.33s)
+2025-07-29 09:21:25,838 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 12/24363: https://www.rockauto.com/en/moreinfo.php?pk=9097025&cc=0&pt=256
+2025-07-29 09:21:25,840 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=9097025&cc=0&pt=256
+2025-07-29 09:21:26,195 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T1'}
+2025-07-29 09:21:26,196 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Gray; Short-Sleeved; 50/50 Blend; (Tall sizes available!)...
+2025-07-29 09:21:26,196 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 327 characters
+2025-07-29 09:21:26,197 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:26,198 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:26,199 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 10 OEM numbers
+2025-07-29 09:21:26,199 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:26,201 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:26,201 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=9097025&cc=0&pt=256 (took 0.36s)
+2025-07-29 09:21:27,203 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 13/24363: https://www.rockauto.com/en/moreinfo.php?pk=10512261&cc=0&pt=256
+2025-07-29 09:21:27,203 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=10512261&cc=0&pt=256
+2025-07-29 09:21:27,550 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T2'}
+2025-07-29 09:21:27,550 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Blue; Short-Sleeved; 65/35 Blend...
+2025-07-29 09:21:27,551 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 334 characters
+2025-07-29 09:21:27,551 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:27,552 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:27,553 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 7 OEM numbers
+2025-07-29 09:21:27,553 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:27,555 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:27,555 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=10512261&cc=0&pt=256 (took 0.35s)
+2025-07-29 09:21:28,556 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 14/24363: https://www.rockauto.com/en/moreinfo.php?pk=14919165&cc=0&pt=256
+2025-07-29 09:21:28,557 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=14919165&cc=0&pt=256
+2025-07-29 09:21:28,912 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T3'}
+2025-07-29 09:21:28,913 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Black; Short-Sleeved; 50/50 Blend; (Tall sizes available!)...
+2025-07-29 09:21:28,913 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 331 characters
+2025-07-29 09:21:28,914 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:28,915 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:28,915 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 11 OEM numbers
+2025-07-29 09:21:28,916 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:28,918 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:28,918 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=14919165&cc=0&pt=256 (took 0.35s)
+2025-07-29 09:21:29,919 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 15/24363: https://www.rockauto.com/en/moreinfo.php?pk=15138777&cc=0&pt=256
+2025-07-29 09:21:29,920 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15138777&cc=0&pt=256
+2025-07-29 09:21:30,257 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T10'}
+2025-07-29 09:21:30,258 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Charcoal/Black; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)...
+2025-07-29 09:21:30,258 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 397 characters
+2025-07-29 09:21:30,259 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:30,259 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:30,260 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:30,261 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:30,262 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:30,262 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15138777&cc=0&pt=256 (took 0.34s)
+2025-07-29 09:21:31,263 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 16/24363: https://www.rockauto.com/en/moreinfo.php?pk=15138773&cc=0&pt=256
+2025-07-29 09:21:31,265 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15138773&cc=0&pt=256
+2025-07-29 09:21:31,617 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T9'}
+2025-07-29 09:21:31,618 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: White/Black; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)...
+2025-07-29 09:21:31,618 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 383 characters
+2025-07-29 09:21:31,621 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:31,621 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:31,622 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:31,623 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:31,624 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:31,624 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15138773&cc=0&pt=256 (took 0.35s)
+2025-07-29 09:21:32,625 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 17/24363: https://www.rockauto.com/en/moreinfo.php?pk=15138781&cc=0&pt=256
+2025-07-29 09:21:32,626 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15138781&cc=0&pt=256
+2025-07-29 09:21:32,943 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T11'}
+2025-07-29 09:21:32,944 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Heather Bone/Heather Army; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)...
+2025-07-29 09:21:32,944 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 404 characters
+2025-07-29 09:21:32,945 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:32,945 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:32,946 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:32,946 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:32,947 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:32,948 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15138781&cc=0&pt=256 (took 0.32s)
+2025-07-29 09:21:33,949 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 18/24363: https://www.rockauto.com/en/moreinfo.php?pk=15521065&cc=0&pt=256
+2025-07-29 09:21:33,950 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15521065&cc=0&pt=256
+2025-07-29 09:21:34,407 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T3C'}
+2025-07-29 09:21:34,408 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Dark Chocolate; Short-Sleeved; 100% Combed Ringspun Cotton...
+2025-07-29 09:21:34,408 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 357 characters
+2025-07-29 09:21:34,409 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:34,409 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:34,410 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:34,411 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:34,412 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:34,412 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15521065&cc=0&pt=256 (took 0.46s)
+2025-07-29 09:21:35,413 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 19/24363: https://www.rockauto.com/en/moreinfo.php?pk=14922125&cc=0&pt=256
+2025-07-29 09:21:35,414 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=14922125&cc=0&pt=256
+2025-07-29 09:21:36,370 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T4'}
+2025-07-29 09:21:36,371 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Maroon; Short-Sleeved; 100% Combed Ringspun Cotton...
+2025-07-29 09:21:36,371 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 349 characters
+2025-07-29 09:21:36,372 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:36,372 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:36,373 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:36,373 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:36,374 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:36,375 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=14922125&cc=0&pt=256 (took 0.96s)
+2025-07-29 09:21:37,375 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 20/24363: https://www.rockauto.com/en/moreinfo.php?pk=15001073&cc=0&pt=256
+2025-07-29 09:21:37,377 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15001073&cc=0&pt=256
+2025-07-29 09:21:37,743 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T6'}
+2025-07-29 09:21:37,744 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Forest Green; Short-Sleeved; 100% Combed Ringspun Cotton...
+2025-07-29 09:21:37,745 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 355 characters
+2025-07-29 09:21:37,745 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:37,746 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:37,747 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:37,747 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:37,749 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:37,749 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15001073&cc=0&pt=256 (took 0.37s)
+2025-07-29 09:21:37,750 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 20 URLs...
+2025-07-29 09:21:37,752 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092137
+2025-07-29 09:21:37,755 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:21:37,756 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 20/24363 URLs (Success: 20, Failed: 0)
+2025-07-29 09:21:38,756 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 21/24363: https://www.rockauto.com/en/moreinfo.php?pk=14922129&cc=0&pt=256
+2025-07-29 09:21:38,757 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=14922129&cc=0&pt=256
+2025-07-29 09:21:39,259 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T5'}
+2025-07-29 09:21:39,260 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Sand; Short-Sleeved; 100% Combed Ringspun Cotton...
+2025-07-29 09:21:39,260 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 343 characters
+2025-07-29 09:21:39,261 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:39,262 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:39,262 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 09:21:39,263 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:39,265 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:39,265 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=14922129&cc=0&pt=256 (took 0.5s)
+2025-07-29 09:21:40,266 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 22/24363: https://www.rockauto.com/en/moreinfo.php?pk=15138765&cc=0&pt=256
+2025-07-29 09:21:40,266 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15138765&cc=0&pt=256
+2025-07-29 09:21:40,811 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T7'}
+2025-07-29 09:21:40,811 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: White/Black; Short-Sleeved Ringer Shirt; 100% Ringspun Cotton; (Limited to Stock On Hand)...
+2025-07-29 09:21:40,812 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 299 characters
+2025-07-29 09:21:40,812 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:40,813 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:40,815 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:40,815 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:40,816 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:40,817 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15138765&cc=0&pt=256 (took 0.54s)
+2025-07-29 09:21:41,818 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 23/24363: https://www.rockauto.com/en/moreinfo.php?pk=15521069&cc=0&pt=256
+2025-07-29 09:21:41,818 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=15521069&cc=0&pt=256
+2025-07-29 09:21:42,463 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'T3R'}
+2025-07-29 09:21:42,464 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Deep Red; Long-Sleeved; 100% Polyester...
+2025-07-29 09:21:42,464 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 391 characters
+2025-07-29 09:21:42,465 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:42,466 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:42,466 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 09:21:42,467 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:42,469 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:42,469 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=15521069&cc=0&pt=256 (took 0.64s)
+2025-07-29 09:21:43,470 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 24/24363: https://www.rockauto.com/en/moreinfo.php?pk=1285405&cc=0&pt=260
+2025-07-29 09:21:43,471 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=1285405&cc=0&pt=260
+2025-07-29 09:21:44,056 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'GIFTCERTVAR'}
+2025-07-29 09:21:44,057 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Custom Amount Gift Certificate(Choose a format, and then update the "Price" field in the shopping ca...
+2025-07-29 09:21:44,057 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1056 characters
+2025-07-29 09:21:44,058 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:44,058 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:44,059 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:44,059 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:44,060 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:44,060 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=1285405&cc=0&pt=260 (took 0.58s)
+2025-07-29 09:21:45,061 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 25/24363: https://www.rockauto.com/en/moreinfo.php?pk=368849&cc=0&pt=260
+2025-07-29 09:21:45,062 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=368849&cc=0&pt=260
+2025-07-29 09:21:45,635 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'GIFTCERT25'}
+2025-07-29 09:21:45,636 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: $25 Gift Certificate...
+2025-07-29 09:21:45,636 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1056 characters
+2025-07-29 09:21:45,637 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:45,638 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:45,638 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:45,639 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:45,640 - RockAutoScraper - DEBUG - extract_all_image_links:334 - Extracted 1 image links
+2025-07-29 09:21:45,640 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:45,640 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=368849&cc=0&pt=260 (took 0.57s)
+2025-07-29 09:21:46,641 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 26/24363: https://www.rockauto.com/en/moreinfo.php?pk=368850&cc=0&pt=260
+2025-07-29 09:21:46,642 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=368850&cc=0&pt=260
+2025-07-29 09:21:47,256 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'GIFTCERT50'}
+2025-07-29 09:21:47,256 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: $50 Gift Certificate...
+2025-07-29 09:21:47,257 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1056 characters
+2025-07-29 09:21:47,257 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:47,258 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:47,258 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:47,259 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:47,260 - RockAutoScraper - DEBUG - extract_all_image_links:334 - Extracted 1 image links
+2025-07-29 09:21:47,260 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:47,260 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=368850&cc=0&pt=260 (took 0.61s)
+2025-07-29 09:21:48,261 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 27/24363: https://www.rockauto.com/en/moreinfo.php?pk=368851&cc=0&pt=260
+2025-07-29 09:21:48,261 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=368851&cc=0&pt=260
+2025-07-29 09:21:48,603 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'GIFTCERT75'}
+2025-07-29 09:21:48,604 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: $75 Gift Certificate...
+2025-07-29 09:21:48,605 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1056 characters
+2025-07-29 09:21:48,605 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:48,605 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:48,606 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:48,607 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:48,607 - RockAutoScraper - DEBUG - extract_all_image_links:334 - Extracted 1 image links
+2025-07-29 09:21:48,608 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:48,608 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=368851&cc=0&pt=260 (took 0.34s)
+2025-07-29 09:21:49,609 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 28/24363: https://www.rockauto.com/en/moreinfo.php?pk=368852&cc=0&pt=260
+2025-07-29 09:21:49,610 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=368852&cc=0&pt=260
+2025-07-29 09:21:49,957 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'GIFTCERT100'}
+2025-07-29 09:21:49,958 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: $100 Gift Certificate...
+2025-07-29 09:21:49,959 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1056 characters
+2025-07-29 09:21:49,959 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:49,959 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:49,960 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:21:49,961 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:49,961 - RockAutoScraper - DEBUG - extract_all_image_links:334 - Extracted 1 image links
+2025-07-29 09:21:49,962 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:49,962 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=368852&cc=0&pt=260 (took 0.35s)
+2025-07-29 09:21:50,963 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 29/24363: https://www.rockauto.com/en/moreinfo.php?pk=2961354&cc=0&pt=1001191
+2025-07-29 09:21:50,964 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=2961354&cc=0&pt=1001191
+2025-07-29 09:21:51,319 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'LANYARD'}
+2025-07-29 09:21:51,319 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5/8" Heavy Duty Polyester Silk Screen Lanyard with RockAuto Logo...
+2025-07-29 09:21:51,320 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 210 characters
+2025-07-29 09:21:51,320 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:51,321 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:51,321 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:51,322 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:51,323 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:51,323 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=2961354&cc=0&pt=1001191 (took 0.35s)
+2025-07-29 09:21:52,324 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 30/24363: https://www.rockauto.com/en/moreinfo.php?pk=1272469&cc=0&pt=1000000
+2025-07-29 09:21:52,325 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=1272469&cc=0&pt=1000000
+2025-07-29 09:21:52,676 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'MAGPACK'}
+2025-07-29 09:21:52,677 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Set of 5 Random RockAuto Collector Magnets...
+2025-07-29 09:21:52,678 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1174 characters
+2025-07-29 09:21:52,678 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:52,679 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:52,680 - RockAutoScraper - DEBUG - extract_oem_numbers:243 - No OEM numbers section found
+2025-07-29 09:21:52,681 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:52,682 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:52,682 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=1272469&cc=0&pt=1000000 (took 0.35s)
+2025-07-29 09:21:52,683 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 30 URLs...
+2025-07-29 09:21:52,684 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092152
+2025-07-29 09:21:52,690 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:21:52,690 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 30/24363 URLs (Success: 30, Failed: 0)
+2025-07-29 09:21:53,691 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 31/24363: https://www.rockauto.com/en/moreinfo.php?pk=2867487&cc=0&pt=1001187
+2025-07-29 09:21:53,692 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=2867487&cc=0&pt=1001187
+2025-07-29 09:21:54,052 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'WINDOWDECAL'}
+2025-07-29 09:21:54,053 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5.5" x 2" Static Cling Window Decal (White on Clear Vinyl)...
+2025-07-29 09:21:54,053 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 123 characters
+2025-07-29 09:21:54,054 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:54,062 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:54,063 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:54,063 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:54,064 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:54,064 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=2867487&cc=0&pt=1001187 (took 0.36s)
+2025-07-29 09:21:55,066 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 32/24363: https://www.rockauto.com/en/moreinfo.php?pk=2867484&cc=0&pt=1001187
+2025-07-29 09:21:55,066 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=2867484&cc=0&pt=1001187
+2025-07-29 09:21:55,787 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'BUMPERDECAL'}
+2025-07-29 09:21:55,788 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 7.5" x 2.5" Bumper Sticker (Ultra Blue on White)...
+2025-07-29 09:21:55,788 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 120 characters
+2025-07-29 09:21:55,788 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:55,789 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:55,789 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:55,790 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:55,791 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:55,791 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=2867484&cc=0&pt=1001187 (took 0.72s)
+2025-07-29 09:21:56,792 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 33/24363: https://www.rockauto.com/en/moreinfo.php?pk=3472857&cc=0&pt=1001187
+2025-07-29 09:21:56,793 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=3472857&cc=0&pt=1001187
+2025-07-29 09:21:57,171 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'BUMPERDECAL2'}
+2025-07-29 09:21:57,172 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 11.5" x 3.75" Bumper Sticker (Ultra Blue on White)...
+2025-07-29 09:21:57,172 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 120 characters
+2025-07-29 09:21:57,173 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:57,173 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:57,174 - RockAutoScraper - DEBUG - extract_oem_numbers:243 - No OEM numbers section found
+2025-07-29 09:21:57,175 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': ''}
+2025-07-29 09:21:57,176 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:57,176 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=3472857&cc=0&pt=1001187 (took 0.38s)
+2025-07-29 09:21:58,177 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 34/24363: https://www.rockauto.com/en/moreinfo.php?pk=16702137&cc=0&pt=1001873
+2025-07-29 09:21:58,177 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16702137&cc=0&pt=1001873
+2025-07-29 09:21:58,772 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'R20E'}
+2025-07-29 09:21:58,773 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 20 oz. Essential RTIC Tumbler...
+2025-07-29 09:21:58,774 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 242 characters
+2025-07-29 09:21:58,774 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:21:58,775 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:21:58,776 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:21:58,776 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:21:58,777 - RockAutoScraper - DEBUG - extract_all_image_links:334 - Extracted 1 image links
+2025-07-29 09:21:58,777 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:21:58,778 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16702137&cc=0&pt=1001873 (took 0.59s)
+2025-07-29 09:21:59,779 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 35/24363: https://www.rockauto.com/en/moreinfo.php?pk=16338925&cc=0&pt=1001873
+2025-07-29 09:21:59,779 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16338925&cc=0&pt=1001873
+2025-07-29 09:22:00,123 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'ROCKAUTO', 'part_number': 'R30E'}
+2025-07-29 09:22:00,124 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 30 oz. Essential RTIC Tumbler...
+2025-07-29 09:22:00,124 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 242 characters
+2025-07-29 09:22:00,125 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:00,125 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:00,126 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:00,127 - RockAutoScraper - DEBUG - extract_warranty_info:272 - No warranty information section found
+2025-07-29 09:22:00,128 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 09:22:00,128 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16338925&cc=0&pt=1001873 (took 0.34s)
+2025-07-29 09:22:01,130 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 36/24363: https://www.rockauto.com/en/moreinfo.php?pk=101270&cc=0&pt=1001344
+2025-07-29 09:22:01,131 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101270&cc=0&pt=1001344
+2025-07-29 09:22:01,996 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6012'}
+2025-07-29 09:22:01,997 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 29/32" x 33 3/8"...
+2025-07-29 09:22:01,997 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 09:22:01,998 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:01,998 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:01,999 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 15 OEM numbers
+2025-07-29 09:22:02,000 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 09:22:02,001 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:02,001 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101270&cc=0&pt=1001344 (took 0.87s)
+2025-07-29 09:22:03,003 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 37/24363: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1001344
+2025-07-29 09:22:03,003 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1001344
+2025-07-29 09:22:03,368 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6013'}
+2025-07-29 09:22:03,368 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 29/32" x 36 3/4"...
+2025-07-29 09:22:03,369 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 09:22:03,369 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:03,370 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:03,371 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:22:03,371 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 09:22:03,372 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:03,372 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1001344 (took 0.36s)
+2025-07-29 09:22:04,374 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 38/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784733&cc=0&pt=1001344
+2025-07-29 09:22:04,374 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784733&cc=0&pt=1001344
+2025-07-29 09:22:04,749 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2006'}
+2025-07-29 09:22:04,749 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:04,750 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:04,750 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:04,750 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:04,751 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 09:22:04,752 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:04,753 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:04,753 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784733&cc=0&pt=1001344 (took 0.37s)
+2025-07-29 09:22:05,754 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 39/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784742&cc=0&pt=1001344
+2025-07-29 09:22:05,755 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784742&cc=0&pt=1001344
+2025-07-29 09:22:06,121 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2023'}
+2025-07-29 09:22:06,121 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:06,122 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:06,122 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:06,123 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:06,124 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:06,124 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:06,125 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:06,126 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784742&cc=0&pt=1001344 (took 0.37s)
+2025-07-29 09:22:07,127 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 40/24363: https://www.rockauto.com/en/moreinfo.php?pk=12873533&cc=0&pt=1001344
+2025-07-29 09:22:07,127 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12873533&cc=0&pt=1001344
+2025-07-29 09:22:07,734 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '93G3865'}
+2025-07-29 09:22:07,735 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 15/16" x 39 3/8"...
+2025-07-29 09:22:07,735 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:07,736 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:07,736 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:07,738 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:07,738 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:07,740 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:07,740 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12873533&cc=0&pt=1001344 (took 0.61s)
+2025-07-29 09:22:07,741 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 40 URLs...
+2025-07-29 09:22:07,742 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092207
+2025-07-29 09:22:07,748 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:22:07,749 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 40/24363 URLs (Success: 40, Failed: 0)
+2025-07-29 09:22:08,750 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 41/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970700&cc=0&pt=1001344
+2025-07-29 09:22:08,751 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970700&cc=0&pt=1001344
+2025-07-29 09:22:09,487 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '78G3640'}
+2025-07-29 09:22:09,488 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 25/32" x 37 1/4"...
+2025-07-29 09:22:09,488 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:09,489 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:09,489 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:09,491 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:22:09,492 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:09,493 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:09,493 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970700&cc=0&pt=1001344 (took 0.74s)
+2025-07-29 09:22:10,495 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 42/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970706&cc=0&pt=1001344
+2025-07-29 09:22:10,496 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970706&cc=0&pt=1001344
+2025-07-29 09:22:10,964 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '98G3541'}
+2025-07-29 09:22:10,965 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 31/32" x 36 1/4"...
+2025-07-29 09:22:10,965 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:10,966 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:10,966 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:10,967 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:10,968 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:10,969 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:10,969 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970706&cc=0&pt=1001344 (took 0.47s)
+2025-07-29 09:22:11,970 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 43/24363: https://www.rockauto.com/en/moreinfo.php?pk=12873173&cc=0&pt=1001344
+2025-07-29 09:22:11,971 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12873173&cc=0&pt=1001344
+2025-07-29 09:22:12,518 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '77G3158'}
+2025-07-29 09:22:12,525 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 25/32" x 32 1/4"...
+2025-07-29 09:22:12,525 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:12,526 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:12,526 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:12,527 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:22:12,528 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:12,529 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:12,529 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12873173&cc=0&pt=1001344 (took 0.55s)
+2025-07-29 09:22:13,531 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 44/24363: https://www.rockauto.com/en/moreinfo.php?pk=101279&cc=0&pt=1001344
+2025-07-29 09:22:13,532 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101279&cc=0&pt=1001344
+2025-07-29 09:22:13,951 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6061'}
+2025-07-29 09:22:13,951 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 5/8" x 27 1/4"...
+2025-07-29 09:22:13,952 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 09:22:13,952 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:13,953 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:13,954 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:13,954 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 09:22:13,956 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:13,956 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101279&cc=0&pt=1001344 (took 0.42s)
+2025-07-29 09:22:14,957 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 45/24363: https://www.rockauto.com/en/moreinfo.php?pk=101322&cc=0&pt=1001344
+2025-07-29 09:22:14,958 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101322&cc=0&pt=1001344
+2025-07-29 09:22:15,729 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6354'}
+2025-07-29 09:22:15,729 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 25/32" x 56 3/4" (180 Teeth)...
+2025-07-29 09:22:15,730 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 09:22:15,730 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:15,731 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:15,732 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 09:22:15,732 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 09:22:15,733 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 09:22:15,733 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101322&cc=0&pt=1001344 (took 0.77s)
+2025-07-29 09:22:16,734 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 46/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784736&cc=0&pt=1001356
+2025-07-29 09:22:16,735 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784736&cc=0&pt=1001356
+2025-07-29 09:22:17,085 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2007'}
+2025-07-29 09:22:17,086 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:17,087 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:17,087 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:17,088 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:17,089 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 09:22:17,089 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:17,091 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:17,091 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784736&cc=0&pt=1001356 (took 0.35s)
+2025-07-29 09:22:18,092 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 47/24363: https://www.rockauto.com/en/moreinfo.php?pk=4776978&cc=0&pt=1001356
+2025-07-29 09:22:18,093 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4776978&cc=0&pt=1001356
+2025-07-29 09:22:18,445 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'CONTINENTAL', 'part_number': '27GBS912'}
+2025-07-29 09:22:18,445 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: CVT Belt; Effective Length 35.94"; Top Width 1.057"...
+2025-07-29 09:22:18,446 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1468 characters
+2025-07-29 09:22:18,446 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:18,447 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:18,447 - RockAutoScraper - DEBUG - extract_warning_information:233 - Extracted 1 warnings
+2025-07-29 09:22:18,448 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:18,448 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'CONTINENTAL', 'duration': 'CONTINENTAL\xa0Warranty Information:12 Months'}
+2025-07-29 09:22:18,449 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 2 specifications
+2025-07-29 09:22:18,449 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4776978&cc=0&pt=1001356 (took 0.35s)
+2025-07-29 09:22:19,451 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 48/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871569&cc=0&pt=1001521
+2025-07-29 09:22:19,451 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871569&cc=0&pt=1001521
+2025-07-29 09:22:19,873 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '02G3470'}
+2025-07-29 09:22:19,874 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 1 1/32" x 35 7/8"...
+2025-07-29 09:22:19,874 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:19,875 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:19,875 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:19,876 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:19,877 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:19,878 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:19,878 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871569&cc=0&pt=1001521 (took 0.42s)
+2025-07-29 09:22:20,879 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 49/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970370&cc=0&pt=1001521
+2025-07-29 09:22:20,880 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970370&cc=0&pt=1001521
+2025-07-29 09:22:21,237 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '03G3470'}
+2025-07-29 09:22:21,238 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 1/32" x 35 7/8"...
+2025-07-29 09:22:21,239 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:21,239 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:21,240 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:21,241 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:21,241 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:21,243 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:21,243 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970370&cc=0&pt=1001521 (took 0.36s)
+2025-07-29 09:22:22,245 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 50/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785003&cc=0&pt=1001346
+2025-07-29 09:22:22,245 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785003&cc=0&pt=1001346
+2025-07-29 09:22:22,759 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2009'}
+2025-07-29 09:22:22,760 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:22,761 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:22,762 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:22,762 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:22,764 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:22:22,764 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:22,767 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:22,767 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785003&cc=0&pt=1001346 (took 0.51s)
+2025-07-29 09:22:22,768 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 50 URLs...
+2025-07-29 09:22:22,770 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092222
+2025-07-29 09:22:22,776 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:22:22,777 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 50/24363 URLs (Success: 50, Failed: 0)
+2025-07-29 09:22:23,778 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 51/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784796&cc=0&pt=1001346
+2025-07-29 09:22:23,779 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784796&cc=0&pt=1001346
+2025-07-29 09:22:24,351 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HPX2217'}
+2025-07-29 09:22:24,352 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt HPX...
+2025-07-29 09:22:24,352 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 643 characters
+2025-07-29 09:22:24,353 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:24,354 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:24,355 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 09:22:24,356 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:24,358 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:24,358 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784796&cc=0&pt=1001346 (took 0.57s)
+2025-07-29 09:22:25,359 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 52/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001346
+2025-07-29 09:22:25,360 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001346
+2025-07-29 09:22:25,697 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2027'}
+2025-07-29 09:22:25,698 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:25,698 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:25,699 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:25,699 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:25,700 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:25,701 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:22:25,703 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:25,703 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001346 (took 0.34s)
+2025-07-29 09:22:26,704 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 53/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784919&cc=0&pt=1001346
+2025-07-29 09:22:26,705 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784919&cc=0&pt=1001346
+2025-07-29 09:22:27,045 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'XTX2243'}
+2025-07-29 09:22:27,046 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt XTX...
+2025-07-29 09:22:27,046 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 586 characters
+2025-07-29 09:22:27,047 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:27,047 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:27,048 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:22:27,049 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:22:27,050 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:27,050 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784919&cc=0&pt=1001346 (took 0.34s)
+2025-07-29 09:22:28,052 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 54/24363: https://www.rockauto.com/en/moreinfo.php?pk=5015469&cc=0&pt=1001346
+2025-07-29 09:22:28,053 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5015469&cc=0&pt=1001346
+2025-07-29 09:22:28,425 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '13G3218'}
+2025-07-29 09:22:28,425 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 1/8 x 33 3/8; 1 1/8" x 33 3/8"...
+2025-07-29 09:22:28,426 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:28,426 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:28,427 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:28,428 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:22:28,429 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:28,430 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:28,430 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5015469&cc=0&pt=1001346 (took 0.37s)
+2025-07-29 09:22:29,431 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 55/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970373&cc=0&pt=1001346
+2025-07-29 09:22:29,432 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970373&cc=0&pt=1001346
+2025-07-29 09:22:29,799 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '11G3218'}
+2025-07-29 09:22:29,799 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 1/8" x 33 3/8"...
+2025-07-29 09:22:29,800 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:29,800 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:29,801 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:29,802 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:22:29,803 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:29,804 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:29,804 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970373&cc=0&pt=1001346 (took 0.37s)
+2025-07-29 09:22:30,805 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 56/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970298&cc=0&pt=1001346
+2025-07-29 09:22:30,806 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970298&cc=0&pt=1001346
+2025-07-29 09:22:31,162 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '11C3218'}
+2025-07-29 09:22:31,162 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force® C12®; 1 1/8" x 33 3/8"...
+2025-07-29 09:22:31,163 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 989 characters
+2025-07-29 09:22:31,163 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:31,164 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:31,165 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:22:31,166 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:31,167 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:31,167 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970298&cc=0&pt=1001346 (took 0.36s)
+2025-07-29 09:22:32,168 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 57/24363: https://www.rockauto.com/en/moreinfo.php?pk=5015466&cc=0&pt=1001346
+2025-07-29 09:22:32,169 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5015466&cc=0&pt=1001346
+2025-07-29 09:22:32,511 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '13C3218'}
+2025-07-29 09:22:32,512 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force® C12®; 1 1/8" x 33 3/8"...
+2025-07-29 09:22:32,512 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 989 characters
+2025-07-29 09:22:32,513 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:32,513 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:32,514 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:22:32,515 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:32,516 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:32,516 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5015466&cc=0&pt=1001346 (took 0.34s)
+2025-07-29 09:22:33,517 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 58/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785033&cc=0&pt=1001352
+2025-07-29 09:22:33,519 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785033&cc=0&pt=1001352
+2025-07-29 09:22:33,890 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2019'}
+2025-07-29 09:22:33,890 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:33,891 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:33,892 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:33,892 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:33,893 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:33,893 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:33,895 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:33,895 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785033&cc=0&pt=1001352 (took 0.37s)
+2025-07-29 09:22:34,896 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 59/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001352
+2025-07-29 09:22:34,896 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001352
+2025-07-29 09:22:35,809 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2027'}
+2025-07-29 09:22:35,809 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:35,810 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:35,810 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:35,810 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:35,811 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:35,811 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:22:35,812 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:35,813 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001352 (took 0.91s)
+2025-07-29 09:22:36,814 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 60/24363: https://www.rockauto.com/en/moreinfo.php?pk=5015538&cc=0&pt=1001352
+2025-07-29 09:22:36,815 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5015538&cc=0&pt=1001352
+2025-07-29 09:22:37,181 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '46G3596'}
+2025-07-29 09:22:37,182 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 15/32 x 37 1/8; 1 15/32" x 37 1/8"...
+2025-07-29 09:22:37,182 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:37,183 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:37,183 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:37,184 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:37,185 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:37,186 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:37,186 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5015538&cc=0&pt=1001352 (took 0.37s)
+2025-07-29 09:22:37,187 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 60 URLs...
+2025-07-29 09:22:37,188 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092237
+2025-07-29 09:22:37,195 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:22:37,196 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 60/24363 URLs (Success: 60, Failed: 0)
+2025-07-29 09:22:38,197 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 61/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970379&cc=0&pt=1001352
+2025-07-29 09:22:38,199 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970379&cc=0&pt=1001352
+2025-07-29 09:22:38,535 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19G3218'}
+2025-07-29 09:22:38,536 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 5/32" x 33 3/8"...
+2025-07-29 09:22:38,536 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:38,536 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:38,537 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:38,538 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 8 OEM numbers
+2025-07-29 09:22:38,538 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:38,539 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:38,539 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970379&cc=0&pt=1001352 (took 0.34s)
+2025-07-29 09:22:39,541 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 62/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784901&cc=0&pt=1001352
+2025-07-29 09:22:39,541 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784901&cc=0&pt=1001352
+2025-07-29 09:22:39,882 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'XTX2217'}
+2025-07-29 09:22:39,883 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt XTX...
+2025-07-29 09:22:39,883 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 586 characters
+2025-07-29 09:22:39,884 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:39,884 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:39,885 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 09:22:39,886 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:39,887 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:39,887 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784901&cc=0&pt=1001352 (took 0.34s)
+2025-07-29 09:22:40,889 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 63/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970376&cc=0&pt=1001352
+2025-07-29 09:22:40,889 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970376&cc=0&pt=1001352
+2025-07-29 09:22:41,310 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '16G3332'}
+2025-07-29 09:22:41,310 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 5/32" x 34 1/2"...
+2025-07-29 09:22:41,311 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:41,311 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:41,312 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:41,313 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 09:22:41,313 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:41,314 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:41,314 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970376&cc=0&pt=1001352 (took 0.42s)
+2025-07-29 09:22:42,316 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 64/24363: https://www.rockauto.com/en/moreinfo.php?pk=12872325&cc=0&pt=1001352
+2025-07-29 09:22:42,317 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12872325&cc=0&pt=1001352
+2025-07-29 09:22:42,653 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '48R4867'}
+2025-07-29 09:22:42,654 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Redline Continuously Variable Transmission (CVT) Belt; 1 5/32" x 49 7/8"...
+2025-07-29 09:22:42,654 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 718 characters
+2025-07-29 09:22:42,655 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:42,655 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:42,658 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:42,658 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:42,660 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 19 specifications
+2025-07-29 09:22:42,660 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12872325&cc=0&pt=1001352 (took 0.34s)
+2025-07-29 09:22:43,661 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 65/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785000&cc=0&pt=1001349
+2025-07-29 09:22:43,662 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785000&cc=0&pt=1001349
+2025-07-29 09:22:44,199 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2008'}
+2025-07-29 09:22:44,200 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:44,200 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:44,201 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:44,201 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:44,203 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:44,203 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:44,205 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:44,205 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785000&cc=0&pt=1001349 (took 0.54s)
+2025-07-29 09:22:45,206 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 66/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785006&cc=0&pt=1001349
+2025-07-29 09:22:45,207 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785006&cc=0&pt=1001349
+2025-07-29 09:22:45,595 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2010'}
+2025-07-29 09:22:45,595 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:45,596 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:45,596 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:45,596 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:45,597 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:45,598 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:45,599 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:45,599 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785006&cc=0&pt=1001349 (took 0.39s)
+2025-07-29 09:22:46,600 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 67/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785024&cc=0&pt=1001349
+2025-07-29 09:22:46,606 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785024&cc=0&pt=1001349
+2025-07-29 09:22:46,965 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2016'}
+2025-07-29 09:22:46,966 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:46,966 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:46,967 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:46,967 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:46,968 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:46,969 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:46,970 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:46,971 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785024&cc=0&pt=1001349 (took 0.36s)
+2025-07-29 09:22:47,972 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 68/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970385&cc=0&pt=1001349
+2025-07-29 09:22:47,972 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970385&cc=0&pt=1001349
+2025-07-29 09:22:48,788 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19G3332'}
+2025-07-29 09:22:48,789 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 3/16" x 34 1/2"...
+2025-07-29 09:22:48,790 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:48,790 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:48,790 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:48,791 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 09:22:48,792 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:48,793 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:48,793 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970385&cc=0&pt=1001349 (took 0.82s)
+2025-07-29 09:22:49,794 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 69/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784913&cc=0&pt=1001349
+2025-07-29 09:22:49,795 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784913&cc=0&pt=1001349
+2025-07-29 09:22:50,396 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'XTX2240'}
+2025-07-29 09:22:50,397 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt XTX...
+2025-07-29 09:22:50,398 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 586 characters
+2025-07-29 09:22:50,398 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:50,399 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:50,400 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 7 OEM numbers
+2025-07-29 09:22:50,400 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:22:50,401 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:50,401 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784913&cc=0&pt=1001349 (took 0.6s)
+2025-07-29 09:22:51,403 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 70/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545641&cc=0&pt=1001349
+2025-07-29 09:22:51,404 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545641&cc=0&pt=1001349
+2025-07-29 09:22:51,805 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19G3450'}
+2025-07-29 09:22:51,806 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 3/16" x 35 5/8"; 1 3/16" x 35 5/8"...
+2025-07-29 09:22:51,806 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:22:51,807 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:51,807 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:51,809 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:51,809 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:22:51,810 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:51,810 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545641&cc=0&pt=1001349 (took 0.4s)
+2025-07-29 09:22:51,811 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 70 URLs...
+2025-07-29 09:22:51,812 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092251
+2025-07-29 09:22:51,824 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:22:51,825 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 70/24363 URLs (Success: 70, Failed: 0)
+2025-07-29 09:22:52,827 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 71/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784988&cc=0&pt=1001349
+2025-07-29 09:22:52,830 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784988&cc=0&pt=1001349
+2025-07-29 09:22:53,164 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2002'}
+2025-07-29 09:22:53,165 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:53,165 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:53,166 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:53,166 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:53,167 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:22:53,168 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:53,169 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:53,169 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784988&cc=0&pt=1001349 (took 0.33s)
+2025-07-29 09:22:54,170 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 72/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784994&cc=0&pt=1001349
+2025-07-29 09:22:54,171 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784994&cc=0&pt=1001349
+2025-07-29 09:22:55,129 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2004'}
+2025-07-29 09:22:55,130 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:55,130 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:55,131 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:55,131 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:55,132 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:22:55,132 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:55,133 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:55,133 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784994&cc=0&pt=1001349 (took 0.96s)
+2025-07-29 09:22:56,134 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 73/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785012&cc=0&pt=1001349
+2025-07-29 09:22:56,135 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785012&cc=0&pt=1001349
+2025-07-29 09:22:56,491 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2012'}
+2025-07-29 09:22:56,491 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:56,492 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:56,493 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:56,493 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:56,495 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:22:56,495 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:56,497 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:56,498 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785012&cc=0&pt=1001349 (took 0.35s)
+2025-07-29 09:22:57,499 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 74/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785015&cc=0&pt=1001349
+2025-07-29 09:22:57,500 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785015&cc=0&pt=1001349
+2025-07-29 09:22:57,809 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2013'}
+2025-07-29 09:22:57,810 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:57,811 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:57,811 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:57,812 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:57,813 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:22:57,813 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:57,814 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:57,814 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785015&cc=0&pt=1001349 (took 0.31s)
+2025-07-29 09:22:58,816 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 75/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785018&cc=0&pt=1001349
+2025-07-29 09:22:58,817 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785018&cc=0&pt=1001349
+2025-07-29 09:22:59,240 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2014'}
+2025-07-29 09:22:59,240 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:22:59,241 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:22:59,241 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:22:59,242 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:22:59,243 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:22:59,243 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:22:59,245 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:22:59,245 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785018&cc=0&pt=1001349 (took 0.42s)
+2025-07-29 09:23:00,247 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 76/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785036&cc=0&pt=1001349
+2025-07-29 09:23:00,247 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785036&cc=0&pt=1001349
+2025-07-29 09:23:00,594 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2020'}
+2025-07-29 09:23:00,594 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:23:00,595 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:23:00,595 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:23:00,596 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:23:00,598 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:23:00,599 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:23:00,600 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:23:00,600 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785036&cc=0&pt=1001349 (took 0.35s)
+2025-07-29 09:23:01,602 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 77/24363: https://www.rockauto.com/en/moreinfo.php?pk=101318&cc=0&pt=1001349
+2025-07-29 09:23:01,602 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101318&cc=0&pt=1001349
+2025-07-29 09:23:02,734 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6314'}
+2025-07-29 09:23:02,735 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 1 3/16" x 45"...
+2025-07-29 09:23:02,736 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 09:23:02,736 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:23:02,737 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:23:02,738 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:23:02,738 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 09:23:02,739 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:23:02,740 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101318&cc=0&pt=1001349 (took 1.13s)
+2025-07-29 09:23:03,742 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 78/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784790&cc=0&pt=1001349
+2025-07-29 09:23:03,744 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784790&cc=0&pt=1001349
+2025-07-29 09:23:04,334 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HPX2203'}
+2025-07-29 09:23:04,334 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt HPX...
+2025-07-29 09:23:04,335 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 643 characters
+2025-07-29 09:23:04,337 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:23:04,343 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:23:04,345 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:23:04,346 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:23:04,347 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:23:04,347 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784790&cc=0&pt=1001349 (took 0.59s)
+2025-07-29 09:23:05,348 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 79/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784793&cc=0&pt=1001349
+2025-07-29 09:23:05,349 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784793&cc=0&pt=1001349
+2025-07-29 09:23:05,691 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HPX2204'}
+2025-07-29 09:23:05,691 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt HPX...
+2025-07-29 09:23:05,692 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 643 characters
+2025-07-29 09:23:05,692 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:23:05,693 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:23:05,694 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:23:05,695 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:23:05,698 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:23:05,702 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784793&cc=0&pt=1001349 (took 0.34s)
+2025-07-29 09:23:06,704 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 80/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784808&cc=0&pt=1001349
+2025-07-29 09:23:06,705 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784808&cc=0&pt=1001349
+2025-07-29 09:23:07,221 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HPX2237'}
+2025-07-29 09:23:07,222 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt HPX...
+2025-07-29 09:23:07,222 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 643 characters
+2025-07-29 09:23:07,223 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:23:07,223 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:23:07,224 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:23:07,225 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:23:07,226 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:23:07,226 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784808&cc=0&pt=1001349 (took 0.52s)
+2025-07-29 09:23:07,227 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 80 URLs...
+2025-07-29 09:23:07,228 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092307
+2025-07-29 09:23:07,242 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:23:07,243 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 80/24363 URLs (Success: 80, Failed: 0)
+2025-07-29 09:23:08,244 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 81/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970388&cc=0&pt=1001349
+2025-07-29 09:23:08,244 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970388&cc=0&pt=1001349
+2025-07-29 09:23:08,812 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19G3982'}
+2025-07-29 09:23:08,813 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 3/16" x 41"...
+2025-07-29 09:23:08,813 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:23:08,813 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:23:08,814 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:23:08,815 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:23:08,815 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:23:08,816 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:23:08,816 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970388&cc=0&pt=1001349 (took 0.57s)
+2025-07-29 09:23:09,817 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 82/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784991&cc=0&pt=1001349
+2025-07-29 09:23:09,818 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784991&cc=0&pt=1001349
+2025-07-29 09:23:28,623 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=4784991&cc=0&pt=1001349: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 09:23:28,624 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 82: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 09:23:29,626 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 83/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785009&cc=0&pt=1001349
+2025-07-29 09:23:29,627 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785009&cc=0&pt=1001349
+2025-07-29 09:24:54,833 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2011'}
+2025-07-29 09:24:54,835 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:24:54,835 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:24:54,836 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:24:54,837 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:24:54,839 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:24:54,840 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:24:54,843 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:24:54,843 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785009&cc=0&pt=1001349 (took 85.21s)
+2025-07-29 09:24:55,845 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 84/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785021&cc=0&pt=1001349
+2025-07-29 09:24:55,845 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785021&cc=0&pt=1001349
+2025-07-29 09:24:57,033 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2015'}
+2025-07-29 09:24:57,034 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:24:57,034 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:24:57,035 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:24:57,035 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:24:57,036 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 9 OEM numbers
+2025-07-29 09:24:57,037 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:24:57,038 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:24:57,038 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785021&cc=0&pt=1001349 (took 1.19s)
+2025-07-29 09:24:58,040 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 85/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785039&cc=0&pt=1001349
+2025-07-29 09:24:58,040 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785039&cc=0&pt=1001349
+2025-07-29 09:24:58,395 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2021'}
+2025-07-29 09:24:58,396 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:24:58,397 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:24:58,397 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:24:58,398 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:24:58,399 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:24:58,399 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:24:58,401 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:24:58,401 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785039&cc=0&pt=1001349 (took 0.35s)
+2025-07-29 09:24:59,402 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 86/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970391&cc=0&pt=1001349
+2025-07-29 09:24:59,403 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970391&cc=0&pt=1001349
+2025-07-29 09:24:59,794 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19G3982E'}
+2025-07-29 09:24:59,794 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 3/16" x 41"...
+2025-07-29 09:24:59,795 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:24:59,796 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:24:59,798 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:24:59,801 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:24:59,802 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:24:59,804 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:24:59,804 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970391&cc=0&pt=1001349 (took 0.39s)
+2025-07-29 09:25:00,807 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 87/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970409&cc=0&pt=1001349
+2025-07-29 09:25:00,808 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970409&cc=0&pt=1001349
+2025-07-29 09:25:01,454 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '20G4154'}
+2025-07-29 09:25:01,454 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 3/16" x 42 3/8"...
+2025-07-29 09:25:01,455 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:01,456 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:01,460 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:01,468 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:01,469 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:01,471 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:01,471 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970409&cc=0&pt=1001349 (took 0.65s)
+2025-07-29 09:25:02,473 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 88/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871597&cc=0&pt=1001349
+2025-07-29 09:25:02,475 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871597&cc=0&pt=1001349
+2025-07-29 09:25:04,208 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19R3982'}
+2025-07-29 09:25:04,209 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Redline Continuously Variable Transmission (CVT) Belt; 1 3/16" x 41"...
+2025-07-29 09:25:04,209 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 718 characters
+2025-07-29 09:25:04,210 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:04,210 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:04,212 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:04,214 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:04,216 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 19 specifications
+2025-07-29 09:25:04,216 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871597&cc=0&pt=1001349 (took 1.73s)
+2025-07-29 09:25:05,217 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 89/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970301&cc=0&pt=1001349
+2025-07-29 09:25:05,219 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970301&cc=0&pt=1001349
+2025-07-29 09:25:05,577 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19C3982'}
+2025-07-29 09:25:05,577 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force® C12®; 1 3/16" x 41"...
+2025-07-29 09:25:05,578 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 989 characters
+2025-07-29 09:25:05,578 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:05,579 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:05,580 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:05,581 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:05,583 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:05,583 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970301&cc=0&pt=1001349 (took 0.36s)
+2025-07-29 09:25:06,584 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 90/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970397&cc=0&pt=1001349
+2025-07-29 09:25:06,585 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970397&cc=0&pt=1001349
+2025-07-29 09:25:07,094 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19G4022'}
+2025-07-29 09:25:07,095 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 3/16" x 41 3/8"...
+2025-07-29 09:25:07,095 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:07,096 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:07,096 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:07,098 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:07,099 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:07,101 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:07,101 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970397&cc=0&pt=1001349 (took 0.51s)
+2025-07-29 09:25:07,108 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 90 URLs...
+2025-07-29 09:25:07,111 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092507
+2025-07-29 09:25:07,127 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:25:07,128 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 90/24363 URLs (Success: 89, Failed: 1)
+2025-07-29 09:25:08,130 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 91/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784910&cc=0&pt=1001349
+2025-07-29 09:25:08,131 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784910&cc=0&pt=1001349
+2025-07-29 09:25:08,576 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'XTX2239'}
+2025-07-29 09:25:08,577 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt XTX...
+2025-07-29 09:25:08,578 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 586 characters
+2025-07-29 09:25:08,578 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:08,579 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:08,580 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:08,581 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:25:08,583 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:08,583 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784910&cc=0&pt=1001349 (took 0.44s)
+2025-07-29 09:25:09,588 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 92/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784811&cc=0&pt=1001349
+2025-07-29 09:25:09,589 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784811&cc=0&pt=1001349
+2025-07-29 09:25:09,972 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HPX2239'}
+2025-07-29 09:25:09,980 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt HPX...
+2025-07-29 09:25:09,982 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 643 characters
+2025-07-29 09:25:09,985 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:09,986 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:09,988 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:09,989 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:25:09,991 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:09,991 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784811&cc=0&pt=1001349 (took 0.38s)
+2025-07-29 09:25:10,993 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 93/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871601&cc=0&pt=1001349
+2025-07-29 09:25:10,994 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871601&cc=0&pt=1001349
+2025-07-29 09:25:11,386 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19R4022'}
+2025-07-29 09:25:11,388 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Redline Continuously Variable Transmission (CVT) Belt; 1 3/16" x 41 3/8"...
+2025-07-29 09:25:11,388 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 718 characters
+2025-07-29 09:25:11,389 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:11,389 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:11,391 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:11,391 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:11,393 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 19 specifications
+2025-07-29 09:25:11,393 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871601&cc=0&pt=1001349 (took 0.39s)
+2025-07-29 09:25:12,394 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 94/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871585&cc=0&pt=1001349
+2025-07-29 09:25:12,394 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871585&cc=0&pt=1001349
+2025-07-29 09:25:12,872 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '18G4620'}
+2025-07-29 09:25:12,872 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 1 3/16" x 47 3/8"...
+2025-07-29 09:25:12,873 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:12,874 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:12,874 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:12,876 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:12,876 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:12,878 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:12,878 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871585&cc=0&pt=1001349 (took 0.48s)
+2025-07-29 09:25:13,879 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 95/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871593&cc=0&pt=1001349
+2025-07-29 09:25:13,880 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871593&cc=0&pt=1001349
+2025-07-29 09:25:14,278 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '19G4159'}
+2025-07-29 09:25:14,280 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 1 3/16" x 42 3/4"...
+2025-07-29 09:25:14,280 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:14,281 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:14,282 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:14,284 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:14,285 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:14,286 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:14,287 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871593&cc=0&pt=1001349 (took 0.4s)
+2025-07-29 09:25:15,288 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 96/24363: https://www.rockauto.com/en/moreinfo.php?pk=4784931&cc=0&pt=1001349
+2025-07-29 09:25:15,289 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4784931&cc=0&pt=1001349
+2025-07-29 09:25:15,695 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'XTX2249'}
+2025-07-29 09:25:15,696 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: ATV Belt XTX...
+2025-07-29 09:25:15,696 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 586 characters
+2025-07-29 09:25:15,697 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:15,697 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:15,698 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:15,699 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 09:25:15,701 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:15,701 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4784931&cc=0&pt=1001349 (took 0.41s)
+2025-07-29 09:25:16,705 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 97/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871617&cc=0&pt=1001349
+2025-07-29 09:25:16,706 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871617&cc=0&pt=1001349
+2025-07-29 09:25:17,681 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '20G4699'}
+2025-07-29 09:25:17,682 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 1 3/16" x 47 7/8"...
+2025-07-29 09:25:17,682 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:17,683 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:17,683 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:17,685 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:17,685 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:17,689 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:17,689 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871617&cc=0&pt=1001349 (took 0.97s)
+2025-07-29 09:25:18,691 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 98/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871581&cc=0&pt=1001349
+2025-07-29 09:25:18,692 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871581&cc=0&pt=1001349
+2025-07-29 09:25:19,074 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '18G4313'}
+2025-07-29 09:25:19,075 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 1 3/16" x 44 1/4"...
+2025-07-29 09:25:19,075 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:19,076 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:19,077 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:19,078 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:19,079 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:19,081 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:19,081 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871581&cc=0&pt=1001349 (took 0.38s)
+2025-07-29 09:25:20,082 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 99/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785051&cc=0&pt=1001349
+2025-07-29 09:25:20,083 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785051&cc=0&pt=1001349
+2025-07-29 09:25:20,678 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2028'}
+2025-07-29 09:25:20,678 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:25:20,679 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:25:20,680 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:20,680 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:20,681 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:20,682 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:25:20,693 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:20,693 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785051&cc=0&pt=1001349 (took 0.59s)
+2025-07-29 09:25:21,694 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 100/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871621&cc=0&pt=1001349
+2025-07-29 09:25:21,696 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871621&cc=0&pt=1001349
+2025-07-29 09:25:22,071 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '20G5016'}
+2025-07-29 09:25:22,072 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 1 3/16" x 50 7/8"...
+2025-07-29 09:25:22,072 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:22,073 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:22,073 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:22,075 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:22,076 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:22,077 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:22,078 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871621&cc=0&pt=1001349 (took 0.37s)
+2025-07-29 09:25:22,078 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 100 URLs...
+2025-07-29 09:25:22,080 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092522
+2025-07-29 09:25:22,100 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:25:22,105 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 100/24363 URLs (Success: 99, Failed: 1)
+2025-07-29 09:25:23,106 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 101/24363: https://www.rockauto.com/en/moreinfo.php?pk=101320&cc=0&pt=1001349
+2025-07-29 09:25:23,108 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101320&cc=0&pt=1001349
+2025-07-29 09:25:23,473 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6316'}
+2025-07-29 09:25:23,473 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 1 3/16" x 56 1/8"...
+2025-07-29 09:25:23,474 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 09:25:23,475 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:23,475 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:23,477 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:23,479 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 09:25:23,480 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:23,480 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101320&cc=0&pt=1001349 (took 0.36s)
+2025-07-29 09:25:24,481 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 102/24363: https://www.rockauto.com/en/moreinfo.php?pk=101269&cc=0&pt=1001349
+2025-07-29 09:25:24,482 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101269&cc=0&pt=1001349
+2025-07-29 09:25:25,148 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6007'}
+2025-07-29 09:25:25,149 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 1 3/16" x 52"...
+2025-07-29 09:25:25,150 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 09:25:25,150 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:25,151 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:25,153 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:25,153 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 09:25:25,155 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:25,155 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101269&cc=0&pt=1001349 (took 0.67s)
+2025-07-29 09:25:26,158 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 103/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970406&cc=0&pt=1001546
+2025-07-29 09:25:26,158 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970406&cc=0&pt=1001546
+2025-07-29 09:25:26,530 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '20G4022E'}
+2025-07-29 09:25:26,531 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 13/64" x 41 3/8"...
+2025-07-29 09:25:26,532 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:26,534 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:26,535 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:26,539 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:26,539 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:26,541 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:26,541 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970406&cc=0&pt=1001546 (took 0.37s)
+2025-07-29 09:25:27,544 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 104/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970403&cc=0&pt=1001546
+2025-07-29 09:25:27,545 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970403&cc=0&pt=1001546
+2025-07-29 09:25:27,915 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '20G4022'}
+2025-07-29 09:25:27,916 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 13/64" x 41 3/8"...
+2025-07-29 09:25:27,917 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:27,919 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:27,919 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:27,921 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:25:27,922 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:27,924 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:27,924 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970403&cc=0&pt=1001546 (took 0.37s)
+2025-07-29 09:25:28,925 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 105/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871609&cc=0&pt=1001546
+2025-07-29 09:25:28,927 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871609&cc=0&pt=1001546
+2025-07-29 09:25:29,507 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '20C4022'}
+2025-07-29 09:25:29,508 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force C12 Continuously Variable Transmission (CVT) Belt; 1 13/64" x 41 3/8"...
+2025-07-29 09:25:29,508 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 989 characters
+2025-07-29 09:25:29,509 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:29,509 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:29,511 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 09:25:29,512 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:29,514 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:29,514 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871609&cc=0&pt=1001546 (took 0.58s)
+2025-07-29 09:25:30,519 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 106/24363: https://www.rockauto.com/en/moreinfo.php?pk=4785003&cc=0&pt=1001354
+2025-07-29 09:25:30,520 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4785003&cc=0&pt=1001354
+2025-07-29 09:25:30,960 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'HP2009'}
+2025-07-29 09:25:30,961 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HP Outdoor Activity Belt...
+2025-07-29 09:25:30,961 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 09:25:30,962 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:30,963 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:30,964 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:30,966 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 09:25:30,968 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:30,968 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4785003&cc=0&pt=1001354 (took 0.44s)
+2025-07-29 09:25:31,970 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 107/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970421&cc=0&pt=1001354
+2025-07-29 09:25:31,971 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970421&cc=0&pt=1001354
+2025-07-29 09:25:32,327 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '23G3805'}
+2025-07-29 09:25:32,328 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 7/32" x 39 1/4"...
+2025-07-29 09:25:32,329 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:32,330 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:32,330 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:32,333 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:32,333 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:32,335 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:32,335 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970421&cc=0&pt=1001354 (took 0.36s)
+2025-07-29 09:25:33,336 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 108/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871661&cc=0&pt=1001354
+2025-07-29 09:25:33,338 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871661&cc=0&pt=1001354
+2025-07-29 09:25:33,785 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '23G3856'}
+2025-07-29 09:25:33,786 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Continuously Variable Transmission (CVT) Belt; 1 7/32" x 39 3/4"...
+2025-07-29 09:25:33,786 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:33,787 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:33,788 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:33,789 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:33,790 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:33,791 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:33,791 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871661&cc=0&pt=1001354 (took 0.45s)
+2025-07-29 09:25:34,792 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 109/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970424&cc=0&pt=1001354
+2025-07-29 09:25:34,793 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970424&cc=0&pt=1001354
+2025-07-29 09:25:35,232 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '23G3836'}
+2025-07-29 09:25:35,232 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force®; 1 7/32" x 39 1/2"...
+2025-07-29 09:25:35,233 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 858 characters
+2025-07-29 09:25:35,234 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:35,234 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:35,235 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:35,236 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:35,237 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 09:25:35,237 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=4970424&cc=0&pt=1001354 (took 0.44s)
+2025-07-29 09:25:36,238 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 110/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871665&cc=0&pt=1001354
+2025-07-29 09:25:36,239 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871665&cc=0&pt=1001354
+2025-07-29 09:25:36,630 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '23R3836'}
+2025-07-29 09:25:36,630 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Redline Continuously Variable Transmission (CVT) Belt; 1 7/32" x 39 1/2"...
+2025-07-29 09:25:36,631 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 718 characters
+2025-07-29 09:25:36,631 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:36,632 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:36,633 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 09:25:36,634 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:36,635 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 19 specifications
+2025-07-29 09:25:36,635 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871665&cc=0&pt=1001354 (took 0.39s)
+2025-07-29 09:25:36,636 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 110 URLs...
+2025-07-29 09:25:36,638 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_092536
+2025-07-29 09:25:36,652 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 09:25:36,653 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 110/24363 URLs (Success: 109, Failed: 1)
+2025-07-29 09:25:37,654 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 111/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871669&cc=0&pt=1001354
+2025-07-29 09:25:37,655 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871669&cc=0&pt=1001354
+2025-07-29 09:25:38,669 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '23R3856'}
+2025-07-29 09:25:38,670 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: G-Force Redline Continuously Variable Transmission (CVT) Belt; 1 7/32" x 39 3/4"...
+2025-07-29 09:25:38,670 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 718 characters
+2025-07-29 09:25:38,670 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 09:25:38,671 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 09:25:38,672 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 09:25:38,673 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 09:25:38,675 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 19 specifications
+2025-07-29 09:25:38,675 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=12871669&cc=0&pt=1001354 (took 1.01s)
+2025-07-29 09:25:39,676 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 112/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871649&cc=0&pt=1001354
+2025-07-29 09:25:39,676 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871649&cc=0&pt=1001354
+2025-07-29 09:25:58,647 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=12871649&cc=0&pt=1001354: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 09:25:58,647 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 112: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 09:25:59,648 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 113/24363: https://www.rockauto.com/en/moreinfo.php?pk=4970310&cc=0&pt=1001354
+2025-07-29 09:25:59,650 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=4970310&cc=0&pt=1001354
+2025-07-29 09:28:48,142 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=4970310&cc=0&pt=1001354: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=4970310&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C2990>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:28:48,143 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 113: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=4970310&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C2990>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:28:49,144 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 114/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871605&cc=0&pt=1001354
+2025-07-29 09:28:49,145 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871605&cc=0&pt=1001354
+2025-07-29 09:31:37,556 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=12871605&cc=0&pt=1001354: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=12871605&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C3250>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:31:37,557 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 114: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=12871605&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C3250>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:31:38,558 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 115/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871629&cc=0&pt=1001354
+2025-07-29 09:31:38,559 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871629&cc=0&pt=1001354
+2025-07-29 09:34:27,153 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=12871629&cc=0&pt=1001354: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=12871629&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C2FD0>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:34:27,154 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 115: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=12871629&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C2FD0>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:34:28,155 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 116/24363: https://www.rockauto.com/en/moreinfo.php?pk=12871633&cc=0&pt=1001354
+2025-07-29 09:34:28,157 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=12871633&cc=0&pt=1001354
+2025-07-29 09:37:16,512 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=12871633&cc=0&pt=1001354: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=12871633&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C2490>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:37:16,513 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 116: HTTPSConnectionPool(host='www.rockauto.com', port=443): Max retries exceeded with url: /en/moreinfo.php?pk=12871633&cc=0&pt=1001354 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x000001D0E22C2490>, 'Connection to www.rockauto.com timed out. (connect timeout=30)'))
+2025-07-29 09:37:17,515 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 117/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545644&cc=0&pt=1001354
+2025-07-29 09:37:17,517 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545644&cc=0&pt=1001354

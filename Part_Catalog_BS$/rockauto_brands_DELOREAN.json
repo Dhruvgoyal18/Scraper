@@ -1,0 +1,21 @@
+{
+    "brand_name": "DELOREAN",
+    "brand_url": "https://www.rockauto.com/en/catalog/delorean",
+    "years": [
+        {
+            "year": "1983",
+            "year_url": "https://www.rockauto.com/en/catalog/delorean,1983",
+            "models": []
+        },
+        {
+            "year": "1982",
+            "year_url": "https://www.rockauto.com/en/catalog/delorean,1982",
+            "models": []
+        },
+        {
+            "year": "1981",
+            "year_url": "https://www.rockauto.com/en/catalog/delorean,1981",
+            "models": []
+        }
+    ]
+}

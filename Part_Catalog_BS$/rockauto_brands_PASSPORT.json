@@ -1,0 +1,26 @@
+{
+    "brand_name": "PASSPORT",
+    "brand_url": "https://www.rockauto.com/en/catalog/passport",
+    "years": [
+        {
+            "year": "1991",
+            "year_url": "https://www.rockauto.com/en/catalog/passport,1991",
+            "models": []
+        },
+        {
+            "year": "1990",
+            "year_url": "https://www.rockauto.com/en/catalog/passport,1990",
+            "models": []
+        },
+        {
+            "year": "1989",
+            "year_url": "https://www.rockauto.com/en/catalog/passport,1989",
+            "models": []
+        },
+        {
+            "year": "1988",
+            "year_url": "https://www.rockauto.com/en/catalog/passport,1988",
+            "models": []
+        }
+    ]
+}

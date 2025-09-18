@@ -1,0 +1,26 @@
+{
+    "brand_name": "MARATHON",
+    "brand_url": "https://www.rockauto.com/en/catalog/marathon",
+    "years": [
+        {
+            "year": "1956",
+            "year_url": "https://www.rockauto.com/en/catalog/marathon,1956",
+            "models": []
+        },
+        {
+            "year": "1955",
+            "year_url": "https://www.rockauto.com/en/catalog/marathon,1955",
+            "models": []
+        },
+        {
+            "year": "1954",
+            "year_url": "https://www.rockauto.com/en/catalog/marathon,1954",
+            "models": []
+        },
+        {
+            "year": "1953",
+            "year_url": "https://www.rockauto.com/en/catalog/marathon,1953",
+            "models": []
+        }
+    ]
+}

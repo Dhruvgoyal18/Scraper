@@ -1,0 +1,126 @@
+{
+    "brand_name": "BOND CORP - BON",
+    "brand_info": {
+        "name": "BOND CORP - BON",
+        "url": "https://www.midstatetool.com/catalog/shop/BOND-CORP-BON/mfr-7F7?a=1",
+        "products": [
+            {
+                "title": "BONRGLRA-Tack Cloth-BOND CORP",
+                "url": "https://www.midstatetool.com/buy/product/bonrglra-tack-cloth-bond-corp/CLENC2ee42e208731c0cef94ceb93a5b85c61?ID=/BOND-CORP-BON/mfr-7F7"
+            },
+            {
+                "title": "BONPREMA-Tack Cloth-BOND CORP",
+                "url": "https://www.midstatetool.com/buy/product/bonprema-tack-cloth-bond-corp/CLENC47abd9f3c25e80089966dfc5fee57988?ID=/BOND-CORP-BON/mfr-7F7"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-03T15:57:40.027825",
+    "total_products": 2,
+    "successful_scrapes": 2,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/bonrglra-tack-cloth-bond-corp/CLENC2ee42e208731c0cef94ceb93a5b85c61?ID=/BOND-CORP-BON/mfr-7F7",
+            "scraped_timestamp": "2025-09-03T15:57:40.439413",
+            "original_product_data": {
+                "title": "BONRGLRA-Tack Cloth-BOND CORP",
+                "url": "https://www.midstatetool.com/buy/product/bonrglra-tack-cloth-bond-corp/CLENC2ee42e208731c0cef94ceb93a5b85c61?ID=/BOND-CORP-BON/mfr-7F7"
+            },
+            "product_name": "BONRGLRA-Tack Cloth-BOND CORP",
+            "description_short": "576 SQ IN 24/20 MESH REG TACKCLOTH-12/BX",
+            "description_list": [
+                "Tack Cloth",
+                "Item Tack Cloth",
+                "Application Automotive, Electronics, Woodworking, Auto Body Repair, Furniture, Musical Instrument, Plastic, Appliance, Motorcycle/Bicycle, Power Coating, Aerospace, Marine"
+            ],
+            "features_benefits": [
+                "For a Crystal Clear Finish",
+                "Awesome tack cloths can make your life easier",
+                "Made in USA"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": "47131502",
+            "price": "Your Price:$17.26 / BX",
+            "availability": "Your Price:$17.26 / BXAvailability:18 BX",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Bond%20Tack%20Cloth.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BONRGLRA_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100300/BondCorp_BONRGLRA_Image1.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/BondCorp_BONRGLRA_Image2.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/BondCorp_BONRGLRA_Image3.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "BONRGLRA",
+                "Item Desc": "576 SQ IN 24/20 MESH REG TACKCLOTH-12/BX",
+                "MANUFACTURER LONG NAME": "Bond Corp. (Bond Tack Cloth)",
+                "ADDITIONAL INFORMATION": "Application Automotive, Electronics, Woodworking, Auto Body Repair, Furniture, Musical Instrument, Plastic, Appliance, Motorcycle/Bicycle, Power Coating, Aerospace, Marine",
+                "Product Group Id": "BON00",
+                "Country of Origin": "US",
+                "Harmonization Code": "59070000",
+                "Bin Code": "BG022",
+                "Default Selling Unit": "BX",
+                "Product Group Desc": "BOND CORP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOND CORP - BONBONRGLRA-Tack Cloth-BOND CORP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bonprema-tack-cloth-bond-corp/CLENC47abd9f3c25e80089966dfc5fee57988?ID=/BOND-CORP-BON/mfr-7F7",
+            "scraped_timestamp": "2025-09-03T15:57:42.574840",
+            "original_product_data": {
+                "title": "BONPREMA-Tack Cloth-BOND CORP",
+                "url": "https://www.midstatetool.com/buy/product/bonprema-tack-cloth-bond-corp/CLENC47abd9f3c25e80089966dfc5fee57988?ID=/BOND-CORP-BON/mfr-7F7"
+            },
+            "product_name": "BONPREMA-Tack Cloth-BOND CORP",
+            "description_short": "18x36 28/24 PREM MESH TACKCLOTH-12/BX",
+            "description_list": [
+                "Tack Cloth",
+                "Item Tack Cloth",
+                "Application Automotive, Electronics, Woodworking, Auto Body Repair, Furniture, Musical Instrument, Plastic, Appliance, Motorcycle/Bicycle, Power Coating, Aerospace, Marine"
+            ],
+            "features_benefits": [
+                "For a Crystal Clear Finish",
+                "Awesome tack cloths can make your life easier",
+                "Made in USA"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": "47131502",
+            "price": "Your Price:$18.25 / BX",
+            "availability": "Your Price:$18.25 / BXAvailability:391 BX",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Bond%20Tack%20Cloth.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BONPREMA_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100300/BondCorp_BONPREMA_Image1.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/BondCorp_BONPREMA_Image2.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/BondCorp_BONPREMA_Image3.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "BONPREMA",
+                "Item Desc": "18x36 28/24 PREM MESH TACKCLOTH-12/BX",
+                "MANUFACTURER LONG NAME": "Bond Corp. (Bond Tack Cloth)",
+                "ADDITIONAL INFORMATION": "Application Automotive, Electronics, Woodworking, Auto Body Repair, Furniture, Musical Instrument, Plastic, Appliance, Motorcycle/Bicycle, Power Coating, Aerospace, Marine",
+                "Product Group Id": "BON00",
+                "Country of Origin": "US",
+                "Harmonization Code": "59070000",
+                "Bin Code": "BG022",
+                "Default Selling Unit": "BX",
+                "Product Group Desc": "BOND CORP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOND CORP - BONBONPREMA-Tack Cloth-BOND CORP"
+        }
+    ],
+    "failed_urls": []
+}

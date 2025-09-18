@@ -1,0 +1,21 @@
+[
+    {
+        "part_number": [
+            {
+                "part_number": "050 005 1175",
+                "url": "https://web2.carparts-cat.com/default.aspx?32=28251&51=14400829707&55=050+005+1175&1131=1&1271=48&1272=9221df1f-46f5-42c5-98ca-86ee55dc4d18&1276=1&1282=50&35=144&36=305&124=305&14=4&34=0,1000100016,1000100431&1146=305&1105=1&10=5B042EE7A8444792BC4A0B5BB1F27CD7348004&12=140"
+            }
+        ]
+    },
+    {
+        "description": "MEYLE-ORIGINAL: True to OE.",
+        "specs": {
+            "Driven units": "Alternator",
+            "Length": "1175 mm",
+            "Number of ribs": "5",
+            "Material": "EPDM (ethylene propylene diene Monomer (M-class) rubber)"
+        },
+        "utility_no": "MRB0244",
+        "utility_url": "https://web2.carparts-cat.com/default.aspx?1116=MRB0244&1117=4&230=28&1271=1&1272=9221df1f-46f5-42c5-98ca-86ee55dc4d18&10=5B042EE7A8444792BC4A0B5BB1F27CD7348004&14=4&12=2192"
+    }
+]

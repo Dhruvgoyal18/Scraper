@@ -1,0 +1,26 @@
+2025-09-02 01:40:47,016 - INFO - Logging setup complete. Main log: logs/scraping_log_20250902_014047.log
+2025-09-02 01:40:47,018 - INFO - Error log: logs/errors_20250902_014047.log
+2025-09-02 01:40:47,020 - INFO - Loading product data...
+2025-09-02 01:40:47,089 - INFO - Loaded product data from product_data_part2.json
+2025-09-02 01:40:47,388 - INFO - Extracted 27673 URLs across 93 brands
+2025-09-02 01:41:14,259 - INFO - Starting scraping session: 1 brands, 15 total products
+2025-09-02 01:41:14,260 - INFO - 
+==================================================
+2025-09-02 01:41:14,268 - INFO - Starting brand: PLASTI DIP INTERNATIONAL _ PERFORMIX - PD
+2025-09-02 01:41:14,269 - INFO - ==================================================
+2025-09-02 01:41:14,269 - INFO - Starting to scrape 15 products for brand: PLASTI DIP INTERNATIONAL _ PERFORMIX - PD
+2025-09-02 01:41:14,270 - INFO - [PLASTI DIP INTERNATIONAL _ PERFORMIX - PD] Processing 1/15
+2025-09-02 01:41:14,271 - INFO - Fetching: https://www.midstatetool.com/buy/product/pdlet14z01-coating-plasi-dip-intl/CLENC8b21be15900c8dc990c95612a0acdaf0?ID=/PLASTI-DIP-INTERNATIONAL-PERFORMIX-PD/mfr-7AL
+2025-09-02 01:41:15,931 - INFO - ✓ Successfully scraped: PDLET14Z01-Coating-PLASI DIP INT'L from PLASTI DIP INTERNATIONAL _ PERFORMIX - PD
+2025-09-02 01:41:17,432 - INFO - [PLASTI DIP INTERNATIONAL _ PERFORMIX - PD] Processing 2/15
+2025-09-02 01:41:17,433 - INFO - Fetching: https://www.midstatetool.com/buy/product/pdlet14z03-coating-plasi-dip-intl/CLENC8b21be15900c8dc925b123140d9bc04f?ID=/PLASTI-DIP-INTERNATIONAL-PERFORMIX-PD/mfr-7AL
+2025-09-02 01:41:17,910 - INFO - ✓ Successfully scraped: PDLET14Z03-Coating-PLASI DIP INT'L from PLASTI DIP INTERNATIONAL _ PERFORMIX - PD
+2025-09-02 01:41:19,411 - INFO - [PLASTI DIP INTERNATIONAL _ PERFORMIX - PD] Processing 3/15
+2025-09-02 01:41:19,412 - INFO - Fetching: https://www.midstatetool.com/buy/product/pd91209-coating-plasi-dip-intl/CLENCe52b87467dfd2910?ID=/PLASTI-DIP-INTERNATIONAL-PERFORMIX-PD/mfr-7AL
+2025-09-02 01:41:19,888 - INFO - ✓ Successfully scraped: PD91209-Coating-PLASI DIP INT'L from PLASTI DIP INTERNATIONAL _ PERFORMIX - PD
+2025-09-02 01:41:21,389 - INFO - [PLASTI DIP INTERNATIONAL _ PERFORMIX - PD] Processing 4/15
+2025-09-02 01:41:21,390 - INFO - Fetching: https://www.midstatetool.com/buy/product/pd11203-coating-plasi-dip-intl/CLENCcc0b7a148f53874a?ID=/PLASTI-DIP-INTERNATIONAL-PERFORMIX-PD/mfr-7AL
+2025-09-02 01:41:21,862 - INFO - ✓ Successfully scraped: PD11203-Coating-PLASI DIP INT'L from PLASTI DIP INTERNATIONAL _ PERFORMIX - PD
+2025-09-02 01:41:23,363 - INFO - [PLASTI DIP INTERNATIONAL _ PERFORMIX - PD] Processing 5/15
+2025-09-02 01:41:23,364 - INFO - Fetching: https://www.midstatetool.com/buy/product/pd11209-coating-plasi-dip-intl/CLENCc7ab6aca9daad4dd?ID=/PLASTI-DIP-INTERNATIONAL-PERFORMIX-PD/mfr-7AL
+2025-09-02 01:41:23,818 - INFO - ✓ Successfully scraped: PD11209-Coating-PLASI DIP INT'L from PLASTI DIP INTERNATIONAL _ PERFORMIX - PD

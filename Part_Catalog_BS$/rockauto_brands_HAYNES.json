@@ -1,0 +1,21 @@
+{
+    "brand_name": "HAYNES",
+    "brand_url": "https://www.rockauto.com/en/catalog/haynes",
+    "years": [
+        {
+            "year": "1925",
+            "year_url": "https://www.rockauto.com/en/catalog/haynes,1925",
+            "models": []
+        },
+        {
+            "year": "1924",
+            "year_url": "https://www.rockauto.com/en/catalog/haynes,1924",
+            "models": []
+        },
+        {
+            "year": "1923",
+            "year_url": "https://www.rockauto.com/en/catalog/haynes,1923",
+            "models": []
+        }
+    ]
+}

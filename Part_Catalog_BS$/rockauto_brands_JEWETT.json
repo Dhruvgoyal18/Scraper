@@ -1,0 +1,36 @@
+{
+    "brand_name": "JEWETT",
+    "brand_url": "https://www.rockauto.com/en/catalog/jewett",
+    "years": [
+        {
+            "year": "1927",
+            "year_url": "https://www.rockauto.com/en/catalog/jewett,1927",
+            "models": []
+        },
+        {
+            "year": "1926",
+            "year_url": "https://www.rockauto.com/en/catalog/jewett,1926",
+            "models": []
+        },
+        {
+            "year": "1925",
+            "year_url": "https://www.rockauto.com/en/catalog/jewett,1925",
+            "models": []
+        },
+        {
+            "year": "1924",
+            "year_url": "https://www.rockauto.com/en/catalog/jewett,1924",
+            "models": []
+        },
+        {
+            "year": "1923",
+            "year_url": "https://www.rockauto.com/en/catalog/jewett,1923",
+            "models": []
+        },
+        {
+            "year": "1922",
+            "year_url": "https://www.rockauto.com/en/catalog/jewett,1922",
+            "models": []
+        }
+    ]
+}

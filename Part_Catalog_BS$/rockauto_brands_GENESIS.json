@@ -1,0 +1,51 @@
+{
+    "brand_name": "GENESIS",
+    "brand_url": "https://www.rockauto.com/en/catalog/genesis",
+    "years": [
+        {
+            "year": "2025",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2025",
+            "models": []
+        },
+        {
+            "year": "2024",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2024",
+            "models": []
+        },
+        {
+            "year": "2023",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2023",
+            "models": []
+        },
+        {
+            "year": "2022",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2022",
+            "models": []
+        },
+        {
+            "year": "2021",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2021",
+            "models": []
+        },
+        {
+            "year": "2020",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2020",
+            "models": []
+        },
+        {
+            "year": "2019",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2019",
+            "models": []
+        },
+        {
+            "year": "2018",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2018",
+            "models": []
+        },
+        {
+            "year": "2017",
+            "year_url": "https://www.rockauto.com/en/catalog/genesis,2017",
+            "models": []
+        }
+    ]
+}

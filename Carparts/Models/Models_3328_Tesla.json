@@ -1,0 +1,238 @@
+{
+    "Models": [
+        {
+            "Id": 4125,
+            "Description": "Model 3",
+            "Models": [
+                {
+                    "FzgTyp": 0,
+                    "BjBis": null,
+                    "BjVon": 201701,
+                    "Bez": "Model 3 (5YJ3)",
+                    "KHerNr": 3328,
+                    "KModNr": 38330,
+                    "SortNr": 2,
+                    "Prio": 1,
+                    "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+                    "KModImage": "https://media.carparts-cat.com/webdata/kmod/38330.png",
+                    "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/38330.png",
+                    "ExistKModImage": true,
+                    "Aufbauart": "2",
+                    "OKModNr": 4125,
+                    "OKModBez": "Model 3",
+                    "OKModSortNr": 1
+                }
+            ],
+            "FirstConstructionYear": 2017,
+            "LastConstructionYear": 2025,
+            "SortOrder": 1,
+            "Priority": 1
+        },
+        {
+            "Id": 3671,
+            "Description": "Model S",
+            "Models": [
+                {
+                    "FzgTyp": 0,
+                    "BjBis": null,
+                    "BjVon": 201209,
+                    "Bez": "Model S (5YJS)",
+                    "KHerNr": 3328,
+                    "KModNr": 11007,
+                    "SortNr": 3,
+                    "Prio": 1,
+                    "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+                    "KModImage": "https://media.carparts-cat.com/webdata/kmod/11007.png",
+                    "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/11007.png",
+                    "ExistKModImage": true,
+                    "Aufbauart": "2",
+                    "OKModNr": 3671,
+                    "OKModBez": "Model S",
+                    "OKModSortNr": 2
+                }
+            ],
+            "FirstConstructionYear": 2012,
+            "LastConstructionYear": 2025,
+            "SortOrder": 2,
+            "Priority": 1
+        },
+        {
+            "Id": 3672,
+            "Description": "Model X",
+            "Models": [
+                {
+                    "FzgTyp": 0,
+                    "BjBis": null,
+                    "BjVon": 201309,
+                    "Bez": "Model X (5YJX)",
+                    "KHerNr": 3328,
+                    "KModNr": 13056,
+                    "SortNr": 4,
+                    "Prio": 1,
+                    "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+                    "KModImage": "https://media.carparts-cat.com/webdata/kmod/13056.png",
+                    "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/13056.png",
+                    "ExistKModImage": true,
+                    "Aufbauart": "4",
+                    "OKModNr": 3672,
+                    "OKModBez": "Model X",
+                    "OKModSortNr": 3
+                }
+            ],
+            "FirstConstructionYear": 2013,
+            "LastConstructionYear": 2025,
+            "SortOrder": 3,
+            "Priority": 1
+        },
+        {
+            "Id": 4494,
+            "Description": "Model Y",
+            "Models": [
+                {
+                    "FzgTyp": 0,
+                    "BjBis": null,
+                    "BjVon": 201903,
+                    "Bez": "Model Y (5YJY)",
+                    "KHerNr": 3328,
+                    "KModNr": 40938,
+                    "SortNr": 5,
+                    "Prio": 1,
+                    "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+                    "KModImage": "https://media.carparts-cat.com/webdata/kmod/40938.png",
+                    "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/40938.png",
+                    "ExistKModImage": true,
+                    "Aufbauart": "4",
+                    "OKModNr": 4494,
+                    "OKModBez": "Model Y",
+                    "OKModSortNr": 4
+                }
+            ],
+            "FirstConstructionYear": 2019,
+            "LastConstructionYear": 2025,
+            "SortOrder": 4,
+            "Priority": 1
+        },
+        {
+            "Id": 2658,
+            "Description": "Roadster",
+            "Models": [
+                {
+                    "FzgTyp": 0,
+                    "BjBis": null,
+                    "BjVon": 200803,
+                    "Bez": "Roadster (DS)",
+                    "KHerNr": 3328,
+                    "KModNr": 8281,
+                    "SortNr": 7,
+                    "Prio": 1,
+                    "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+                    "KModImage": "https://media.carparts-cat.com/webdata/kmod/8281.png",
+                    "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/8281.png",
+                    "ExistKModImage": true,
+                    "Aufbauart": "5;6",
+                    "OKModNr": 2658,
+                    "OKModBez": "Roadster",
+                    "OKModSortNr": 6
+                }
+            ],
+            "FirstConstructionYear": 2008,
+            "LastConstructionYear": 2025,
+            "SortOrder": 6,
+            "Priority": 1
+        }
+    ],
+    "CarKMOD": [
+        {
+            "FzgTyp": 0,
+            "BjBis": null,
+            "BjVon": 201701,
+            "Bez": "Model 3 (5YJ3)",
+            "KHerNr": 3328,
+            "KModNr": 38330,
+            "SortNr": 2,
+            "Prio": 1,
+            "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+            "KModImage": "https://media.carparts-cat.com/webdata/kmod/38330.png",
+            "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/38330.png",
+            "ExistKModImage": true,
+            "Aufbauart": "2",
+            "OKModNr": 4125,
+            "OKModBez": "Model 3",
+            "OKModSortNr": 1
+        },
+        {
+            "FzgTyp": 0,
+            "BjBis": null,
+            "BjVon": 201209,
+            "Bez": "Model S (5YJS)",
+            "KHerNr": 3328,
+            "KModNr": 11007,
+            "SortNr": 3,
+            "Prio": 1,
+            "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+            "KModImage": "https://media.carparts-cat.com/webdata/kmod/11007.png",
+            "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/11007.png",
+            "ExistKModImage": true,
+            "Aufbauart": "2",
+            "OKModNr": 3671,
+            "OKModBez": "Model S",
+            "OKModSortNr": 2
+        },
+        {
+            "FzgTyp": 0,
+            "BjBis": null,
+            "BjVon": 201309,
+            "Bez": "Model X (5YJX)",
+            "KHerNr": 3328,
+            "KModNr": 13056,
+            "SortNr": 4,
+            "Prio": 1,
+            "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+            "KModImage": "https://media.carparts-cat.com/webdata/kmod/13056.png",
+            "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/13056.png",
+            "ExistKModImage": true,
+            "Aufbauart": "4",
+            "OKModNr": 3672,
+            "OKModBez": "Model X",
+            "OKModSortNr": 3
+        },
+        {
+            "FzgTyp": 0,
+            "BjBis": null,
+            "BjVon": 201903,
+            "Bez": "Model Y (5YJY)",
+            "KHerNr": 3328,
+            "KModNr": 40938,
+            "SortNr": 5,
+            "Prio": 1,
+            "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+            "KModImage": "https://media.carparts-cat.com/webdata/kmod/40938.png",
+            "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/40938.png",
+            "ExistKModImage": true,
+            "Aufbauart": "4",
+            "OKModNr": 4494,
+            "OKModBez": "Model Y",
+            "OKModSortNr": 4
+        },
+        {
+            "FzgTyp": 0,
+            "BjBis": null,
+            "BjVon": 200803,
+            "Bez": "Roadster (DS)",
+            "KHerNr": 3328,
+            "KModNr": 8281,
+            "SortNr": 7,
+            "Prio": 1,
+            "KHerThumb": "https://media.carparts-cat.com/webdata/kher/3328.png",
+            "KModImage": "https://media.carparts-cat.com/webdata/kmod/8281.png",
+            "KModThumb": "https://media.carparts-cat.com/webdata/kmodthumb/8281.png",
+            "ExistKModImage": true,
+            "Aufbauart": "5;6",
+            "OKModNr": 2658,
+            "OKModBez": "Roadster",
+            "OKModSortNr": 6
+        }
+    ],
+    "FirstConstructionYear": 2008,
+    "LastConstructionYear": 2025
+}

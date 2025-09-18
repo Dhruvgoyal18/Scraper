@@ -1,0 +1,575 @@
+{
+    "brand_name": "BOSCH (Robert Bosch) - BOS",
+    "brand_info": {
+        "name": "BOSCH (Robert Bosch) - BOS",
+        "url": "https://www.midstatetool.com/catalog/shop/BOSCH-Robert-Bosch-BOS/mfr-7FE?a=1",
+        "products": [
+            {
+                "title": "BOSBTD58S-Tap and Die Set-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosbtd58s-tap-and-die-set-bosch/CLENC0f48e2984b75e6252dd9a1a29e994a44?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOS1617EVS-Electronic Fixed-Base Router-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos1617evs-electronic-fixed-base-router-bosch/CLENCa62f6fa9cdeb697415cfd8b0659d2840?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOSRA1181-Benchtop Router Table-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosra1181-benchtop-router-table-bosch/CLENC373e142ec3916b7b3a424ac2fa5c40e5?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOS1006VSR-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos1006vsr-bosch/CLENC32194fa3eec45f6e1d8bbb1c30255284?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOS11245EVS-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos11245evs-bosch/CLENC78edf9c2dfd75b5a7116c6d3122e9ec6?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOS3975-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos3975-bosch/CLENC86dc4b7bbc9648c7?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOSCLPK232-181-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosclpk232-181-bosch/CLENC987aae23663968292271570cf68993e3?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOS1375A-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos1375a-bosch/CLENCb7aa95e8a0628988824ee6bcddacfcfc?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOSDAS3000-1-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosdas3000-1-bosch/CLENC75a077597cef274a204e201f73f17ec0?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOSHD19-2-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/boshd19-2-bosch/CLENC2c390abf66681dcbfa165223086ab169?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOSJS470E-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosjs470e-bosch/CLENC9698eeb886a14ac695542a1b65d4e8a8?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            {
+                "title": "BOST127D-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bost127d-bosch/CLENC7c489556c58ddef945c1f37117af1771?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-03T16:12:08.939753",
+    "total_products": 12,
+    "successful_scrapes": 12,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/bosbtd58s-tap-and-die-set-bosch/CLENC0f48e2984b75e6252dd9a1a29e994a44?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:09.351590",
+            "original_product_data": {
+                "title": "BOSBTD58S-Tap and Die Set-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosbtd58s-tap-and-die-set-bosch/CLENC0f48e2984b75e6252dd9a1a29e994a44?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOSBTD58S-Tap and Die Set-BOSCH",
+            "description_short": "TAP & DIE SET 58 PC",
+            "description_list": [
+                "Tap and Die Set",
+                "Number of Dies 58",
+                "Tap Material High Carbon Steel",
+                "Case Type Plastic"
+            ],
+            "features_benefits": [
+                "Tap and Die Sets  feature a wide range of taps (including plug taps), dies and assorted wrenches and accessories",
+                "Plug taps  engineered for cutting right-hand internal threads",
+                "Dies  engineered for cutting right-hand external threads",
+                "commonly used for threading rods, bolts and studs",
+                "Heat-treated carbon steel  provides superior durability and speed",
+                "Rolled threads  deliver more accuracy and are cleaner than machined threads",
+                "Rust and tarnish resistant design  provides greater durability and accuracy",
+                "Laser-etched marking  ensures size identification and won't wear off"
+            ],
+            "upc": null,
+            "part_number": "BTD58S",
+            "manufacturer_part_number": "BTD58S",
+            "unspsc": "27112806",
+            "price": "Your Price:$522.85 / SET",
+            "availability": "Your Price:$522.85 / SETAvailability:2 SET",
+            "manufacturer": "AMERICAN/DREMEL",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Bosch%20Tools.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOSBTD58S",
+                "Item Desc": "TAP & DIE SET 58 PC",
+                "MANUFACTURER LONG NAME": "Robert Bosch Tool Corporation",
+                "ADDITIONAL INFORMATION": "Case Type Plastic",
+                "MANUFACTURER PART NUMBER": "BTD58S",
+                "Product Group Id": "BOS00",
+                "Bin Code": "AE157",
+                "Default Selling Unit": "SET",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOSBTD58S-Tap and Die Set-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bos1617evs-electronic-fixed-base-router-bosch/CLENCa62f6fa9cdeb697415cfd8b0659d2840?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:11.276688",
+            "original_product_data": {
+                "title": "BOS1617EVS-Electronic Fixed-Base Router-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos1617evs-electronic-fixed-base-router-bosch/CLENCa62f6fa9cdeb697415cfd8b0659d2840?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOS1617EVS-Electronic Fixed-Base Router-BOSCH",
+            "description_short": "PLUNGE ROUTER 7538 3-14 HP",
+            "description_list": [
+                "Electronic Fixed-Base Router",
+                "Item Electronic Fixed-Base Router",
+                "Voltage Rating 120 Volt AC",
+                "Current Rating 12 Amp",
+                "Power Rating 2.25 HP",
+                "Base Diameter 6 Inch",
+                "Base Opening 3-3/4 Inch",
+                "Collet Capacity 1/4 Inch, 3/8 Inch, 1/2 Inch, 8 Millimeter",
+                "Fixed-Base Depth Range 1-5/8 Inch",
+                "Handle Material Rounded Hardwood",
+                "Overall Dimension 6 Inch Length x 10 Inch Width",
+                "Speed Rating 8000 to 25000 RPM (No-Load)",
+                "Subbase Opening 2 Inch",
+                "Includes 1/4 Inch S. R. Collet Chuck, 1/2 Inch S. R. Collet Chuck, 16 Millimeter Shaft Wrench, Collet Nut Wrench, Chip Shield, Fixed Base, T-Handle Hex Height Adjustment Wrench, (3) Table Mounting Screw",
+                "Used On Plunge Base, Router Table, Undertable Router Base, Router Guide, Template Guide System, Dust Collection Attachment"
+            ],
+            "features_benefits": [
+                "12 Amp router motor - combines ample power with adjustable speed settings, allowing users to glide along cutlines",
+                "Constant Response circuitry stabilizes start-up torque",
+                "Adjustable speed dial (8000-25,000 RPM)",
+                "Microfine bit-depth adjustment",
+                "Rounded hardwood handles maximize user control",
+                "Right or left switch location -for user preference and consistency (motor does not rotate during depth adjustment)",
+                "Threaded three-hole base pattern Dust-sealed power switch",
+                "One-piece armature shaft",
+                "2 Inch sub-base opening",
+                "Fixed base has threaded holes for mounting to router table positioned in common 3-hole pattern",
+                "Double insulated",
+                "Power switch-now includes dust-sealed power switch"
+            ],
+            "upc": null,
+            "part_number": "1617EVS",
+            "manufacturer_part_number": "1617EVS",
+            "unspsc": "27112707",
+            "price": "Your Price:$367.04 / EA",
+            "availability": "Your Price:$367.04 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": "AMERICAN/DREMEL",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Bosch%20Tools.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BOS1617EVS_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100300/RobertBosch_1617EVS_Image1.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/RobertBosch_1617EVS_Image2.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/RobertBosch_1617EVS_Image3.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "BOS1617EVS",
+                "Item Desc": "PLUNGE ROUTER 7538 3-14 HP",
+                "MANUFACTURER LONG NAME": "Robert Bosch Tool Corporation",
+                "ADDITIONAL INFORMATION": "Voltage Rating 120 Volt AC; Current Rating 12 Amp; Power Rating 2.25 HP; Base Diameter 6 Inch; Base Opening 3-3/4 Inch; Collet Capacity 1/4 Inch, 3/8 Inch, 1/2 Inch, 8 Millimeter; Fixed-Base Depth Range 1-5/8 Inch; Handle Material Rounded Hardwood; Overall Dimension 6 Inch Length x 10 Inch Width; Speed Rating 8000 to 25000 RPM (No-Load); Subbase Opening 2 Inch; Includes 1/4 Inch S. R. Collet Chuck, 1/2 Inch S. R. Collet Chuck, 16 Millimeter Shaft Wrench, Collet Nut Wrench, Chip Shield, Fixed Base, T-Handle Hex Height Adjustment Wrench, (3) Table Mounting Screw; Used On Plunge Base, Router Table, Undertable Router Base, Router Guide, Template Guide System, Dust Collection Attachment",
+                "MANUFACTURER PART NUMBER": "1617EVS",
+                "Product Group Id": "BOS00",
+                "Country of Origin": "MX",
+                "Harmonization Code": "84672955",
+                "Bin Code": "AAREC",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [
+                {
+                    "title": "Other Document 1",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/RobertBosch_00029_1-72_OTHER1.pdf"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "8.300 Pound"
+            },
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOS1617EVS-Electronic Fixed-Base Router-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bosra1181-benchtop-router-table-bosch/CLENC373e142ec3916b7b3a424ac2fa5c40e5?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:13.201818",
+            "original_product_data": {
+                "title": "BOSRA1181-Benchtop Router Table-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosra1181-benchtop-router-table-bosch/CLENC373e142ec3916b7b3a424ac2fa5c40e5?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOSRA1181-Benchtop Router Table-BOSCH",
+            "description_short": "ROUTER TABLE-BENCHTOP ACCESSORY",
+            "description_list": [
+                "Benchtop Router Table",
+                "Item Benchtop Router Table",
+                "Current Rating 15 Amp",
+                "Overall Dimension 22.75 Inch Length x 27 Inch Width x 14.5 Inch Height",
+                "Depth 18 Inch",
+                "Maximum Fence Opening 3-5/8 Inch",
+                "Maximum Throat Opening 3-5/8 Inch",
+                "Used On 1613-Series/1619EVS Plunge Router Bosch, 1617-Series/MRF-Series Routers Bosch, Craftsman 1/2 Inch-Collet Router Craftsman",
+                "Includes (1) RA1181 Benchtop Router Table, (2) Adjustable Featherboard, (3) Mounting Plate Insert Ring, (1) Adjustable Clear Guard, (1) Starter Pin, (1) Starter Pin Guard, (2) Outfeed Fence Shim, (1) Hardware for Mounting Router"
+            ],
+            "features_benefits": [
+                "Benchtop router table design  features a large aluminium top for extended work area, durability and precision",
+                "Rigid aluminium mounting plate  pre-drilled for compatibility with a variety of routers and for above-table height adjustment",
+                "Extra tall aluminium fence  has adjustable faceplates and featherboards to maximize precision and versatility",
+                "Dedicated standard dust-collection port  fits standard 2-1/2 Inch vacuum hoses for debris-free operation to help keep your work area clean",
+                "Easy-to-use adjustable featherboards  attach to fence and table, providing additional guidance and kickback protection",
+                "Accessory slot  accepts featherboards and 3/4 Inch optional accessories such as a miter gauge",
+                "Storage pocket  allows storage of router accessories",
+                "Cord-wrap storage  stores 6 Foot power cord",
+                "Power-cord lock  helps prevent unauthorized use"
+            ],
+            "upc": null,
+            "part_number": "RA1181",
+            "manufacturer_part_number": "RA1181",
+            "unspsc": "27112800",
+            "price": "Your Price:$489.47 / EA",
+            "availability": "Your Price:$489.47 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": "AMERICAN/DREMEL",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Bosch%20Tools.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BOSRA1181_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100300/RobertBosch_RA1181_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "BOSRA1181",
+                "Item Desc": "ROUTER TABLE-BENCHTOP ACCESSORY",
+                "MANUFACTURER LONG NAME": "Robert Bosch Tool Corporation",
+                "ADDITIONAL INFORMATION": "Current Rating 15 Amp; Overall Dimension 22.75 Inch Length x 27 Inch Width x 14.5 Inch Height; Depth 18 Inch; Maximum Fence Opening 3-5/8 Inch; Maximum Throat Opening 3-5/8 Inch; Used On 1613-Series/1619EVS Plunge Router Bosch, 1617-Series/MRF-Series Routers Bosch, Craftsman 1/2 Inch-Collet Router Craftsman; Includes (1) RA1181 Benchtop Router Table, (2) Adjustable Featherboard, (3) Mounting Plate Insert Ring, (1) Adjustable Clear Guard, (1) Starter Pin, (1) Starter Pin Guard, (2) Outfeed Fence Shim, (1) Hardware for Mounting Router",
+                "MANUFACTURER PART NUMBER": "RA1181",
+                "Product Group Id": "BOS00",
+                "Bin Code": "AE157",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {
+                "Individual Item Weight": "30.000 Pound"
+            },
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOSRA1181-Benchtop Router Table-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bos1006vsr-bosch/CLENC32194fa3eec45f6e1d8bbb1c30255284?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:15.128599",
+            "original_product_data": {
+                "title": "BOS1006VSR-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos1006vsr-bosch/CLENC32194fa3eec45f6e1d8bbb1c30255284?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOS1006VSR-BOSCH",
+            "description_short": "\"DRILL KEYLESS CHUCK 3/8'\"\"\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$98.98 / EA",
+            "availability": "Your Price:$98.98 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BOS1006VSR_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOS1006VSR",
+                "Item Desc": "\"DRILL KEYLESS CHUCK 3/8'\"\"\"",
+                "Product Group Id": "BOS00",
+                "Bin Code": "AAREC",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOS1006VSR-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bos11245evs-bosch/CLENC78edf9c2dfd75b5a7116c6d3122e9ec6?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:17.082670",
+            "original_product_data": {
+                "title": "BOS11245EVS-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos11245evs-bosch/CLENC78edf9c2dfd75b5a7116c6d3122e9ec6?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOS11245EVS-BOSCH",
+            "description_short": "\"HAMMER DRILL ROTARY BOSCH 2\"\"\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$1,700.33 / EA",
+            "availability": "Your Price:$1,700.33 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BOS11245EVS_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOS11245EVS",
+                "Item Desc": "\"HAMMER DRILL ROTARY BOSCH 2\"\"\"",
+                "Product Group Id": "BOS00",
+                "Country of Origin": "DE",
+                "Bin Code": "AAREC",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOS11245EVS-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bos3975-bosch/CLENC86dc4b7bbc9648c7?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:18.999566",
+            "original_product_data": {
+                "title": "BOS3975-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos3975-bosch/CLENC86dc4b7bbc9648c7?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOS3975-BOSCH",
+            "description_short": "ADS 625X DIAGNOSTIC SCAN TOOL",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$4,994.76 / EA",
+            "availability": "Your Price:$4,994.76 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOS3975",
+                "Item Desc": "ADS 625X DIAGNOSTIC SCAN TOOL",
+                "Product Group Id": "BOS00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOS3975-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bosclpk232-181-bosch/CLENC987aae23663968292271570cf68993e3?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:21.126385",
+            "original_product_data": {
+                "title": "BOSCLPK232-181-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosclpk232-181-bosch/CLENC987aae23663968292271570cf68993e3?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOSCLPK232-181-BOSCH",
+            "description_short": "DRILL DRV/IMP DRVR KIT 18 V",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$407.00 / EA",
+            "availability": "Your Price:$407.00 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOSCLPK232-181",
+                "Item Desc": "DRILL DRV/IMP DRVR KIT 18 V",
+                "Product Group Id": "BOS00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOSCLPK232-181-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bos1375a-bosch/CLENCb7aa95e8a0628988824ee6bcddacfcfc?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:23.040215",
+            "original_product_data": {
+                "title": "BOS1375A-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bos1375a-bosch/CLENCb7aa95e8a0628988824ee6bcddacfcfc?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOS1375A-BOSCH",
+            "description_short": "\"GRINDER ANGLE 4-1/2\"\" 6 AMP W/LOCK-ON\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$130.24 / EA",
+            "availability": "Your Price:$130.24 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOS1375A",
+                "Item Desc": "\"GRINDER ANGLE 4-1/2\"\" 6 AMP W/LOCK-ON\"",
+                "Product Group Id": "BOS00",
+                "Country of Origin": "CN",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOS1375A-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bosdas3000-1-bosch/CLENC75a077597cef274a204e201f73f17ec0?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:24.958833",
+            "original_product_data": {
+                "title": "BOSDAS3000-1-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosdas3000-1-bosch/CLENC75a077597cef274a204e201f73f17ec0?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOSDAS3000-1-BOSCH",
+            "description_short": "ADAS RECALIBRATION SYSTEM",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$39,171.89 / EA",
+            "availability": "Your Price:$39,171.89 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOSDAS3000-1",
+                "Item Desc": "ADAS RECALIBRATION SYSTEM",
+                "Product Group Id": "BOS00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOSDAS3000-1-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/boshd19-2-bosch/CLENC2c390abf66681dcbfa165223086ab169?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:26.900477",
+            "original_product_data": {
+                "title": "BOSHD19-2-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/boshd19-2-bosch/CLENC2c390abf66681dcbfa165223086ab169?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOSHD19-2-BOSCH",
+            "description_short": "\"HAMMER DRILL 1/2\"\" W/CASE\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$259.65 / EA",
+            "availability": "Your Price:$259.65 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BOSHD19-2_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOSHD19-2",
+                "Item Desc": "\"HAMMER DRILL 1/2\"\" W/CASE\"",
+                "Product Group Id": "BOS00",
+                "Bin Code": "AAREC",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOSHD19-2-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bosjs470e-bosch/CLENC9698eeb886a14ac695542a1b65d4e8a8?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:28.884515",
+            "original_product_data": {
+                "title": "BOSJS470E-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bosjs470e-bosch/CLENC9698eeb886a14ac695542a1b65d4e8a8?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOSJS470E-BOSCH",
+            "description_short": "JIGSAW 7.0 A TOP HANDLE",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$324.61 / EA",
+            "availability": "Your Price:$324.61 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/BOSJS470E_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOSJS470E",
+                "Item Desc": "JIGSAW 7.0 A TOP HANDLE",
+                "Product Group Id": "BOS00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOSJS470E-BOSCH"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/bost127d-bosch/CLENC7c489556c58ddef945c1f37117af1771?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE",
+            "scraped_timestamp": "2025-09-03T16:12:30.782180",
+            "original_product_data": {
+                "title": "BOST127D-BOSCH",
+                "url": "https://www.midstatetool.com/buy/product/bost127d-bosch/CLENC7c489556c58ddef945c1f37117af1771?ID=/BOSCH-Robert-Bosch-BOS/mfr-7FE"
+            },
+            "product_name": "BOST127D-BOSCH",
+            "description_short": "ALUMINUM JIGSAW BLADES 5PK 3/16 X 5/8",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$14.68 / PK",
+            "availability": "Your Price:$14.68 / PKAvailability:10 PK",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "BOST127D",
+                "Item Desc": "ALUMINUM JIGSAW BLADES 5PK 3/16 X 5/8",
+                "Product Group Id": "BOS00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "PK",
+                "Product Group Desc": "BOSCH"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersBOSCH (Robert Bosch) - BOSBOST127D-BOSCH"
+        }
+    ],
+    "failed_urls": []
+}

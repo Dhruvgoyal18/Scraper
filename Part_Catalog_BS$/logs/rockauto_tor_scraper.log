@@ -1,0 +1,11 @@
+2025-08-11 14:30:48,090 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-11 14:30:48,091 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-11 14:30:48,092 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-11 14:30:48,092 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-11 14:30:48,093 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-11 14:30:48,094 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-11 14:30:48,095 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-11 14:30:48,096 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-11 14:30:48,096 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-11 14:31:26,017 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-11 14:31:26,018 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...

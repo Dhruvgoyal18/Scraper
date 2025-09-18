@@ -1,0 +1,36 @@
+{
+    "brand_name": "CORD",
+    "brand_url": "https://www.rockauto.com/en/catalog/cord",
+    "years": [
+        {
+            "year": "1937",
+            "year_url": "https://www.rockauto.com/en/catalog/cord,1937",
+            "models": []
+        },
+        {
+            "year": "1936",
+            "year_url": "https://www.rockauto.com/en/catalog/cord,1936",
+            "models": []
+        },
+        {
+            "year": "1932",
+            "year_url": "https://www.rockauto.com/en/catalog/cord,1932",
+            "models": []
+        },
+        {
+            "year": "1931",
+            "year_url": "https://www.rockauto.com/en/catalog/cord,1931",
+            "models": []
+        },
+        {
+            "year": "1930",
+            "year_url": "https://www.rockauto.com/en/catalog/cord,1930",
+            "models": []
+        },
+        {
+            "year": "1929",
+            "year_url": "https://www.rockauto.com/en/catalog/cord,1929",
+            "models": []
+        }
+    ]
+}

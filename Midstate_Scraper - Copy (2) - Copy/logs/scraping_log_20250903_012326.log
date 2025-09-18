@@ -1,0 +1,5 @@
+2025-09-03 01:23:26,416 - INFO - Logging setup complete. Main log: logs/scraping_log_20250903_012326.log
+2025-09-03 01:23:26,417 - INFO - Error log: logs/errors_20250903_012326.log
+2025-09-03 01:23:26,418 - INFO - Loading product data...
+2025-09-03 01:23:26,507 - INFO - Loaded product data from product_data_part3.json
+2025-09-03 01:23:26,762 - INFO - Extracted 27936 URLs across 107 brands

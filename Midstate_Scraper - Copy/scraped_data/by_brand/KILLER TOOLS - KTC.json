@@ -1,0 +1,687 @@
+{
+    "brand_name": "KILLER TOOLS - KTC",
+    "brand_info": {
+        "name": "KILLER TOOLS - KTC",
+        "url": "https://www.midstatetool.com/catalog/shop/KILLER-TOOLS-KTC/mfr-79E?a=1",
+        "products": [
+            {
+                "title": "KTCART90-3M-Telescoping Tram Gauge-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart90-3m-telescoping-tram-gauge-killer-tools-equip/CLENC2f1b9ce94236af6be5afd3d992ffb294?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART12-14-Spring Chisel Assembly-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-14-spring-chisel-assembly-killer-tools-equip/CLENCe5b2306f2f9e571e1292d8a5be3880ad?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART12DX-Door Skin Tool-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12dx-door-skin-tool-killer-tools-equip/CLENCe5b2306f2f9e571e4cd9c0e48309632f?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART90X-Telescoping Tram Gauge-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart90x-telescoping-tram-gauge-killer-tools-equip/CLENC2f1b9ce94236af6bdc344c611daff58e?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART12-32-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-32-killer-tools-equip/CLENCe5b2306f2f9e571eaad1f3786dcb2584?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART12-48-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-48-killer-tools-equip/CLENCe5b2306f2f9e571ed512171b805d66db?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART13-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart13-killer-tools-equip/CLENC000da06866b55cdfe896f7cf2346aa56?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART20-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart20-killer-tools-equip/CLENCba6df88e26217607867d8b17a6a087e3?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART60-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart60-killer-tools-equip/CLENC3f09464cee046af2870791a15c568b32?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART12-12-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-12-killer-tools-equip/CLENCe5b2306f2f9e571e95705c972e313468?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART12-16-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-16-killer-tools-equip/CLENCe5b2306f2f9e571e7b659fef0e2f8483?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART12-30-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-30-killer-tools-equip/CLENCe5b2306f2f9e571ea47ba1cfb5e966a5?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART66S-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart66s-killer-tools-equip/CLENC9c080a96ec9ca6cdb4b18f23dde34f84?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART90MINI-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart90mini-killer-tools-equip/CLENC2f1b9ce94236af6b71a3a59d0f692f89?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART66-1G-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart66-1g-killer-tools-equip/CLENC9c080a96ec9ca6cde13d7b61180d4eab?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            {
+                "title": "KTCART66CF-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart66cf-killer-tools-equip/CLENC9c080a96ec9ca6cdda02b8a81d092a91?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-02T07:21:46.586915",
+    "total_products": 16,
+    "successful_scrapes": 16,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart90-3m-telescoping-tram-gauge-killer-tools-equip/CLENC2f1b9ce94236af6be5afd3d992ffb294?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:21:47.048822",
+            "original_product_data": {
+                "title": "KTCART90-3M-Telescoping Tram Gauge-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart90-3m-telescoping-tram-gauge-killer-tools-equip/CLENC2f1b9ce94236af6be5afd3d992ffb294?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART90-3M-Telescoping Tram Gauge-KILLER TOOLS & EQUIP",
+            "description_short": "TELESCOPING MEASURING TRAM 3 METER",
+            "description_list": [
+                "Telescoping Tram Gauge",
+                "Type Telescoping Tram Gauge",
+                "Material Anodized Aluminum",
+                "Size 28 Inch to 10 Foot",
+                "Includes (2) 5 Inch Pointer, (2) 10 Inch Pointer, (2) Nylon Storage Bag"
+            ],
+            "upc": null,
+            "part_number": "ART903M",
+            "manufacturer_part_number": "ART903M",
+            "unspsc": "27111800",
+            "price": "Your Price:$381.84 / EA",
+            "availability": "Your Price:$381.84 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Killer%20Tools.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART90-3M",
+                "Item Desc": "TELESCOPING MEASURING TRAM 3 METER",
+                "MANUFACTURER LONG NAME": "Killer Tools",
+                "ADDITIONAL INFORMATION": "Material Anodized Aluminum; Size 28 Inch to 10 Foot; Includes (2) 5 Inch Pointer, (2) 10 Inch Pointer, (2) Nylon Storage Bag",
+                "MANUFACTURER PART NUMBER": "ART903M",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR02",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART90-3M-Telescoping Tram Gauge-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart12-14-spring-chisel-assembly-killer-tools-equip/CLENCe5b2306f2f9e571e1292d8a5be3880ad?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:21:48.971206",
+            "original_product_data": {
+                "title": "KTCART12-14-Spring Chisel Assembly-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-14-spring-chisel-assembly-killer-tools-equip/CLENCe5b2306f2f9e571e1292d8a5be3880ad?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART12-14-Spring Chisel Assembly-KILLER TOOLS & EQUIP",
+            "description_short": "CHISEL & SPRING ASSEMBLY",
+            "description_list": [
+                "Spring Chisel Assembly",
+                "Item Spring Chisel Assembly",
+                "Includes Spring Attached",
+                "Used On ART12 Pneumatic Door Skin Tool"
+            ],
+            "upc": null,
+            "part_number": "ART12-14",
+            "manufacturer_part_number": "ART12-14",
+            "unspsc": "27131500",
+            "price": "Your Price:$48.20 / EA",
+            "availability": "Your Price:$48.20 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Killer%20Tools.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART12-14",
+                "Item Desc": "CHISEL & SPRING ASSEMBLY",
+                "MANUFACTURER LONG NAME": "Killer Tools",
+                "ADDITIONAL INFORMATION": "Includes Spring Attached; Used On ART12 Pneumatic Door Skin Tool",
+                "MANUFACTURER PART NUMBER": "ART12-14",
+                "Product Group Id": "KTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "82022000",
+                "Bin Code": "CR06",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART12-14-Spring Chisel Assembly-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart12dx-door-skin-tool-killer-tools-equip/CLENCe5b2306f2f9e571e4cd9c0e48309632f?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:21:50.904611",
+            "original_product_data": {
+                "title": "KTCART12DX-Door Skin Tool-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12dx-door-skin-tool-killer-tools-equip/CLENCe5b2306f2f9e571e4cd9c0e48309632f?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART12DX-Door Skin Tool-KILLER TOOLS & EQUIP",
+            "description_short": "Pneu Door Skin Tool Deluxe Kit",
+            "description_list": [
+                "Door Skin Tool",
+                "Type Pneumatic",
+                "Material Stainless Steel"
+            ],
+            "upc": null,
+            "part_number": "ART12DX",
+            "manufacturer_part_number": "ART12DX",
+            "unspsc": "27131500",
+            "price": "Your Price:$567.37 / KIT",
+            "availability": "Your Price:$567.37 / KITAvailability:Temporarily Out of Stock",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Killer%20Tools.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/KTCART12DX_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100300/KillerTools_ART12DX_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "KTCART12DX",
+                "Item Desc": "Pneu Door Skin Tool Deluxe Kit",
+                "MANUFACTURER LONG NAME": "Killer Tools",
+                "MANUFACTURER PART NUMBER": "ART12DX",
+                "Product Group Id": "KTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "82022000",
+                "Bin Code": "CR05",
+                "Default Selling Unit": "KIT",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [
+                {
+                    "title": "Video URL",
+                    "url": "https://youtu.be/0pQd2L-n8Ro"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART12DX-Door Skin Tool-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart90x-telescoping-tram-gauge-killer-tools-equip/CLENC2f1b9ce94236af6bdc344c611daff58e?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:21:52.829780",
+            "original_product_data": {
+                "title": "KTCART90X-Telescoping Tram Gauge-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart90x-telescoping-tram-gauge-killer-tools-equip/CLENC2f1b9ce94236af6bdc344c611daff58e?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART90X-Telescoping Tram Gauge-KILLER TOOLS & EQUIP",
+            "description_short": "TELESCOPING MINI TRAM SAE & MET READ OUT",
+            "description_list": [
+                "Telescoping Tram Gauge",
+                "Item Telescoping Tram Gauge",
+                "Type Analog, Micro",
+                "Accuracy 2 Millimeter",
+                "Measuring Size 19 to 65 Inch",
+                "Read Measurement SAE and METRIC",
+                "Includes 2 Pair Pointer (5 Inch and 12 Inch) and 2 Nylon Storage Bag"
+            ],
+            "upc": null,
+            "part_number": "ART90X",
+            "manufacturer_part_number": "ART90X",
+            "unspsc": "27111800",
+            "price": "Your Price:$364.75 / EA",
+            "availability": "Your Price:$364.75 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Killer%20Tools.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART90X",
+                "Item Desc": "TELESCOPING MINI TRAM SAE & MET READ OUT",
+                "MANUFACTURER LONG NAME": "Killer Tools",
+                "ADDITIONAL INFORMATION": "Accuracy 2 Millimeter; Measuring Size 19 to 65 Inch; Read Measurement SAE and METRIC; Includes 2 Pair Pointer (5 Inch and 12 Inch) and 2 Nylon Storage Bag",
+                "MANUFACTURER PART NUMBER": "ART90X",
+                "Product Group Id": "KTC00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [
+                {
+                    "title": "Catalog  Pages(s)",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100362/KillerTools_00001_3_CAT.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART90X-Telescoping Tram Gauge-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart12-32-killer-tools-equip/CLENCe5b2306f2f9e571eaad1f3786dcb2584?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:21:54.766199",
+            "original_product_data": {
+                "title": "KTCART12-32-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-32-killer-tools-equip/CLENCe5b2306f2f9e571eaad1f3786dcb2584?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART12-32-KILLER TOOLS & EQUIP",
+            "description_short": "\"RETAINER SPRING, NUT & BOLT ASSY\"",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$14.65 / EA",
+            "availability": "Your Price:$14.65 / EAAvailability:4 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART12-32",
+                "Item Desc": "\"RETAINER SPRING, NUT & BOLT ASSY\"",
+                "Product Group Id": "KTC00",
+                "Country of Origin": "TW",
+                "Harmonization Code": "82022000",
+                "Bin Code": "CR06",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART12-32-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart12-48-killer-tools-equip/CLENCe5b2306f2f9e571ed512171b805d66db?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:21:56.733457",
+            "original_product_data": {
+                "title": "KTCART12-48-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-48-killer-tools-equip/CLENCe5b2306f2f9e571ed512171b805d66db?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART12-48-KILLER TOOLS & EQUIP",
+            "description_short": "RUBBER SHIM",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$12.21 / EA",
+            "availability": "Your Price:$12.21 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART12-48",
+                "Item Desc": "RUBBER SHIM",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR06",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART12-48-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart13-killer-tools-equip/CLENC000da06866b55cdfe896f7cf2346aa56?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:21:58.696815",
+            "original_product_data": {
+                "title": "KTCART13-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart13-killer-tools-equip/CLENC000da06866b55cdfe896f7cf2346aa56?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART13-KILLER TOOLS & EQUIP",
+            "description_short": "WINDOW REGULATOR ACTIVATOR",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$195.18 / EA",
+            "availability": "Your Price:$195.18 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/KTCART13_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART13",
+                "Item Desc": "WINDOW REGULATOR ACTIVATOR",
+                "Product Group Id": "KTC00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "N/A",
+                "Bin Code": "CR04",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART13-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart20-killer-tools-equip/CLENCba6df88e26217607867d8b17a6a087e3?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:00.673849",
+            "original_product_data": {
+                "title": "KTCART20-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart20-killer-tools-equip/CLENCba6df88e26217607867d8b17a6a087e3?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART20-KILLER TOOLS & EQUIP",
+            "description_short": "DOOR SPRING COMPRESSION TOOL",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$120.77 / EA",
+            "availability": "Your Price:$120.77 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/KTCART20_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART20",
+                "Item Desc": "DOOR SPRING COMPRESSION TOOL",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR04",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART20-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart60-killer-tools-equip/CLENC3f09464cee046af2870791a15c568b32?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:02.635667",
+            "original_product_data": {
+                "title": "KTCART60-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart60-killer-tools-equip/CLENC3f09464cee046af2870791a15c568b32?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART60-KILLER TOOLS & EQUIP",
+            "description_short": "MINI SKINNER FOR DOOR SKINS",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$96.38 / EA",
+            "availability": "Your Price:$96.38 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART60",
+                "Item Desc": "MINI SKINNER FOR DOOR SKINS",
+                "Product Group Id": "KTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "82022000",
+                "Bin Code": "CR03",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART60-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart12-12-killer-tools-equip/CLENCe5b2306f2f9e571e95705c972e313468?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:04.598960",
+            "original_product_data": {
+                "title": "KTCART12-12-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-12-killer-tools-equip/CLENCe5b2306f2f9e571e95705c972e313468?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART12-12-KILLER TOOLS & EQUIP",
+            "description_short": "NUT & BOLT FOR PST 200",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$8.14 / EA",
+            "availability": "Your Price:$8.14 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/KTCART12-12_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART12-12",
+                "Item Desc": "NUT & BOLT FOR PST 200",
+                "Product Group Id": "KTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "82022000",
+                "Bin Code": "CR06",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART12-12-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart12-16-killer-tools-equip/CLENCe5b2306f2f9e571e7b659fef0e2f8483?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:06.536762",
+            "original_product_data": {
+                "title": "KTCART12-16-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-16-killer-tools-equip/CLENCe5b2306f2f9e571e7b659fef0e2f8483?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART12-16-KILLER TOOLS & EQUIP",
+            "description_short": "RUBBER DOLLY BUMPER",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$14.65 / EA",
+            "availability": "Your Price:$14.65 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART12-16",
+                "Item Desc": "RUBBER DOLLY BUMPER",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR06",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART12-16-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart12-30-killer-tools-equip/CLENCe5b2306f2f9e571ea47ba1cfb5e966a5?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:08.486060",
+            "original_product_data": {
+                "title": "KTCART12-30-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart12-30-killer-tools-equip/CLENCe5b2306f2f9e571ea47ba1cfb5e966a5?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART12-30-KILLER TOOLS & EQUIP",
+            "description_short": "DOLLY SHAFT ASSEMBLY",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$44.64 / EA",
+            "availability": "Your Price:$44.64 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART12-30",
+                "Item Desc": "DOLLY SHAFT ASSEMBLY",
+                "Product Group Id": "KTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "82022000",
+                "Bin Code": "CR06",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART12-30-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart66s-killer-tools-equip/CLENC9c080a96ec9ca6cdb4b18f23dde34f84?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:10.420696",
+            "original_product_data": {
+                "title": "KTCART66S-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart66s-killer-tools-equip/CLENC9c080a96ec9ca6cdb4b18f23dde34f84?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART66S-KILLER TOOLS & EQUIP",
+            "description_short": "MISTER/FOGGER INDUSTRIAL",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$512.63 / EA",
+            "availability": "Your Price:$512.63 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART66S",
+                "Item Desc": "MISTER/FOGGER INDUSTRIAL",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR03",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART66S-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart90mini-killer-tools-equip/CLENC2f1b9ce94236af6b71a3a59d0f692f89?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:12.392569",
+            "original_product_data": {
+                "title": "KTCART90MINI-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart90mini-killer-tools-equip/CLENC2f1b9ce94236af6b71a3a59d0f692f89?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART90MINI-KILLER TOOLS & EQUIP",
+            "description_short": "MINI SQUARING TRAM GAUGE",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$206.15 / EA",
+            "availability": "Your Price:$206.15 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/KTCART90MINI_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART90MINI",
+                "Item Desc": "MINI SQUARING TRAM GAUGE",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR04",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART90MINI-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart66-1g-killer-tools-equip/CLENC9c080a96ec9ca6cde13d7b61180d4eab?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:14.375620",
+            "original_product_data": {
+                "title": "KTCART66-1G-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart66-1g-killer-tools-equip/CLENC9c080a96ec9ca6cde13d7b61180d4eab?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART66-1G-KILLER TOOLS & EQUIP",
+            "description_short": "BIOESQUE BOTANICAL DISINFECTANT SOLUTIO",
+            "description_list": [
+                "Bioesque Botanical  Disinfectant Solution, 1 Gallon",
+                "All Natural Lemongass/Grapefruit Scent"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$79.05 / EA",
+            "availability": "Your Price:$79.05 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/KTCART66-1G_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART66-1G",
+                "Item Desc": "BIOESQUE BOTANICAL DISINFECTANT SOLUTIO",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR01",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART66-1G-KILLER TOOLS & EQUIP"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ktcart66cf-killer-tools-equip/CLENC9c080a96ec9ca6cdda02b8a81d092a91?ID=/KILLER-TOOLS-KTC/mfr-79E",
+            "scraped_timestamp": "2025-09-02T07:22:16.348473",
+            "original_product_data": {
+                "title": "KTCART66CF-KILLER TOOLS & EQUIP",
+                "url": "https://www.midstatetool.com/buy/product/ktcart66cf-killer-tools-equip/CLENC9c080a96ec9ca6cdda02b8a81d092a91?ID=/KILLER-TOOLS-KTC/mfr-79E"
+            },
+            "product_name": "KTCART66CF-KILLER TOOLS & EQUIP",
+            "description_short": "MISTER/FOGGER INDUSTRIAL CORDLESS",
+            "description_list": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$654.00 / EA",
+            "availability": "Your Price:$654.00 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/KTCART66CF_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "KTCART66CF",
+                "Item Desc": "MISTER/FOGGER INDUSTRIAL CORDLESS",
+                "Product Group Id": "KTC00",
+                "Bin Code": "CR03",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "KILLER TOOLS & EQUIP"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersKILLER TOOLS - KTCKTCART66CF-KILLER TOOLS & EQUIP"
+        }
+    ],
+    "failed_urls": []
+}

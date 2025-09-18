@@ -1,0 +1,3 @@
+2025-08-11 13:11:46,674 - INFO - Starting RockAuto catalog scraper with year-level progress tracking
+2025-08-11 13:11:46,675 - INFO - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-11 13:12:00,088 - INFO - Scraping interrupted by user

@@ -1,0 +1,26 @@
+{
+    "brand_name": "ASUNA",
+    "brand_url": "https://www.rockauto.com/en/catalog/asuna",
+    "years": [
+        {
+            "year": "1995",
+            "year_url": "https://www.rockauto.com/en/catalog/asuna,1995",
+            "models": []
+        },
+        {
+            "year": "1994",
+            "year_url": "https://www.rockauto.com/en/catalog/asuna,1994",
+            "models": []
+        },
+        {
+            "year": "1993",
+            "year_url": "https://www.rockauto.com/en/catalog/asuna,1993",
+            "models": []
+        },
+        {
+            "year": "1992",
+            "year_url": "https://www.rockauto.com/en/catalog/asuna,1992",
+            "models": []
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "brand_name": "WINDSOR",
+    "brand_url": "https://www.rockauto.com/en/catalog/windsor",
+    "years": [
+        {
+            "year": "1930",
+            "year_url": "https://www.rockauto.com/en/catalog/windsor,1930",
+            "models": []
+        },
+        {
+            "year": "1929",
+            "year_url": "https://www.rockauto.com/en/catalog/windsor,1929",
+            "models": []
+        }
+    ]
+}

@@ -1,0 +1,279 @@
+{
+    "scraping_session": {
+        "start_time": "2025-09-03T01:28:54.915593",
+        "end_time": "2025-09-03T05:45:58.595766",
+        "total_brands": 38,
+        "total_products": 7639,
+        "successful_brands": 38,
+        "total_successful_products": 7607,
+        "total_failed_products": 32
+    },
+    "brand_summaries": [
+        {
+            "brand_name": "PRO FORM PRODUCTS (3B, RUSFRE) - BB",
+            "total_products": 56,
+            "successful_scrapes": 56,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "TRACER _ TRACERLINE _ LEAK-FINDER - DL",
+            "total_products": 151,
+            "successful_scrapes": 150,
+            "failed_scrapes": 1,
+            "success_rate": 99.33774834437085
+        },
+        {
+            "brand_name": "TRAXION - TX",
+            "total_products": 20,
+            "successful_scrapes": 20,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "TUB O' TOWELS _ FEDPRO - FPR",
+            "total_products": 26,
+            "successful_scrapes": 26,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "TUXEDO DISTRIBUTORS - XTP",
+            "total_products": 14,
+            "successful_scrapes": 14,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "ULLMAN DEVICES - ULL",
+            "total_products": 6,
+            "successful_scrapes": 6,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "U-MARK - UM",
+            "total_products": 32,
+            "successful_scrapes": 32,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "UNI-RAM CORP - UN",
+            "total_products": 178,
+            "successful_scrapes": 176,
+            "failed_scrapes": 2,
+            "success_rate": 98.87640449438202
+        },
+        {
+            "brand_name": "U-POL US INC. - UP",
+            "total_products": 81,
+            "successful_scrapes": 81,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "URETHANE SUPPLY (POLYVANCE) - UR",
+            "total_products": 124,
+            "successful_scrapes": 124,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "US CHEMICALS & PLASTICS - US",
+            "total_products": 106,
+            "successful_scrapes": 106,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "UVEX (HONEYWELL) - UVX",
+            "total_products": 41,
+            "successful_scrapes": 39,
+            "failed_scrapes": 2,
+            "success_rate": 95.1219512195122
+        },
+        {
+            "brand_name": "U-VIEW (CPS PRODUCTS) - UV",
+            "total_products": 103,
+            "successful_scrapes": 100,
+            "failed_scrapes": 3,
+            "success_rate": 97.0873786407767
+        },
+        {
+            "brand_name": "V8 TOOLS - V8T",
+            "total_products": 284,
+            "successful_scrapes": 283,
+            "failed_scrapes": 1,
+            "success_rate": 99.64788732394366
+        },
+        {
+            "brand_name": "VACULA AUTOMOTIVE (CEJN) - VP",
+            "total_products": 143,
+            "successful_scrapes": 142,
+            "failed_scrapes": 1,
+            "success_rate": 99.3006993006993
+        },
+        {
+            "brand_name": "VANAIR _ GOODALL - GO VN",
+            "total_products": 152,
+            "successful_scrapes": 152,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "VESSEL- VES",
+            "total_products": 84,
+            "successful_scrapes": 84,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "VICTOR _ ESAB WELDING & CUTTING - VQ (CLEARANCE)",
+            "total_products": 157,
+            "successful_scrapes": 156,
+            "failed_scrapes": 1,
+            "success_rate": 99.36305732484077
+        },
+        {
+            "brand_name": "VIKING (S&H INDUSTRIES) - VK",
+            "total_products": 156,
+            "successful_scrapes": 155,
+            "failed_scrapes": 1,
+            "success_rate": 99.35897435897436
+        },
+        {
+            "brand_name": "VILEDON FILTER (FREUDENBERG)- VF",
+            "total_products": 41,
+            "successful_scrapes": 41,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "VIM _ DURSTON MFG - VI",
+            "total_products": 454,
+            "successful_scrapes": 452,
+            "failed_scrapes": 2,
+            "success_rate": 99.55947136563876
+        },
+        {
+            "brand_name": "VISE-GRIP (IRWIN TOOLS) - PE",
+            "total_products": 88,
+            "successful_scrapes": 88,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "W&E FASTENERS AND CLIPS - WE (NOW UNDER AU-VE-CO - AV)",
+            "total_products": 1567,
+            "successful_scrapes": 1561,
+            "failed_scrapes": 6,
+            "success_rate": 99.617102744097
+        },
+        {
+            "brand_name": "WALL LENK - WLK",
+            "total_products": 36,
+            "successful_scrapes": 35,
+            "failed_scrapes": 1,
+            "success_rate": 97.22222222222221
+        },
+        {
+            "brand_name": "WHEELER (AMERICAN OUTDOOR BRANDS) - AOB",
+            "total_products": 3,
+            "successful_scrapes": 3,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WELLER (APEX TOOL GROUP) - WEL",
+            "total_products": 40,
+            "successful_scrapes": 40,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WHEEL-A-MATIC - WM",
+            "total_products": 13,
+            "successful_scrapes": 13,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WERA - WER (CLEARANCE)",
+            "total_products": 11,
+            "successful_scrapes": 11,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WHITESIDE MFG - WH",
+            "total_products": 25,
+            "successful_scrapes": 25,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WILMAR (PERFORMANCE TOOL) - PT WLM",
+            "total_products": 279,
+            "successful_scrapes": 274,
+            "failed_scrapes": 5,
+            "success_rate": 98.2078853046595
+        },
+        {
+            "brand_name": "WILTON (JPW INDUSTRIES) - WC",
+            "total_products": 2130,
+            "successful_scrapes": 2127,
+            "failed_scrapes": 3,
+            "success_rate": 99.85915492957747
+        },
+        {
+            "brand_name": "WINDCHILLZ _ NOW SWAMP COOLER (MERCHANDISE UNLIMITED) - WND",
+            "total_products": 4,
+            "successful_scrapes": 4,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WISS (APEX TOOL GROUP) - WIS",
+            "total_products": 16,
+            "successful_scrapes": 16,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WIVCO - WI",
+            "total_products": 50,
+            "successful_scrapes": 50,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "WRIGHT TOOL - WR",
+            "total_products": 673,
+            "successful_scrapes": 671,
+            "failed_scrapes": 2,
+            "success_rate": 99.70282317979198
+        },
+        {
+            "brand_name": "XCELITE (APEX TOOL GROUP) - XCL",
+            "total_products": 20,
+            "successful_scrapes": 19,
+            "failed_scrapes": 1,
+            "success_rate": 95.0
+        },
+        {
+            "brand_name": "ZEELINE BY MILTON (FORMERLY NATIONAL-SPENSER) - NS",
+            "total_products": 183,
+            "successful_scrapes": 183,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        },
+        {
+            "brand_name": "ZENDEX _ UNITEC _ GOJAK - UT",
+            "total_products": 92,
+            "successful_scrapes": 92,
+            "failed_scrapes": 0,
+            "success_rate": 100.0
+        }
+    ]
+}

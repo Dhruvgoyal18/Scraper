@@ -1,0 +1,449 @@
+2025-07-29 14:30:07,276 - RockAutoScraper - INFO - _setup_logging:74 - ============================================================
+2025-07-29 14:30:07,277 - RockAutoScraper - INFO - _setup_logging:75 - RockAutoScraper initialized
+2025-07-29 14:30:07,277 - RockAutoScraper - INFO - _setup_logging:76 - Log file: logs/rockauto_scraper_20250729_143007.log
+2025-07-29 14:30:07,278 - RockAutoScraper - INFO - _setup_logging:77 - Base URL: https://www.rockauto.com
+2025-07-29 14:30:07,279 - RockAutoScraper - INFO - _setup_logging:78 - Request delay: 1s
+2025-07-29 14:30:07,280 - RockAutoScraper - INFO - _setup_logging:79 - ============================================================
+2025-07-29 14:30:07,459 - RockAutoScraper - INFO - main:640 - Loaded 24363 URLs from rockauto_categories_final.json
+2025-07-29 14:30:07,642 - RockAutoScraper - INFO - main:654 - Current Progress - Status: in_progress, Processed: 2690/24363 URLs
+2025-07-29 14:30:07,643 - RockAutoScraper - INFO - main:657 - Completion: 11.0%
+2025-07-29 14:30:07,643 - RockAutoScraper - INFO - scrape_multiple_urls:478 - Starting batch scrape of 24363 URLs
+2025-07-29 14:30:07,729 - RockAutoScraper - INFO - load_existing_results:462 - Loaded existing results from rockauto_products.json
+2025-07-29 14:30:07,730 - RockAutoScraper - INFO - scrape_multiple_urls:500 - Resuming from index 2690 (already scraped 2690 URLs)
+2025-07-29 14:30:07,731 - RockAutoScraper - INFO - scrape_multiple_urls:511 - Processing 21673 remaining URLs
+2025-07-29 14:30:07,732 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2691/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421744&cc=0&pt=1000594
+2025-07-29 14:30:07,732 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421744&cc=0&pt=1000594
+2025-07-29 14:30:09,391 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5148'}
+2025-07-29 14:30:09,392 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:30:09,393 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:30:09,393 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:09,394 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:09,395 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 7 OEM numbers
+2025-07-29 14:30:09,395 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:30:09,397 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:30:09,397 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421744&cc=0&pt=1000594 (took 1.66s)
+2025-07-29 14:30:10,399 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2692/24363: https://www.rockauto.com/en/moreinfo.php?pk=295771&cc=0&pt=1000594
+2025-07-29 14:30:10,400 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=295771&cc=0&pt=1000594
+2025-07-29 14:30:10,786 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '69100'}
+2025-07-29 14:30:10,787 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 100"...
+2025-07-29 14:30:10,787 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 683 characters
+2025-07-29 14:30:10,788 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:10,788 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:10,790 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 14:30:10,790 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:10,791 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:10,791 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=295771&cc=0&pt=1000594 (took 0.39s)
+2025-07-29 14:30:11,792 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2693/24363: https://www.rockauto.com/en/moreinfo.php?pk=612551&cc=0&pt=1000594
+2025-07-29 14:30:11,794 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612551&cc=0&pt=1000594
+2025-07-29 14:30:12,979 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6492BR'}
+2025-07-29 14:30:12,979 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 109 5/8"...
+2025-07-29 14:30:12,980 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:30:12,980 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:12,981 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:12,982 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:12,982 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:12,983 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 12 specifications
+2025-07-29 14:30:12,983 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612551&cc=0&pt=1000594 (took 1.19s)
+2025-07-29 14:30:13,985 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2694/24363: https://www.rockauto.com/en/moreinfo.php?pk=101073&cc=0&pt=1000594
+2025-07-29 14:30:13,986 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101073&cc=0&pt=1000594
+2025-07-29 14:30:14,531 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '3999'}
+2025-07-29 14:30:14,531 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 100"...
+2025-07-29 14:30:14,532 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 667 characters
+2025-07-29 14:30:14,532 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:14,533 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:14,534 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:14,535 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:30:14,537 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:14,537 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101073&cc=0&pt=1000594 (took 0.54s)
+2025-07-29 14:30:15,538 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2695/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421750&cc=0&pt=1000594
+2025-07-29 14:30:15,540 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421750&cc=0&pt=1000594
+2025-07-29 14:30:16,104 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5163'}
+2025-07-29 14:30:16,104 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:30:16,105 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:30:16,105 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:16,105 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:16,106 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:30:16,106 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:30:16,115 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:30:16,115 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421750&cc=0&pt=1000594 (took 0.56s)
+2025-07-29 14:30:17,116 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2696/24363: https://www.rockauto.com/en/moreinfo.php?pk=5419116&cc=0&pt=1000779
+2025-07-29 14:30:17,119 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5419116&cc=0&pt=1000779
+2025-07-29 14:30:17,672 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': '9X532'}
+2025-07-29 14:30:17,673 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FHP Utility V-Belt...
+2025-07-29 14:30:17,673 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 564 characters
+2025-07-29 14:30:17,674 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:17,674 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:17,675 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:30:17,676 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:30:17,677 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 11 specifications
+2025-07-29 14:30:17,678 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5419116&cc=0&pt=1000779 (took 0.55s)
+2025-07-29 14:30:18,679 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2697/24363: https://www.rockauto.com/en/moreinfo.php?pk=612505&cc=0&pt=1000779
+2025-07-29 14:30:18,680 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612505&cc=0&pt=1000779
+2025-07-29 14:30:20,039 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6446BR'}
+2025-07-29 14:30:20,040 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: B 11/16" x 52 1/2"...
+2025-07-29 14:30:20,040 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:30:20,041 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:20,042 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:20,043 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:30:20,043 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:20,045 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 12 specifications
+2025-07-29 14:30:20,045 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612505&cc=0&pt=1000779 (took 1.36s)
+2025-07-29 14:30:21,046 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2698/24363: https://www.rockauto.com/en/moreinfo.php?pk=612478&cc=0&pt=1000784
+2025-07-29 14:30:21,047 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612478&cc=0&pt=1000784
+2025-07-29 14:30:21,589 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6419BR'}
+2025-07-29 14:30:21,590 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 55 1/8"...
+2025-07-29 14:30:21,590 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:30:21,591 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:21,591 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:21,592 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:21,593 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:21,594 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 12 specifications
+2025-07-29 14:30:21,594 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612478&cc=0&pt=1000784 (took 0.54s)
+2025-07-29 14:30:22,605 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2699/24363: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1000861
+2025-07-29 14:30:22,608 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1000861
+2025-07-29 14:30:23,141 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6013'}
+2025-07-29 14:30:23,141 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 29/32" x 36 3/4"...
+2025-07-29 14:30:23,142 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 14:30:23,143 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:23,143 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:23,145 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:30:23,145 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:30:23,148 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 14:30:23,149 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1000861 (took 0.53s)
+2025-07-29 14:30:24,150 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2700/24363: https://www.rockauto.com/en/moreinfo.php?pk=101334&cc=0&pt=1001510
+2025-07-29 14:30:24,155 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101334&cc=0&pt=1001510
+2025-07-29 14:30:24,662 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6384'}
+2025-07-29 14:30:24,663 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 1" x 48 1/4" (153 Teeth)...
+2025-07-29 14:30:24,664 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 14:30:24,665 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:24,666 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:24,667 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:24,668 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:30:24,670 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:24,670 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101334&cc=0&pt=1001510 (took 0.51s)
+2025-07-29 14:30:24,671 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 2700 URLs...
+2025-07-29 14:30:24,673 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_143024
+2025-07-29 14:30:25,060 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 14:30:25,061 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 2700/24363 URLs (Success: 2603, Failed: 97)
+2025-07-29 14:30:26,062 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2701/24363: https://www.rockauto.com/en/moreinfo.php?pk=101335&cc=0&pt=1001510
+2025-07-29 14:30:26,063 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101335&cc=0&pt=1001510
+2025-07-29 14:30:26,832 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6385'}
+2025-07-29 14:30:26,833 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: SportLine; 1" x 44 1/8" (140 Teeth)...
+2025-07-29 14:30:26,837 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 488 characters
+2025-07-29 14:30:26,837 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:26,838 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:26,840 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:26,841 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:30:26,843 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:26,843 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101335&cc=0&pt=1001510 (took 0.77s)
+2025-07-29 14:30:27,844 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2702/24363: https://www.rockauto.com/en/moreinfo.php?pk=612499&cc=0&pt=1000777
+2025-07-29 14:30:27,845 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612499&cc=0&pt=1000777
+2025-07-29 14:30:28,378 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6440BR'}
+2025-07-29 14:30:28,379 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: A 1 1/4" x 52 1/4" (2 Strands)...
+2025-07-29 14:30:28,380 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:30:28,380 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:28,381 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:28,382 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 14:30:28,383 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:30:28,385 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 15 specifications
+2025-07-29 14:30:28,385 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612499&cc=0&pt=1000777 (took 0.53s)
+2025-07-29 14:30:29,386 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2703/24363: https://www.rockauto.com/en/moreinfo.php?pk=612501&cc=0&pt=1000777
+2025-07-29 14:30:29,388 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612501&cc=0&pt=1000777
+2025-07-29 14:30:29,913 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6442BR'}
+2025-07-29 14:30:29,914 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: A 1 1/4" x 50" (2 Strands)...
+2025-07-29 14:30:29,915 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:30:29,916 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:29,916 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:29,918 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:29,918 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:30:29,920 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 15 specifications
+2025-07-29 14:30:29,920 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612501&cc=0&pt=1000777 (took 0.53s)
+2025-07-29 14:30:30,922 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2704/24363: https://www.rockauto.com/en/moreinfo.php?pk=612495&cc=0&pt=1000777
+2025-07-29 14:30:30,924 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612495&cc=0&pt=1000777
+2025-07-29 14:30:31,484 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6436BR'}
+2025-07-29 14:30:31,485 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: AP 1 1/4" x 56 1/2" (2 Strands)...
+2025-07-29 14:30:31,485 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:30:31,486 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:31,487 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:31,488 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:31,489 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:30:31,491 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 17 specifications
+2025-07-29 14:30:31,491 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612495&cc=0&pt=1000777 (took 0.56s)
+2025-07-29 14:30:32,492 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2705/24363: https://www.rockauto.com/en/moreinfo.php?pk=612597&cc=0&pt=1000777
+2025-07-29 14:30:32,493 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612597&cc=0&pt=1000777
+2025-07-29 14:30:32,999 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6539BR'}
+2025-07-29 14:30:33,000 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: AP 1 1/4" x 43 1/8" (2 Strands)...
+2025-07-29 14:30:33,001 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:30:33,001 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:33,002 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:33,004 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:33,005 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:33,007 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 17 specifications
+2025-07-29 14:30:33,007 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612597&cc=0&pt=1000777 (took 0.51s)
+2025-07-29 14:30:34,008 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2706/24363: https://www.rockauto.com/en/moreinfo.php?pk=101201&cc=0&pt=1000777
+2025-07-29 14:30:34,009 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101201&cc=0&pt=1000777
+2025-07-29 14:30:34,519 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '5718'}
+2025-07-29 14:30:34,520 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: HA 1 1/4" x 44 5/8" (2 Strands)...
+2025-07-29 14:30:34,521 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 363 characters
+2025-07-29 14:30:34,521 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:34,522 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:34,523 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:34,524 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:34,526 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:34,526 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101201&cc=0&pt=1000777 (took 0.51s)
+2025-07-29 14:30:35,528 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2707/24363: https://www.rockauto.com/en/moreinfo.php?pk=16437869&cc=0&pt=56791
+2025-07-29 14:30:35,529 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=16437869&cc=0&pt=56791
+2025-07-29 14:30:36,019 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '91051'}
+2025-07-29 14:30:36,019 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Accessory Drive Hardware Kit...
+2025-07-29 14:30:36,020 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 1278 characters
+2025-07-29 14:30:36,020 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:36,021 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:36,022 - RockAutoScraper - DEBUG - extract_oem_numbers:243 - No OEM numbers section found
+2025-07-29 14:30:36,022 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:36,023 - RockAutoScraper - DEBUG - extract_product_specifications:344 - No specifications table found
+2025-07-29 14:30:36,023 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=16437869&cc=0&pt=56791 (took 0.49s)
+2025-07-29 14:30:37,025 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2708/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545476&cc=0&pt=11659
+2025-07-29 14:30:37,026 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545476&cc=0&pt=11659
+2025-07-29 14:30:37,591 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38524'}
+2025-07-29 14:30:37,592 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (75 mm x 30 mm x 40 mm); FleetRunner...
+2025-07-29 14:30:37,593 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:37,593 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:37,594 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:37,595 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:37,596 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:37,598 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:37,598 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545476&cc=0&pt=11659 (took 0.56s)
+2025-07-29 14:30:38,599 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2709/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545473&cc=0&pt=11659
+2025-07-29 14:30:38,600 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545473&cc=0&pt=11659
+2025-07-29 14:30:39,160 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38523'}
+2025-07-29 14:30:39,160 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:30:39,161 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:39,162 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:39,163 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:39,164 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 14:30:39,165 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:39,167 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:39,167 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545473&cc=0&pt=11659 (took 0.56s)
+2025-07-29 14:30:40,173 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2710/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545536&cc=0&pt=11659
+2025-07-29 14:30:40,176 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545536&cc=0&pt=11659
+2025-07-29 14:30:40,752 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38599'}
+2025-07-29 14:30:40,752 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:30:40,753 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:40,753 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:40,754 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:40,755 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:40,756 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:40,757 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:40,757 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545536&cc=0&pt=11659 (took 0.58s)
+2025-07-29 14:30:40,759 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 2710 URLs...
+2025-07-29 14:30:40,761 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_143040
+2025-07-29 14:30:41,058 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 14:30:41,059 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 2710/24363 URLs (Success: 2613, Failed: 97)
+2025-07-29 14:30:42,060 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2711/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545557&cc=0&pt=11659
+2025-07-29 14:30:42,062 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545557&cc=0&pt=11659
+2025-07-29 14:30:42,769 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38635'}
+2025-07-29 14:30:42,770 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:30:42,770 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:42,771 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:42,771 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:42,772 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:42,773 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:42,775 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:42,775 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545557&cc=0&pt=11659 (took 0.71s)
+2025-07-29 14:30:43,777 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2712/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545545&cc=0&pt=11659
+2025-07-29 14:30:43,777 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545545&cc=0&pt=11659
+2025-07-29 14:30:44,442 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38621'}
+2025-07-29 14:30:44,443 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel V-Ribbed 14 Grooved (72.4 mm x 17 mm x 54.7 mm)...
+2025-07-29 14:30:44,443 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 575 characters
+2025-07-29 14:30:44,444 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:44,444 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:44,446 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:44,447 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory', 'duration': ').GATES\xa0Regular Inventory\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:44,449 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:44,449 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545545&cc=0&pt=11659 (took 0.66s)
+2025-07-29 14:30:45,450 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2713/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545542&cc=0&pt=11659
+2025-07-29 14:30:45,451 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545542&cc=0&pt=11659
+2025-07-29 14:30:46,007 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38609'}
+2025-07-29 14:30:46,008 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (74 mm x 17 mm x 57 mm); FleetRunner...
+2025-07-29 14:30:46,009 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:46,009 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:46,010 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:46,011 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:46,011 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:46,013 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:46,013 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545542&cc=0&pt=11659 (took 0.56s)
+2025-07-29 14:30:47,014 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2714/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545530&cc=0&pt=11659
+2025-07-29 14:30:47,017 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545530&cc=0&pt=11659
+2025-07-29 14:30:47,587 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38585'}
+2025-07-29 14:30:47,587 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:30:47,589 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:47,591 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:47,592 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:47,594 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:30:47,595 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:47,596 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:47,596 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545530&cc=0&pt=11659 (took 0.57s)
+2025-07-29 14:30:48,599 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2715/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545581&cc=0&pt=11659
+2025-07-29 14:30:48,600 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545581&cc=0&pt=11659
+2025-07-29 14:30:49,158 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38668'}
+2025-07-29 14:30:49,159 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (76 mm x 17 mm x 46 mm); FleetRunner...
+2025-07-29 14:30:49,160 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:49,160 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:49,161 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:49,162 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:30:49,163 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:49,164 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:49,164 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545581&cc=0&pt=11659 (took 0.56s)
+2025-07-29 14:30:50,166 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2716/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545515&cc=0&pt=11659
+2025-07-29 14:30:50,167 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545515&cc=0&pt=11659
+2025-07-29 14:30:50,753 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38552'}
+2025-07-29 14:30:50,754 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (75 mm x 30 mm x 40 mm); FleetRunner...
+2025-07-29 14:30:50,754 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:50,755 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:50,755 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:50,756 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:50,757 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:50,759 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:50,759 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545515&cc=0&pt=11659 (took 0.59s)
+2025-07-29 14:30:51,760 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2717/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545521&cc=0&pt=11659
+2025-07-29 14:30:51,762 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545521&cc=0&pt=11659
+2025-07-29 14:30:52,333 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38569'}
+2025-07-29 14:30:52,333 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:30:52,334 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:52,334 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:52,335 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:52,336 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:30:52,336 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:52,337 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:52,337 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545521&cc=0&pt=11659 (took 0.57s)
+2025-07-29 14:30:53,340 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2718/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545560&cc=0&pt=11659
+2025-07-29 14:30:53,343 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545560&cc=0&pt=11659
+2025-07-29 14:30:53,914 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38636'}
+2025-07-29 14:30:53,915 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (76 mm x 17 mm x 28 mm); FleetRunner...
+2025-07-29 14:30:53,915 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:53,916 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:53,916 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:53,918 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:53,918 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:53,919 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:53,919 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545560&cc=0&pt=11659 (took 0.57s)
+2025-07-29 14:30:54,920 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2719/24363: https://www.rockauto.com/en/moreinfo.php?pk=1146177&cc=0&pt=11659
+2025-07-29 14:30:54,921 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=1146177&cc=0&pt=11659
+2025-07-29 14:30:55,490 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38613'}
+2025-07-29 14:30:55,491 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner Heavy-Duty Automatic Belt Drive Tensioner; Steel Smooth/Backside (75mm x 30mm x 40mm)...
+2025-07-29 14:30:55,491 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 575 characters
+2025-07-29 14:30:55,492 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:55,493 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:55,494 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:30:55,495 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:55,496 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:55,496 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=1146177&cc=0&pt=11659 (took 0.57s)
+2025-07-29 14:30:56,498 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2720/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545551&cc=0&pt=11659
+2025-07-29 14:30:56,498 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545551&cc=0&pt=11659
+2025-07-29 14:30:58,068 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38632'}
+2025-07-29 14:30:58,068 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (75 mm x 30 mm x 40 mm); FleetRunner...
+2025-07-29 14:30:58,069 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:30:58,069 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:30:58,070 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:30:58,071 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:30:58,072 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:30:58,073 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:30:58,074 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545551&cc=0&pt=11659 (took 1.57s)
+2025-07-29 14:30:58,076 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 2720 URLs...
+2025-07-29 14:30:58,078 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_143058
+2025-07-29 14:30:58,414 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 14:30:58,415 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 2720/24363 URLs (Success: 2623, Failed: 97)
+2025-07-29 14:30:59,416 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2721/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545569&cc=0&pt=11659
+2025-07-29 14:30:59,418 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545569&cc=0&pt=11659
+2025-07-29 14:30:59,998 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38654'}
+2025-07-29 14:30:59,999 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (75 mm x 30 mm x 40 mm) - W/Bolt...
+2025-07-29 14:31:00,000 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 575 characters
+2025-07-29 14:31:00,000 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:00,001 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:00,002 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:31:00,003 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:00,004 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 13 specifications
+2025-07-29 14:31:00,005 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545569&cc=0&pt=11659 (took 0.58s)
+2025-07-29 14:31:01,006 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2722/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545554&cc=0&pt=11659
+2025-07-29 14:31:01,007 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545554&cc=0&pt=11659
+2025-07-29 14:31:02,445 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38633'}
+2025-07-29 14:31:02,446 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:31:02,446 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:31:02,447 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:02,447 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:02,448 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 14:31:02,448 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:02,450 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:31:02,450 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545554&cc=0&pt=11659 (took 1.44s)
+2025-07-29 14:31:03,451 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2723/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545500&cc=0&pt=11659
+2025-07-29 14:31:03,452 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545500&cc=0&pt=11659
+2025-07-29 14:31:04,019 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38541'}
+2025-07-29 14:31:04,020 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (75 mm x 30 mm x 40 mm) - W/Bolt; FleetRunner...
+2025-07-29 14:31:04,020 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:31:04,021 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:04,021 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:04,022 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:31:04,023 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:04,024 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:31:04,024 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545500&cc=0&pt=11659 (took 0.57s)
+2025-07-29 14:31:05,025 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2724/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545584&cc=0&pt=11659
+2025-07-29 14:31:05,026 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545584&cc=0&pt=11659
+2025-07-29 14:31:06,468 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38671'}
+2025-07-29 14:31:06,483 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:31:06,484 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:31:06,484 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:06,485 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:06,486 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 14:31:06,486 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:06,488 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:31:06,488 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545584&cc=0&pt=11659 (took 1.44s)
+2025-07-29 14:31:07,489 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2725/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545488&cc=0&pt=11659
+2025-07-29 14:31:07,490 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545488&cc=0&pt=11659
+2025-07-29 14:31:08,069 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38535'}
+2025-07-29 14:31:08,069 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:31:08,070 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:31:08,070 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:08,071 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:08,072 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:31:08,073 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:08,074 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:31:08,074 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545488&cc=0&pt=11659 (took 0.58s)
+2025-07-29 14:31:09,075 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2726/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545533&cc=0&pt=11659
+2025-07-29 14:31:09,076 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545533&cc=0&pt=11659
+2025-07-29 14:31:09,654 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38590'}
+2025-07-29 14:31:09,655 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:31:09,655 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:31:09,655 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:09,656 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:09,657 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:31:09,658 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:09,659 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:31:09,659 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545533&cc=0&pt=11659 (took 0.58s)
+2025-07-29 14:31:10,660 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2727/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545491&cc=0&pt=11659
+2025-07-29 14:31:10,661 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545491&cc=0&pt=11659
+2025-07-29 14:31:11,266 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38537'}
+2025-07-29 14:31:11,266 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Steel Smooth/Backside (75 mm x 30 mm x 46.5 mm) - W/Bolt; FleetRunner...
+2025-07-29 14:31:11,267 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:31:11,268 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:11,268 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:11,269 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 3 OEM numbers
+2025-07-29 14:31:11,270 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:11,271 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:31:11,271 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545491&cc=0&pt=11659 (took 0.6s)
+2025-07-29 14:31:12,273 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2728/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545539&cc=0&pt=11659
+2025-07-29 14:31:12,274 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545539&cc=0&pt=11659
+2025-07-29 14:31:12,884 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '38607'}
+2025-07-29 14:31:12,885 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: FleetRunner...
+2025-07-29 14:31:12,885 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 815 characters
+2025-07-29 14:31:12,886 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:31:12,886 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:31:12,887 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 14:31:12,888 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:31:12,889 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:31:12,889 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5545539&cc=0&pt=11659 (took 0.61s)
+2025-07-29 14:31:13,891 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2729/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545575&cc=0&pt=11659
+2025-07-29 14:31:13,892 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545575&cc=0&pt=11659
+2025-07-29 14:31:32,781 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=5545575&cc=0&pt=11659: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 14:31:32,781 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2729: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 14:31:33,783 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2730/24363: https://www.rockauto.com/en/moreinfo.php?pk=5545566&cc=0&pt=11659
+2025-07-29 14:31:33,784 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5545566&cc=0&pt=11659

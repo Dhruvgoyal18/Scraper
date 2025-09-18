@@ -1,0 +1,162 @@
+2025-07-30 16:10:24,880 - RockAutoTorScraper - INFO - _setup_logging:481 - ============================================================
+2025-07-30 16:10:24,880 - RockAutoTorScraper - INFO - _setup_logging:482 - RockAutoTorScraper initialized
+2025-07-30 16:10:24,880 - RockAutoTorScraper - INFO - _setup_logging:483 - Log file: logs/rockauto_tor_complete_scraper_20250730_161024.log
+2025-07-30 16:10:24,881 - RockAutoTorScraper - INFO - _setup_logging:484 - Base URL: https://www.rockauto.com
+2025-07-30 16:10:24,881 - RockAutoTorScraper - INFO - _setup_logging:485 - Request delay: 3s
+2025-07-30 16:10:24,882 - RockAutoTorScraper - INFO - _setup_logging:486 - Headless mode: False
+2025-07-30 16:10:24,882 - RockAutoTorScraper - INFO - _setup_logging:487 - ============================================================
+2025-07-30 16:10:24,883 - RockAutoTorScraper - WARNING - main:1314 - rockauto_categories_final.json not found. Using example URLs.
+2025-07-30 16:10:24,883 - RockAutoTorScraper - INFO - main:1325 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-30 16:10:24,883 - RockAutoTorScraper - INFO - scrape_multiple_urls:1129 - Starting batch scrape of 2 URLs through Tor
+2025-07-30 16:10:24,883 - RockAutoTorScraper - INFO - start_tor_browser:492 - Starting Tor Browser...
+2025-07-30 16:10:46,090 - RockAutoTorScraper - WARNING - start_tor_browser:516 - Tor connection verification failed, but continuing anyway...
+2025-07-30 16:10:46,090 - RockAutoTorScraper - INFO - scrape_multiple_urls:1171 - Processing 2 remaining URLs
+2025-07-30 16:10:46,090 - RockAutoTorScraper - INFO - scrape_multiple_urls:1174 - Processing 1/2: https://www.rockauto.com/en/moreinfo.php?pk=13046802&cc=1447615
+2025-07-30 16:10:46,091 - RockAutoTorScraper - INFO - scrape_product:1030 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=13046802&cc=1447615
+2025-07-30 16:10:50,642 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:544 - Error finding manufacturer: Message: Unable to locate element: .listing-final-manufacturer; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:10:50,644 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:554 - Error finding part number: Message: Unable to locate element: .listing-final-partnumber.as-link-if-js; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:10:50,646 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:564 - Error finding price: Message: Unable to locate element: .ra-formatted-amount.listing-price; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:10:50,650 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:574 - Error finding package: Message: Unable to locate element: .pack_size_box.no-text-select; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:10:50,653 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:584 - Error finding total price: Message: Unable to locate element: .ra-formatted-amount.listing-total; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:00,752 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:649 - Error extracting additional pricing options: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:00,752 - RockAutoTorScraper - INFO - get_stock_and_pricing_info:652 - Extracted pricing info with 0 additional options
+2025-07-30 16:11:00,754 - RockAutoTorScraper - DEBUG - get_images:680 - Error finding image counter: Message: Unable to locate element: .listing-image-counter; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:00,759 - RockAutoTorScraper - WARNING - get_images:687 - Error finding any images: Message: Unable to locate element: .inlineimg_containersizer; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:00,759 - RockAutoTorScraper - DEBUG - extract_header:733 - Extracted header: {'brand': 'RockAuto', 'part_number': '404'}
+2025-07-30 16:11:00,760 - RockAutoTorScraper - DEBUG - extract_comparison_chart:778 - No comparison chart table found
+2025-07-30 16:11:00,760 - RockAutoTorScraper - DEBUG - extract_part_information_changed:815 - No comparison table found for part information
+2025-07-30 16:11:00,760 - RockAutoTorScraper - DEBUG - extract_oem_numbers:891 - No OEM numbers section found
+2025-07-30 16:11:00,760 - RockAutoTorScraper - DEBUG - extract_warranty_info:921 - No warranty information section found
+2025-07-30 16:11:00,760 - RockAutoTorScraper - DEBUG - extract_product_specifications:995 - No specifications table found
+2025-07-30 16:11:00,761 - RockAutoTorScraper - INFO - scrape_product:1074 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=13046802&cc=1447615 (took 14.67s)
+2025-07-30 16:11:00,761 - RockAutoTorScraper - INFO - scrape_multiple_urls:1199 - Waiting 3s before next request...
+2025-07-30 16:11:03,762 - RockAutoTorScraper - INFO - scrape_multiple_urls:1174 - Processing 2/2: https://www.rockauto.com/en/moreinfo.php?pk=13046803&cc=1447615
+2025-07-30 16:11:03,762 - RockAutoTorScraper - INFO - scrape_product:1030 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=13046803&cc=1447615
+2025-07-30 16:11:04,352 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:544 - Error finding manufacturer: Message: Unable to locate element: .listing-final-manufacturer; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:04,355 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:554 - Error finding part number: Message: Unable to locate element: .listing-final-partnumber.as-link-if-js; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:04,360 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:564 - Error finding price: Message: Unable to locate element: .ra-formatted-amount.listing-price; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:04,366 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:574 - Error finding package: Message: Unable to locate element: .pack_size_box.no-text-select; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:04,369 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:584 - Error finding total price: Message: Unable to locate element: .ra-formatted-amount.listing-total; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:14,460 - RockAutoTorScraper - WARNING - get_stock_and_pricing_info:649 - Error extracting additional pricing options: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:14,461 - RockAutoTorScraper - INFO - get_stock_and_pricing_info:652 - Extracted pricing info with 0 additional options
+2025-07-30 16:11:14,463 - RockAutoTorScraper - DEBUG - get_images:680 - Error finding image counter: Message: Unable to locate element: .listing-image-counter; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:14,464 - RockAutoTorScraper - WARNING - get_images:687 - Error finding any images: Message: Unable to locate element: .inlineimg_containersizer; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-07-30 16:11:14,465 - RockAutoTorScraper - DEBUG - extract_header:733 - Extracted header: {'brand': 'RockAuto', 'part_number': '404'}
+2025-07-30 16:11:14,465 - RockAutoTorScraper - DEBUG - extract_comparison_chart:778 - No comparison chart table found
+2025-07-30 16:11:14,465 - RockAutoTorScraper - DEBUG - extract_part_information_changed:815 - No comparison table found for part information
+2025-07-30 16:11:14,466 - RockAutoTorScraper - DEBUG - extract_oem_numbers:891 - No OEM numbers section found
+2025-07-30 16:11:14,466 - RockAutoTorScraper - DEBUG - extract_warranty_info:921 - No warranty information section found
+2025-07-30 16:11:14,466 - RockAutoTorScraper - DEBUG - extract_product_specifications:995 - No specifications table found
+2025-07-30 16:11:14,466 - RockAutoTorScraper - INFO - scrape_product:1074 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=13046803&cc=1447615 (took 10.7s)
+2025-07-30 16:11:14,466 - RockAutoTorScraper - INFO - scrape_multiple_urls:1193 - Saving progress after 2 URLs...
+2025-07-30 16:11:14,467 - RockAutoTorScraper - INFO - save_results_to_file:1102 - Results saved to rockauto_products_tor_complete.json
+2025-07-30 16:11:14,468 - RockAutoTorScraper - INFO - scrape_multiple_urls:1195 - Progress saved! Processed: 2/2 URLs (Success: 2, Failed: 0)
+2025-07-30 16:11:14,470 - RockAutoTorScraper - INFO - save_results_to_file:1097 - Created backup: rockauto_products_tor_complete.json.backup_20250730_161114
+2025-07-30 16:11:14,471 - RockAutoTorScraper - INFO - save_results_to_file:1102 - Results saved to rockauto_products_tor_complete.json
+2025-07-30 16:11:14,471 - RockAutoTorScraper - INFO - scrape_multiple_urls:1210 - ============================================================
+2025-07-30 16:11:14,472 - RockAutoTorScraper - INFO - scrape_multiple_urls:1211 - SCRAPING COMPLETED
+2025-07-30 16:11:14,472 - RockAutoTorScraper - INFO - scrape_multiple_urls:1212 - Total URLs processed: 2
+2025-07-30 16:11:14,473 - RockAutoTorScraper - INFO - scrape_multiple_urls:1213 - Successful: 2
+2025-07-30 16:11:14,473 - RockAutoTorScraper - INFO - scrape_multiple_urls:1214 - Failed: 0
+2025-07-30 16:11:14,473 - RockAutoTorScraper - INFO - scrape_multiple_urls:1215 - Success rate: 100.0%
+2025-07-30 16:11:14,473 - RockAutoTorScraper - INFO - scrape_multiple_urls:1216 - ============================================================
+2025-07-30 16:11:17,400 - RockAutoTorScraper - INFO - stop_tor_browser:528 - Tor browser stopped
+2025-07-30 16:11:17,400 - RockAutoTorScraper - INFO - main:1339 - Last 5 Product Summaries:
+2025-07-30 16:11:17,400 - RockAutoTorScraper - INFO - main:1342 - -2. Brand: RockAuto, Part: 404
+2025-07-30 16:11:17,401 - RockAutoTorScraper - INFO - main:1342 - -1. Brand: RockAuto, Part: 404

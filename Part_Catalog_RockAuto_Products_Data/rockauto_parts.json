@@ -1,0 +1,163 @@
+[
+  {
+    "container_id": "listingcontainer[8]",
+    "manufacturer": "VARIOUS MFR",
+    "part_number": "PG4612",
+    "partnumber_id": "vew_partnumber[8]",
+    "onclick_attr": "if (cataloglite.IsMobileAndNotExpanded(\"8\")) { return; } cataloglite.ShowBuyersGuidePopup(\"8\");",
+    "has_buyers_guide": true,
+    "description": "Spin-On",
+    "info_url": "https://www.rockauto.com/en/moreinfo.php?pk=6839072&cc=3458284&pt=5340",
+    "price": "($1.85/Each)",
+    "total_price": "$1.85",
+    "pack_info": "Sold in packs of 1",
+    "pack_size": 1,
+    "market_flags": [
+      "US",
+      "CA",
+      "MX"
+    ],
+    "category": "Economy",
+    "category_description": "Generally cheaper price and/or shorter life span intended for the budget conscious customer",
+    "shipping_available": true,
+    "shipping_info": "Could ship from same location as parts in cart",
+    "image_url": "https://www.rockauto.com/info/690/PG_PG4612_Ang__ra_m.jpg",
+    "has_image": true,
+    "options": [],
+    "has_multiple_options": false,
+    "alternate_part_numbers": [],
+    "alternate_count": 0,
+    "essential_data": {
+      "groupindex": "8",
+      "carcode": "3458284",
+      "parttype": "5340",
+      "partkey": "6839072",
+      "opts": {
+        "0-0-0-1": {
+          "warehouse": "44143",
+          "whpartnum": "CHF PH2876",
+          "optionlist": "0",
+          "paramcode": "0",
+          "notekey": "0",
+          "multiple": "1"
+        },
+        "0-0-0-6": {
+          "warehouse": "44305",
+          "whpartnum": "CHF PH2876BULK",
+          "optionlist": "0",
+          "paramcode": "0",
+          "notekey": "0",
+          "multiple": "6"
+        }
+      }
+    },
+    "part_key": "6839072",
+    "car_code": "3458284",
+    "part_type": "5340",
+    "default_quantity": 1,
+    "can_add_to_cart": true,
+    "add_to_cart_text": "Add to Cart >"
+  },
+  {
+    "container_id": "listingcontainer[9]",
+    "manufacturer": "VARIOUS MFR",
+    "part_number": "PO4610HN1",
+    "partnumber_id": "vew_partnumber[9]",
+    "onclick_attr": "if (cataloglite.IsMobileAndNotExpanded(\"9\")) { return; } cataloglite.ShowBuyersGuidePopup(\"9\");",
+    "has_buyers_guide": true,
+    "description": "OE Style",
+    "info_url": "https://www.rockauto.com/en/moreinfo.php?pk=15222901&cc=3458284&pt=5340",
+    "price": "($2.60/Each)",
+    "total_price": "$2.60",
+    "pack_info": "Sold in packs of 1",
+    "pack_size": 1,
+    "market_flags": [
+      "US",
+      "CA",
+      "MX"
+    ],
+    "category": "Unknown",
+    "category_description": null,
+    "shipping_available": false,
+    "shipping_info": null,
+    "image_url": null,
+    "has_image": false,
+    "options": [],
+    "has_multiple_options": false,
+    "alternate_part_numbers": [],
+    "alternate_count": 0,
+    "essential_data": {
+      "groupindex": "9",
+      "carcode": "3458284",
+      "parttype": "5340",
+      "partkey": "15222901",
+      "opts": {
+        "0-0-0-1": {
+          "warehouse": "11570",
+          "whpartnum": "PG PO4610-HN1",
+          "optionlist": "0",
+          "paramcode": "0",
+          "notekey": "0",
+          "multiple": "1"
+        }
+      }
+    },
+    "part_key": "15222901",
+    "car_code": "3458284",
+    "part_type": "5340",
+    "default_quantity": 1,
+    "can_add_to_cart": true,
+    "add_to_cart_text": "Add to Cart >"
+  },
+  {
+    "container_id": "listingcontainer[10]",
+    "manufacturer": "VARIOUS MFR",
+    "part_number": "PG4612EX",
+    "partnumber_id": "vew_partnumber[10]",
+    "onclick_attr": "if (cataloglite.IsMobileAndNotExpanded(\"10\")) { return; } cataloglite.ShowBuyersGuidePopup(\"10\");",
+    "has_buyers_guide": true,
+    "description": "Extended Life; Spin-On",
+    "info_url": "https://www.rockauto.com/en/moreinfo.php?pk=6839076&cc=3458284&pt=5340",
+    "price": "($4.73/Each)",
+    "total_price": "$4.73",
+    "pack_info": "Sold in packs of 1",
+    "pack_size": 1,
+    "market_flags": [
+      "US",
+      "CA",
+      "MX"
+    ],
+    "category": "Standard Replacement",
+    "category_description": "Standard OE replacement intended to replicate the original design and quality",
+    "shipping_available": false,
+    "shipping_info": null,
+    "image_url": "https://www.rockauto.com/info/690/PG_PH2876EX_Bot__ra_m.jpg",
+    "has_image": true,
+    "options": [],
+    "has_multiple_options": false,
+    "alternate_part_numbers": [],
+    "alternate_count": 0,
+    "essential_data": {
+      "groupindex": "10",
+      "carcode": "3458284",
+      "parttype": "5340",
+      "partkey": "6839076",
+      "opts": {
+        "0-0-0-1": {
+          "warehouse": "44305",
+          "whpartnum": "CHF PH2876EX",
+          "optionlist": "0",
+          "paramcode": "0",
+          "notekey": "0",
+          "multiple": "1"
+        }
+      }
+    },
+    "part_key": "6839076",
+    "car_code": "3458284",
+    "part_type": "5340",
+    "default_quantity": 1,
+    "can_add_to_cart": true,
+    "add_to_cart_text": "Add to Cart >"
+  }
+]

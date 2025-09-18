@@ -1,0 +1,51 @@
+2025-07-30 15:20:22,095 - RockAutoTorScraper - INFO - _setup_logging:481 - ============================================================
+2025-07-30 15:20:22,096 - RockAutoTorScraper - INFO - _setup_logging:482 - RockAutoTorScraper initialized
+2025-07-30 15:20:22,096 - RockAutoTorScraper - INFO - _setup_logging:483 - Log file: logs/rockauto_tor_scraper_20250730_152022.log
+2025-07-30 15:20:22,096 - RockAutoTorScraper - INFO - _setup_logging:484 - Base URL: https://www.rockauto.com
+2025-07-30 15:20:22,096 - RockAutoTorScraper - INFO - _setup_logging:485 - Request delay: 3s
+2025-07-30 15:20:22,098 - RockAutoTorScraper - INFO - _setup_logging:486 - Headless mode: False
+2025-07-30 15:20:22,098 - RockAutoTorScraper - INFO - _setup_logging:487 - ============================================================
+2025-07-30 15:20:22,098 - RockAutoTorScraper - WARNING - main:1104 - rockauto_categories_final.json not found. Using example URLs.
+2025-07-30 15:20:22,098 - RockAutoTorScraper - INFO - main:1115 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-30 15:20:22,098 - RockAutoTorScraper - INFO - scrape_multiple_urls:925 - Starting batch scrape of 2 URLs through Tor
+2025-07-30 15:20:22,099 - RockAutoTorScraper - INFO - start_tor_browser:492 - Starting Tor Browser...
+2025-07-30 15:20:41,650 - RockAutoTorScraper - WARNING - start_tor_browser:516 - Tor connection verification failed, but continuing anyway...
+2025-07-30 15:20:41,651 - RockAutoTorScraper - INFO - scrape_multiple_urls:965 - Processing 2 remaining URLs
+2025-07-30 15:20:41,651 - RockAutoTorScraper - INFO - scrape_multiple_urls:968 - Processing 1/2: https://www.rockauto.com/en/moreinfo.php?pk=123456
+2025-07-30 15:20:41,651 - RockAutoTorScraper - INFO - scrape_product:838 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=123456
+2025-07-30 15:20:50,879 - RockAutoTorScraper - DEBUG - extract_header:541 - Extracted header: {'brand': 'FEL-PRO', 'part_number': 'ES70356'}
+2025-07-30 15:20:50,879 - RockAutoTorScraper - DEBUG - extract_header_description:553 - Extracted header description: Set...
+2025-07-30 15:20:50,879 - RockAutoTorScraper - DEBUG - extract_product_description:575 - Extracted product description: 320 characters
+2025-07-30 15:20:50,880 - RockAutoTorScraper - DEBUG - extract_comparison_chart:586 - No comparison chart table found
+2025-07-30 15:20:50,880 - RockAutoTorScraper - DEBUG - extract_part_information_changed:623 - No comparison table found for part information
+2025-07-30 15:20:50,880 - RockAutoTorScraper - DEBUG - extract_oem_numbers:718 - Extracted 2 OEM numbers
+2025-07-30 15:20:50,881 - RockAutoTorScraper - DEBUG - extract_warranty_info:751 - Extracted warranty info: {'provider': 'Closeout Inventory', 'duration': '12 Months'}
+2025-07-30 15:20:50,882 - RockAutoTorScraper - DEBUG - extract_product_specifications:803 - No specifications table found
+2025-07-30 15:20:50,882 - RockAutoTorScraper - INFO - scrape_product:870 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=123456 (took 9.23s)
+2025-07-30 15:20:50,882 - RockAutoTorScraper - INFO - scrape_multiple_urls:993 - Waiting 3s before next request...
+2025-07-30 15:20:53,882 - RockAutoTorScraper - INFO - scrape_multiple_urls:968 - Processing 2/2: https://www.rockauto.com/en/moreinfo.php?pk=789012
+2025-07-30 15:20:53,883 - RockAutoTorScraper - INFO - scrape_product:838 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=789012
+2025-07-30 15:20:56,374 - RockAutoTorScraper - DEBUG - extract_header:541 - Extracted header: {'brand': 'RockAuto', 'part_number': '404'}
+2025-07-30 15:20:56,374 - RockAutoTorScraper - DEBUG - extract_comparison_chart:586 - No comparison chart table found
+2025-07-30 15:20:56,375 - RockAutoTorScraper - DEBUG - extract_part_information_changed:623 - No comparison table found for part information
+2025-07-30 15:20:56,375 - RockAutoTorScraper - DEBUG - extract_oem_numbers:699 - No OEM numbers section found
+2025-07-30 15:20:56,375 - RockAutoTorScraper - DEBUG - extract_warranty_info:729 - No warranty information section found
+2025-07-30 15:20:56,376 - RockAutoTorScraper - DEBUG - extract_all_image_links:762 - No product images found
+2025-07-30 15:20:56,376 - RockAutoTorScraper - DEBUG - extract_product_specifications:803 - No specifications table found
+2025-07-30 15:20:56,376 - RockAutoTorScraper - INFO - scrape_product:870 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=789012 (took 2.49s)
+2025-07-30 15:20:56,376 - RockAutoTorScraper - INFO - scrape_multiple_urls:987 - Saving progress after 2 URLs...
+2025-07-30 15:20:56,377 - RockAutoTorScraper - INFO - save_results_to_file:898 - Results saved to rockauto_products_tor.json
+2025-07-30 15:20:56,377 - RockAutoTorScraper - INFO - scrape_multiple_urls:989 - Progress saved! Processed: 2/2 URLs (Success: 2, Failed: 0)
+2025-07-30 15:20:56,377 - RockAutoTorScraper - INFO - save_results_to_file:893 - Created backup: rockauto_products_tor.json.backup_20250730_152056
+2025-07-30 15:20:56,378 - RockAutoTorScraper - INFO - save_results_to_file:898 - Results saved to rockauto_products_tor.json
+2025-07-30 15:20:56,378 - RockAutoTorScraper - INFO - scrape_multiple_urls:1004 - ============================================================
+2025-07-30 15:20:56,379 - RockAutoTorScraper - INFO - scrape_multiple_urls:1005 - SCRAPING COMPLETED
+2025-07-30 15:20:56,379 - RockAutoTorScraper - INFO - scrape_multiple_urls:1006 - Total URLs processed: 2
+2025-07-30 15:20:56,379 - RockAutoTorScraper - INFO - scrape_multiple_urls:1007 - Successful: 2
+2025-07-30 15:20:56,379 - RockAutoTorScraper - INFO - scrape_multiple_urls:1008 - Failed: 0
+2025-07-30 15:20:56,379 - RockAutoTorScraper - INFO - scrape_multiple_urls:1009 - Success rate: 100.0%
+2025-07-30 15:20:56,379 - RockAutoTorScraper - INFO - scrape_multiple_urls:1010 - ============================================================
+2025-07-30 15:20:58,878 - RockAutoTorScraper - INFO - stop_tor_browser:528 - Tor browser stopped
+2025-07-30 15:20:58,878 - RockAutoTorScraper - INFO - main:1129 - Last 5 Product Summaries:
+2025-07-30 15:20:58,879 - RockAutoTorScraper - INFO - main:1132 - -2. Brand: FEL-PRO, Part: ES70356 | Description: Set... | Images: 1 available
+2025-07-30 15:20:58,879 - RockAutoTorScraper - INFO - main:1132 - -1. Brand: RockAuto, Part: 404

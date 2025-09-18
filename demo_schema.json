@@ -1,0 +1,110 @@
+    {
+        "type": "object",
+        "properties": {
+            "product": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "company_name": {
+                            "type": "string",
+                            "description": "Name of the company associated with the product."
+                        },
+                        "product_id": {
+                            "type": "string",
+                            "description": "This is going to diplay the unique Id that is associated to the product."
+                        },
+                        "product_name": {
+                            "type": "string",
+                            "description": "Going to display the name of the product listed on the website"
+                        },
+                        "product_description": {
+                            "type": "string",
+                            "description": "Going to look out for the description of the product."
+                        },
+                        "image_link": {
+                            "type": "string",
+                            "description": "This is going to fetch the link associated with the product"
+                        },
+                        "product_inventory": {
+                            "type": "array",
+                            "items": {
+                                "type": "object",
+                                "properties": {
+                                    "stock_available": {
+                                        "type": "integer",
+                                        "description": "Total number of parts available In stock"
+                                    },
+                                    "minimum_order_quantity": {
+                                        "type": "integer",
+                                        "description": "Minimum quantity required to place an order."
+                                    },
+                                    "ship_from": {
+                                        "type": "string",
+                                        "description": "Location from where the product ships."
+                                    },
+                                    "country_of_origin": {
+                                        "type": "string",
+                                        "description": "Country where the product is manufactured or shipped from."
+                                    },
+                                    "date_code": {
+                                        "type": "string",
+                                        "description": "Manufacturing date code of the product."
+                                    },
+                                    "manufacturer_lead_time": {
+                                        "type": "string",
+                                        "description": "Manufacturer lead time for new stock."
+                                    },
+                                    "price_breaks": {
+                                        "type": "array",
+                                        "description": "Price tiers based on quantity ordered.",
+                                        "items": {
+                                            "type": "object",
+                                            "properties": {
+                                                "quantity_range": {
+                                                    "type": "string",
+                                                    "description": "The minimum quantity at which the price applies, e.g., '81+', '100+', etc."
+                                                },
+                                                "unit_price": {
+                                                    "type": "number",
+                                                    "description": "Unit price for the specified quantity range."
+                                                }
+                                            },
+                                            "required": [
+                                                "quantity_range",
+                                                "unit_price"
+                                            ],
+                                            "additionalProperties": false
+                                        }
+                                    }
+                                },
+                                "required": [
+                                    "stock_available",
+                                    "minimum_order_quantity",
+                                    "ship_from",
+                                    "country_of_origin",
+                                    "date_code",
+                                    "manufacturer_lead_time",
+                                    "price_breaks"
+                                ],
+                                "additionalProperties": false
+                            }
+                        }
+                    },
+                    "required": [
+                        "company_name",
+                        "product_id",
+                        "product_name",
+                        "product_description",
+                        "image_link",
+                        "product_inventory"
+                    ],
+                    "additionalProperties": false
+                }
+            }
+        },
+        "required": [
+            "product"
+        ],
+        "additionalProperties": false
+    }

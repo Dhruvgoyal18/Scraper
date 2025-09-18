@@ -1,0 +1,1663 @@
+{
+  "scrape_session": {
+    "timestamp": "2025-07-30T16:38:35.007544",
+    "total_urls": 24363,
+    "base_url": "https://www.rockauto.com",
+    "save_interval": 5,
+    "delay": 3,
+    "log_file": "logs/rockauto_tor_complete_scraper_20250730_163810.log",
+    "tor_enabled": true,
+    "headless": false,
+    "includes_pricing": true,
+    "includes_images": true,
+    "successful_scrapes": 30,
+    "failed_scrapes": 0,
+    "processed_urls": 30,
+    "last_updated": "2025-07-30T16:48:17.265111",
+    "resumed_at": "2025-07-30T16:43:29.546898"
+  },
+  "products": [
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:38:53.006430",
+      "status": "success",
+      "response_time": 18.0,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "BLACKHAT"
+        },
+        "header_description": "Unstructured Cap; Black",
+        "product_description": "Wear your RockAuto pride with a RockAuto Hat! Unstructured fit, mid profile, unwashed, chino cottonBlack hat with silver stitching detailAdjustable velcro closureEmbroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": null,
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/blackHat_19_FR.jpg",
+          "https://www.rockauto.com/info/999/blackHat_19_BK.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "BLACKHAT",
+          "price": "€4.76",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:39:05.153387",
+      "status": "success",
+      "response_time": 9.13,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B1"
+        },
+        "header_description": "12\" Cuffed Beanie; Heather Charcoal",
+        "product_description": "Keep warm in this RockAuto branded beanie! Offered in both fleece lined and unlined options, this comfortable beanie is the perfect addition to your cooler weather wardrobe. Features: 100% acrylic exterior12\" cuffed beanie fits all head sizes without pullingLined option: 100% polyester fleeceAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B1-U",
+          "B1-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B1L_9-27.jpg",
+          "https://www.rockauto.com/info/999/B1L-2_9-27.jpg",
+          "https://www.rockauto.com/info/999/B1U_9-27.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B1",
+          "price": "Choose Lining Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.81)",
+              "package": "Unlined",
+              "total_price": "(€7.81)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Fleece Lined",
+              "total_price": "(€8.62)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108561&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:43:46.389492",
+      "status": "success",
+      "response_time": 16.84,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B2"
+        },
+        "header_description": "12\" Cuffed Beanie; Heather Navy",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, unlined beanie is the perfect addition to your cooler weather wardrobe. Features: 50/50 acrylic/polyester12\" cuffed beanie fits all head sizes without pullingAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B2-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B2U_9-27-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B2",
+          "price": "€7.81",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108565&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:02.558961",
+      "status": "success",
+      "response_time": 13.16,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B3"
+        },
+        "header_description": "12\" Cuffed Beanie; Maroon",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, unlined beanie is the perfect addition to your cooler weather wardrobe. Features: 100% acrylic exterior12\" cuffed beanie fits all head sizes without pullingAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B3-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B3U_9-27-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B3",
+          "price": "€7.81",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16215297&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:15.513655",
+      "status": "success",
+      "response_time": 9.94,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B4"
+        },
+        "header_description": "12\" Cuffed Beanie; Black",
+        "product_description": "Keep warm in this RockAuto branded beanie! Offered in both jersey lined and unlined options, this comfortable beanie is the perfect addition to your cooler weather wardrobe.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B4-JL",
+          "B4-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/b4_10-2.jpg",
+          "https://www.rockauto.com/info/999/b4Wliner_10-2.jpg",
+          "https://www.rockauto.com/info/999/b4Lined_10-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B4",
+          "price": "Choose Lining Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.81)",
+              "package": "Unlined",
+              "total_price": "(€7.81)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Jersey Lined",
+              "total_price": "(€8.62)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16215301&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:33.500840",
+      "status": "success",
+      "response_time": 14.96,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B5"
+        },
+        "header_description": "12\" Cuffed Beanie; Navy",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, jersey lined beanie is the perfect addition to your cooler weather wardrobe.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B5-JL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/b5_10-2.jpg",
+          "https://www.rockauto.com/info/999/b5Wliner_10-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B5",
+          "price": "€8.62",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16317845&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:44:42.015116",
+      "status": "success",
+      "response_time": 5.5,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H3"
+        },
+        "header_description": "Midweight Hoodie; 55/45 Blend; Army Heather",
+        "product_description": "Keep warm in this RockAuto-branded hoodie! This hoodie is a great addition to your cooler weather wardrobe. It features a midweight material with a jersey-lined hood, and front pouch pocket for comfort and warmth.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H3-XL",
+          "H3-L",
+          "H3-M",
+          "H3-2XL",
+          "H3-3XL",
+          "H3-4XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H3.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H3",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€15.56)",
+              "package": "Medium",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "Large",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "XL",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€17.46)",
+              "package": "2XL",
+              "total_price": "(€17.46)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "3XL",
+              "total_price": "(€18.41)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "4XL",
+              "total_price": "(€18.41)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16317849&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:44:49.460476",
+      "status": "success",
+      "response_time": 4.43,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H4"
+        },
+        "header_description": "Midweight Hoodie; 70/30 Blend; Storm Blue",
+        "product_description": "Keep warm in this RockAuto-branded hoodie! This hoodie is a great addition to your cooler weather wardrobe. It features a midweight material with a jersey-lined hood, and front pouch pocket for comfort and warmth.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H4-M",
+          "H4-L",
+          "H4-XL",
+          "H4-2XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H4.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H4",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€15.56)",
+              "package": "Medium",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "Large",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "XL",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€17.46)",
+              "package": "2XL",
+              "total_price": "(€17.46)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16322133&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:44:56.970738",
+      "status": "success",
+      "response_time": 4.49,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H5"
+        },
+        "header_description": "Midweight Hoodie; 80/20 Blend; Maroon",
+        "product_description": "Keep warm in this RockAuto-branded hoodie! This hoodie is a great addition to your cooler weather wardrobe. It features a midweight material with a jersey-lined hood, and front pouch pocket for comfort and warmth.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H5-4XL",
+          "H5-3XL",
+          "H5-2XL",
+          "H5-XL",
+          "H5-L",
+          "H5-M}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H5.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H5",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€15.56)",
+              "package": "Medium",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "Large",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "XL",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€17.46)",
+              "package": "2XL",
+              "total_price": "(€17.46)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "3XL",
+              "total_price": "(€18.41)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "4XL",
+              "total_price": "(€18.41)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15104205&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:45:04.934054",
+      "status": "success",
+      "response_time": 4.95,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H1"
+        },
+        "header_description": "Lightweight Hoodie; 100% Ringspun Cotton; Black",
+        "product_description": "Wear your RockAuto pride with a RockAuto Lightweight Hoodie! This hoodie is great for year-round comfort, indoors and outdoors! It features lightweight material comparable to a long-sleeve T-Shirt, with the added benefits of a hood and front pocket. Throw your hoodie over a RockAuto T-Shirt, layer it with a jacket or wear it solo -- this versatile hoodie is a comfortable and stylish addition to your wardrobe! Features: RockAuto screen printed logo on front and back4.5 oz. 100% ring-spun cottonSlim fitUnlined hoodSplit stitch double needle sewing1x1 ribbing at cuffs & waistbandPouch pocketTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H1-3XL",
+          "H1-S",
+          "H1-2XL",
+          "H1-XL",
+          "H1-L",
+          "H1-M}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H1.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H1",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€16.59)",
+              "package": "Small",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Medium",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Large",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "XL",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "2XL",
+              "total_price": "(€18.49)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "3XL",
+              "total_price": "(€18.49)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15104209&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:45:12.574166",
+      "status": "success",
+      "response_time": 4.61,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H2"
+        },
+        "header_description": "Lightweight Hoodie; 60/40 Blend; Classic Navy Heather",
+        "product_description": "Wear your RockAuto pride with a RockAuto Lightweight Hoodie! This hoodie is great for year-round comfort, indoors and outdoors! It features lightweight material comparable to a long-sleeve T-Shirt, with the added benefits of a hood and front pocket. Throw your hoodie over a RockAuto T-Shirt, layer it with a jacket or wear it solo -- this versatile hoodie is a comfortable and stylish addition to your wardrobe! Features: RockAuto screen printed logo on front and back60/40 cotton/polyester blend jerseySlim fitUnlined hoodSplit stitch double needle sewing1x1 ribbing at cuffs & waistbandPouch pocketTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H2-3XL",
+          "H2-2XL",
+          "H2-M",
+          "H2-S",
+          "H2-XL",
+          "H2-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H2",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€16.59)",
+              "package": "Small",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Medium",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Large",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "XL",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "2XL",
+              "total_price": "(€18.49)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "3XL",
+              "total_price": "(€18.49)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=9097025&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:22.205169",
+      "status": "success",
+      "response_time": 6.61,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T1"
+        },
+        "header_description": "Gray; Short-Sleeved; 50/50 Blend; (Tall sizes available!)",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is a 50% Polyester / 50% Cotton blend with screen printed logo on the front and back. The color is Dark Heather. Preshrunk jersey knitMoisture-wicking propertiesSeamless double-needle 7/8\" collarTaped neck and shouldersDouble-needle sleeve and bottom hems",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T1-M",
+          "T1-L",
+          "T1-XL",
+          "T1-2XL",
+          "T1-3XL",
+          "T1-S",
+          "T1-2XLT",
+          "T1-4XL",
+          "T1-XLT",
+          "T1-LT}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T1-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T1",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€5.47)",
+              "package": "Small",
+              "total_price": "(€5.47)"
+            },
+            {
+              "price": "(€5.47)",
+              "package": "Large",
+              "total_price": "(€5.47)"
+            },
+            {
+              "price": "(€5.47)",
+              "package": "XL",
+              "total_price": "(€5.47)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "Large - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "XL - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.38)",
+              "package": "2XL",
+              "total_price": "(€7.38)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "3XL",
+              "total_price": "(€8.34)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "4XL",
+              "total_price": "(€8.34)"
+            },
+            {
+              "price": "(€9.24)",
+              "package": "2XL - Tall",
+              "total_price": "(€9.24)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=10512261&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:29.970183",
+      "status": "success",
+      "response_time": 4.74,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T2"
+        },
+        "header_description": "Blue; Short-Sleeved; 65/35 Blend",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is a 65% Polyester / 35% Cotton blend with screen printed logo on the front and back. The color is Heather Sport Royal. Preshrunk jersey knitMoisture-wicking propertiesSeamless double-needle 7/8\" collarTaped neck and shouldersDouble-needle sleeve and bottom hems",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T2-S",
+          "T2-L",
+          "T2-3XL",
+          "T2-M",
+          "T2-XL",
+          "T2-2XL",
+          "T2-4XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T2-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T2",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€5.48)",
+              "package": "Small",
+              "total_price": "(€5.48)"
+            },
+            {
+              "price": "(€5.48)",
+              "package": "Medium",
+              "total_price": "(€5.48)"
+            },
+            {
+              "price": "(€5.48)",
+              "package": "XL",
+              "total_price": "(€5.48)"
+            },
+            {
+              "price": "(€7.38)",
+              "package": "2XL",
+              "total_price": "(€7.38)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "3XL",
+              "total_price": "(€8.34)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "4XL",
+              "total_price": "(€8.34)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=14919165&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:38.433748",
+      "status": "success",
+      "response_time": 5.45,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T3"
+        },
+        "header_description": "Black; Short-Sleeved; 50/50 Blend; (Tall sizes available!)",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt!\nThis RockAuto T-Shirt is a 50% Polyester / 50% Cotton blend with screen printed logo on the front and back. The color is Black. Features: Preshrunk jersey knitMoisture-wicking propertiesSeamless double-needle 7/8\" collarTaped neck and shouldersDouble-needle sleeve and bottom hems",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T3-XL",
+          "T3-M",
+          "T3-2XLT",
+          "T3-XLT",
+          "T3-3XL",
+          "T3-2XL",
+          "T3-S",
+          "T3-L",
+          "T3-LT",
+          "T3-4XL",
+          "}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T3-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T3",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€5.58)",
+              "package": "Small",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€5.58)",
+              "package": "Medium",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€5.58)",
+              "package": "Large",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€5.58)",
+              "package": "XL",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "Large - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "XL - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.48)",
+              "package": "2XL",
+              "total_price": "(€7.48)"
+            },
+            {
+              "price": "(€8.43)",
+              "package": "3XL",
+              "total_price": "(€8.43)"
+            },
+            {
+              "price": "(€8.43)",
+              "package": "4XL",
+              "total_price": "(€8.43)"
+            },
+            {
+              "price": "(€9.24)",
+              "package": "2XL - Tall",
+              "total_price": "(€9.24)"
+            },
+            {
+              "price": "(€9.81)",
+              "package": "3XL - Tall",
+              "total_price": "(€9.81)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138777&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:54.013740",
+      "status": "success",
+      "response_time": 12.56,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T10"
+        },
+        "header_description": "Charcoal/Black; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)",
+        "product_description": "Keep it comfortable with this Raglan Style RockAuto shirt! Featuring black 3/4 length raglan sleeves and neck, with matching logo ink, this dark-toned shirt is perfect for working under the car, or going out on a cool day! Features: 40% Recycled Polyester, 60% Combed Ring Spun CottonRelaxed fit, side seamed bodyClassic width, rib collar3/4 raglan sleeves for unrestricted movementTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T10-S}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T10-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T10",
+          "price": "€9.54",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138773&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:01.966504",
+      "status": "success",
+      "response_time": 4.91,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T9"
+        },
+        "header_description": "White/Black; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)",
+        "product_description": "Keep it classic with this RockAuto Baseball Shirt! Featuring contrasting colors on the 3/4 length raglan sleeves and neck, with matching logo ink, this traditional tee is comfortable and stylish! Features: 40% Recycled Polyester, 60% Combed Ring Spun CottonRelaxed fit, side seamed bodyContrasting, classic width, rib collar3/4 raglan sleeves for unrestricted movementTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T9-2XL",
+          "T9-M}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T9-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T9",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€9.54)",
+              "package": "Medium",
+              "total_price": "(€9.54)"
+            },
+            {
+              "price": "(€11.44)",
+              "package": "2XL",
+              "total_price": "(€11.44)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138781&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:17.762709",
+      "status": "success",
+      "response_time": 12.78,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T11"
+        },
+        "header_description": "Heather Bone/Heather Army; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)",
+        "product_description": "Keep it comfortable with this Raglan Style RockAuto shirt! Featuring Heather Army 3/4 length raglan sleeves and neck, with black logo ink, this neutral-toned shirt is perfect for working under the car, or going out on a cool day! Features: 40% Recycled Polyester, 60% Combed Ring Spun CottonRelaxed fit, side seamed bodyClassic width, rib collar3/4 raglan sleeves for unrestricted movementTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T11-2XL}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T11-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T11",
+          "price": "€11.44",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15521065&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:25.362125",
+      "status": "success",
+      "response_time": 4.58,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T3C"
+        },
+        "header_description": "Dark Chocolate; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Dark Chocolate, with Light Grey screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T3C-M",
+          "T3C-S",
+          "T3C-L",
+          "T3C-XL",
+          "T3C-2XL",
+          "T3C-3XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T3C-28.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T3C",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.19)",
+              "package": "Small",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Medium",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Large",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "XL",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€9.10)",
+              "package": "2XL",
+              "total_price": "(€9.10)"
+            },
+            {
+              "price": "(€10.05)",
+              "package": "3XL",
+              "total_price": "(€10.05)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=14922125&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:33.142323",
+      "status": "success",
+      "response_time": 4.76,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T4"
+        },
+        "header_description": "Maroon; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Maroon, with Light Grey screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T4-3XL",
+          "T4-2XL",
+          "T4-XL",
+          "T4-M",
+          "T4-S",
+          "T4-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T4-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T4",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.19)",
+              "package": "Small",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Medium",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Large",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "XL",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€9.10)",
+              "package": "2XL",
+              "total_price": "(€9.10)"
+            },
+            {
+              "price": "(€10.05)",
+              "package": "3XL",
+              "total_price": "(€10.05)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15001073&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:40.875588",
+      "status": "success",
+      "response_time": 4.72,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T6"
+        },
+        "header_description": "Forest Green; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Forest Green, with Light Grey screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T6-3XL",
+          "T6-XL",
+          "T6-L",
+          "T6-M",
+          "T6-S",
+          "T6-2XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T6.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T6",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.19)",
+              "package": "Small",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Medium",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Large",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "XL",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€9.10)",
+              "package": "2XL",
+              "total_price": "(€9.10)"
+            },
+            {
+              "price": "(€10.05)",
+              "package": "3XL",
+              "total_price": "(€10.05)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=14922129&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:49.038068",
+      "status": "success",
+      "response_time": 5.09,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T5"
+        },
+        "header_description": "Sand; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Sand, with orange screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T5-2XL",
+          "T5-XL",
+          "T5-M",
+          "T5-S",
+          "T5-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T5-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T5",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.30)",
+              "package": "Small",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€7.30)",
+              "package": "Medium",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€7.30)",
+              "package": "Large",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€7.30)",
+              "package": "XL",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€9.20)",
+              "package": "2XL",
+              "total_price": "(€9.20)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138765&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:56.680204",
+      "status": "success",
+      "response_time": 4.62,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T7"
+        },
+        "header_description": "White/Black; Short-Sleeved Ringer Shirt; 100% Ringspun Cotton; (Limited to Stock On Hand)",
+        "product_description": "Keep it classic with this RockAuto Ringer Shirt! Featuring contrasting color bands on the sleeves and neck, with matching logo ink, this Ringer Shirt is both comfortable and stylish! Features: 4.3 oz., 100% Combed Ring-Spun CottonCrew Neck, Classic Fit3/4\" Double Fold Binding At Neckline And Sleeve",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T7-S",
+          "T7-M}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T7-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T7",
+          "price": "€9.51",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Small",
+              "total_price": "Small"
+            },
+            {
+              "price": "",
+              "package": "Medium",
+              "total_price": "Medium"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15521069&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:47:05.169169",
+      "status": "success",
+      "response_time": 5.47,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T3R"
+        },
+        "header_description": "Deep Red; Long-Sleeved; 100% Polyester",
+        "product_description": "Lightweight, roomy and highly breathable, these moisture-wicking, long-sleeved tees feature PosiCharge technology to lock in color and prevent logos from fading. The shirt color is Deep Red, with Light Grey screen printed logos on the front (top left corner) and back. Features & Benefits: 3.8-ounce, 100% polyester interlock with PosiCharge technologyRemovable tag for comfortSet-in sleeves",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T3R-2XL",
+          "T3R-3XL",
+          "T3R-S",
+          "T3R-M",
+          "T3R-L",
+          "T3R-XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T13-26.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T3R",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€8.62)",
+              "package": "Small",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Medium",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Large",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "XL",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€10.53)",
+              "package": "2XL",
+              "total_price": "(€10.53)"
+            },
+            {
+              "price": "(€11.48)",
+              "package": "3XL",
+              "total_price": "(€11.48)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=1285405&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:13.281881",
+      "status": "success",
+      "response_time": 5.09,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERTVAR"
+        },
+        "header_description": "Custom Amount Gift Certificate(Choose a format, and then update the \"Price\" field in the shopping cart.)",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERTVARE",
+          "GIFTCERTVARP}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_CSTM.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERTVAR",
+          "price": "€0.87",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368849&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:20.711529",
+      "status": "success",
+      "response_time": 4.41,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT25"
+        },
+        "header_description": "$25 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT25E",
+          "GIFTCERT25P}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_25.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT25",
+          "price": "€21.64",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368850&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:28.333562",
+      "status": "success",
+      "response_time": 4.59,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT50"
+        },
+        "header_description": "$50 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT50E",
+          "GIFTCERT50P}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_50.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT50",
+          "price": "€43.29",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368851&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:36.788956",
+      "status": "success",
+      "response_time": 5.44,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT75"
+        },
+        "header_description": "$75 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT75P",
+          "GIFTCERT75E}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_75.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT75",
+          "price": "€64.93",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368852&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:45.087809",
+      "status": "success",
+      "response_time": 5.28,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT100"
+        },
+        "header_description": "$100 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT100P",
+          "GIFTCERT100E}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_100.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT100",
+          "price": "€86.57",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=2961354&cc=0&pt=1001191",
+      "scraped_at": "2025-07-30T16:48:00.512537",
+      "status": "success",
+      "response_time": 12.41,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "LANYARD"
+        },
+        "header_description": "5/8\" Heavy Duty Polyester Silk Screen Lanyard with RockAuto Logo",
+        "product_description": "Attention California Customers - Warning: This product can expose you to chemicals including Nickel, which is known to the State of California to cause cancer. For more information go to www.P65Warnings.ca.gov.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "PURPLE#WHITE}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/lanyard.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "LANYARD",
+          "price": "€1.13",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=1272469&cc=0&pt=1000000",
+      "scraped_at": "2025-07-30T16:48:17.247916",
+      "status": "success",
+      "response_time": 13.72,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "MAGPACK"
+        },
+        "header_description": "Set of 5 Random RockAuto Collector Magnets",
+        "product_description": "Features & Benefits: Random selection of 5 Collector Series Magnets to help complete your collection.Collector Series number and vehicle details printed on magnet.Feature real customers' cars, fixed with parts from RockAuto.com. What Are RockAuto Collector Series Magnets? For years, RockAuto has been featuring customers' cars on our Collector Series Magnets, and including one inside the shipping box with most customers' orders. They are real cars that are still on the road today, thanks to their owners' loving care and parts purchased on RockAuto.com. We regularly issue batches of new magnets in limited quantities so more customers get a chance to have their cars in the magnet limelight. We hope all customers have fun receiving the magnets with their orders and expanding their magnet collection! If you purchase parts from RockAuto.com, we would like to give you the opportunity to have your car or truck possibly featured on a RockAuto Collector Magnet! New, old, import, domestic, daily driver, trailer queen, classic, antique, we want to see them all! Tips & Instructions for Submitting Pictures of Your Car View the Full Collection of Collector Series Magnets",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": null,
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/MagnetPack.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "MAGPACK",
+          "price": "€1.08",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    }
+  ]
+}

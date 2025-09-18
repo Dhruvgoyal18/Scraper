@@ -1,0 +1,58 @@
+2025-07-29 17:08:11,050 - RockAutoTorScraper - INFO - _setup_logging:80 - ============================================================
+2025-07-29 17:08:11,052 - RockAutoTorScraper - INFO - _setup_logging:81 - RockAutoTorScraper initialized
+2025-07-29 17:08:11,052 - RockAutoTorScraper - INFO - _setup_logging:82 - Log file: logs/rockauto_tor_scraper_20250729_170811.log
+2025-07-29 17:08:11,052 - RockAutoTorScraper - INFO - _setup_logging:83 - Base URL: https://www.rockauto.com
+2025-07-29 17:08:11,053 - RockAutoTorScraper - INFO - _setup_logging:84 - Request delay: 5s
+2025-07-29 17:08:11,054 - RockAutoTorScraper - INFO - _setup_logging:85 - ============================================================
+2025-07-29 17:08:11,272 - RockAutoTorScraper - INFO - main:810 - Loaded 24363 URLs from rockauto_categories_final.json
+2025-07-29 17:08:11,273 - RockAutoTorScraper - INFO - main:814 - Testing with first 5 URLs
+2025-07-29 17:08:11,274 - RockAutoTorScraper - INFO - main:827 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-29 17:08:11,275 - RockAutoTorScraper - INFO - main:832 - Testing Tor Browser setup...
+2025-07-29 17:08:11,276 - RockAutoTorScraper - INFO - setup_tor_driver:92 - Setting up Tor Browser driver...
+2025-07-29 17:08:11,276 - RockAutoTorScraper - WARNING - setup_tor_driver:126 - Full initialization failed: Either TBB path or Firefox profile and binary path should be provided 
+2025-07-29 17:08:11,277 - RockAutoTorScraper - ERROR - setup_tor_driver:158 - Failed to setup Tor Browser driver: Both initialization methods failed: Either TBB path or Firefox profile and binary path should be provided , Either TBB path or Firefox profile and binary path should be provided 
+Traceback (most recent call last):
+  File "C:\Scraper\rock_auto_scrapper_info_links\scrapy_url4_tor.py", line 124, in setup_tor_driver
+    self.driver = TorBrowserDriver(**driver_kwargs)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Scraper\env\Lib\site-packages\tbselenium\tbdriver.py", line 55, in __init__
+    self.setup_tbb_paths(tbb_path, tbb_fx_binary_path,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         tbb_profile_path, tor_data_dir)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Scraper\env\Lib\site-packages\tbselenium\tbdriver.py", line 160, in setup_tbb_paths
+    raise TBDriverPathError("Either TBB path or Firefox profile"
+                            " and binary path should be provided"
+                            " %s" % tbb_path)
+tbselenium.exceptions.TBDriverPathError: Either TBB path or Firefox profile and binary path should be provided 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Scraper\rock_auto_scrapper_info_links\scrapy_url4_tor.py", line 132, in setup_tor_driver
+    self.driver = TorBrowserDriver()
+                  ~~~~~~~~~~~~~~~~^^
+  File "C:\Scraper\env\Lib\site-packages\tbselenium\tbdriver.py", line 55, in __init__
+    self.setup_tbb_paths(tbb_path, tbb_fx_binary_path,
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                         tbb_profile_path, tor_data_dir)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Scraper\env\Lib\site-packages\tbselenium\tbdriver.py", line 160, in setup_tbb_paths
+    raise TBDriverPathError("Either TBB path or Firefox profile"
+                            " and binary path should be provided"
+                            " %s" % tbb_path)
+tbselenium.exceptions.TBDriverPathError: Either TBB path or Firefox profile and binary path should be provided 
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Scraper\rock_auto_scrapper_info_links\scrapy_url4_tor.py", line 135, in setup_tor_driver
+    raise Exception(f"Both initialization methods failed: {e}, {e2}")
+Exception: Both initialization methods failed: Either TBB path or Firefox profile and binary path should be provided , Either TBB path or Firefox profile and binary path should be provided 
+2025-07-29 17:08:11,285 - RockAutoTorScraper - ERROR - main:834 - Failed to setup Tor Browser. Please check your Tor Browser installation.
+2025-07-29 17:08:11,285 - RockAutoTorScraper - INFO - main:835 - Setup instructions:
+2025-07-29 17:08:11,286 - RockAutoTorScraper - INFO - main:836 - 1. Download Tor Browser from https://www.torproject.org/download/
+2025-07-29 17:08:11,286 - RockAutoTorScraper - INFO - main:837 - 2. Extract it to a folder
+2025-07-29 17:08:11,287 - RockAutoTorScraper - INFO - main:838 - 3. Install tbselenium: pip install tbselenium
+2025-07-29 17:08:11,288 - RockAutoTorScraper - INFO - main:839 - 4. Make sure Tor Browser is not already running
+2025-07-29 17:08:11,288 - RockAutoTorScraper - INFO - main:840 - 5. If auto-detection fails, specify tbb_path manually in the code

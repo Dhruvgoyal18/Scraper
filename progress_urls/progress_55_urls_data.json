@@ -1,0 +1,3050 @@
+[
+    {
+        "product": [
+            {
+                "id": 0,
+                "url": "https://www.arrow.com/en/products/ty27m-2/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY27M-2 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY27M-2",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Tie 120Lb 13in Red Nylon 2-Pc",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/d0e56c29f5980e07e4d6990a1863f455a6831d1/tr_3_s_colour_0_ph_red.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "371",
+                "minimum_order_quantity_total_price": "$131.30",
+                "total_stock": "482",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "482",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2247+",
+                            "manufacturer_lead_time": "20 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "371+",
+                                "price": "$0.3539"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "packaging": "Bulk"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 1,
+                "url": "https://www.arrow.com/en/products/ty23mx/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY23MX - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY23MX",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Nylon 6/6 Black 15.87mm 80N Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/80c76104447c8502b1e4af4b35f3fb15d8b1a504/ty23mxa_tr1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "4000",
+                "minimum_order_quantity_total_price": "$103.60",
+                "total_stock": "4,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "4,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2507+",
+                            "manufacturer_lead_time": "66 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "4000+",
+                                "price": "$0.0259"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "Yes",
+                    "ppap": "Unknown",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "style": "Standard Locking",
+                    "color": "Black",
+                    "body_material": "Nylon 6/6",
+                    "maximum_bundle_diameter_(mm)": "15.87",
+                    "tensile_strength_(n)": "80",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "91.94",
+                    "product_depth_(mm)": "2.36"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 2,
+                "url": "https://www.arrow.com/en/products/tyb25mx/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYB25MX - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYB25MX",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Nylon/Polyamide 6/6 Black 48mm 222N",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/9dc13addbf6e45dd135cd6e770eb254d7e58df01/tyc25mx_tr1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1000",
+                "minimum_order_quantity_total_price": "$60.00",
+                "total_stock": "1,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2429+",
+                            "manufacturer_lead_time": "1 week",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.0600"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "color": "Black",
+                    "body_material": "Nylon/Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "48",
+                    "tensile_strength_(n)": "222",
+                    "minimum_operating_temperature_(\u00b0c)": "-60",
+                    "maximum_operating_temperature_(\u00b0c)": "105",
+                    "product_length_(mm)": "183",
+                    "product_depth_(mm)": "4.9",
+                    "product_height_(mm)": "1.09"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 3,
+                "url": "https://www.arrow.com/en/products/hsb187/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "HSB187 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "HSB187",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink Polyolefin Black",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/1a94b2a15e5675d39dd18b5e6cdf1dc07bc49ab8/chs-kit_hs_blk.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$14.36",
+                "total_stock": "172",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "172",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2436+",
+                            "manufacturer_lead_time": "30 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$14.3600"
+                            },
+                            {
+                                "quantity": "10+",
+                                "price": "$13.7286"
+                            },
+                            {
+                                "quantity": "25+",
+                                "price": "$13.5345"
+                            },
+                            {
+                                "quantity": "100+",
+                                "price": "$13.2787"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "body_material": "Polyolefin",
+                    "color": "Black"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 4,
+                "url": "https://www.arrow.com/en/products/tyb25m/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYB25M - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYB25M",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Polyamide 6/6 Natural 45mm 220N Box",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/c57e918f227f38dfe179d3d5db0ace677affa7a3/254572192322200_ty523mhead_tr1datasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1000",
+                "minimum_order_quantity_total_price": "$88.20",
+                "total_stock": "23,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "23,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2519+",
+                            "manufacturer_lead_time": "1 week",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.0882"
+                            },
+                            {
+                                "quantity": "2000+",
+                                "price": "$0.0874"
+                            },
+                            {
+                                "quantity": "3000+",
+                                "price": "$0.0865"
+                            },
+                            {
+                                "quantity": "4000+",
+                                "price": "$0.0863"
+                            },
+                            {
+                                "quantity": "5000+",
+                                "price": "$0.0819"
+                            },
+                            {
+                                "quantity": "10000+",
+                                "price": "$0.0745"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "style": "Standard Locking",
+                    "color": "Natural",
+                    "body_material": "Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "45",
+                    "tensile_strength_(n)": "220(Min)",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Box",
+                    "product_length_(mm)": "186"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 6,
+                "url": "https://www.arrow.com/en/products/hsb750/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "HSB750 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "HSB750",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink IP60 Tubing Polyolefin Black Thin Box",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/1a94b2a15e5675d39dd18b5e6cdf1dc07bc49ab8/chs-kit_hs_blk.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$15.15",
+                "total_stock": "7",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "7",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2512+",
+                            "manufacturer_lead_time": "10 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$15.1482"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "IP60 Tubing",
+                    "body_material": "Polyolefin",
+                    "color": "Black",
+                    "shrink_wall_type": "Thin",
+                    "dielectric_strength_(v/mm)": "20K",
+                    "inside_diameter_before_shrinking_(mm)": "1.6",
+                    "inside_diameter_after_shrinking_(mm)": "0.8",
+                    "minimum_operating_temperature_(\u00b0c)": "-55",
+                    "maximum_operating_temperature_(\u00b0c)": "125",
+                    "packaging": "Box",
+                    "product_thickness_(mm)": "0.4",
+                    "factory_product_length_(mm)": "12000",
+                    "shrink_ratio": "2:1"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 7,
+                "url": "https://www.arrow.com/en/products/tc814-tb/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "TC814-TB - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TC814-TB",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Mounting Base Nylon 6/6 Natural Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/ca789e1e8ee0683e098f1faa307a7dc022fe04c/1667395349005700_tc814tb_tr1datasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "United States of America"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.50",
+                "total_stock": "500",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "500",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "7001+",
+                            "manufacturer_lead_time": "60 weeks",
+                            "country_of_origin": "United States of America"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.4977"
+                            },
+                            {
+                                "quantity": "500+",
+                                "price": "$0.4858"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "Unknown",
+                    "ppap": "Unknown",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Mounting Base",
+                    "color": "Natural",
+                    "body_material": "Nylon 6/6",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "19.05",
+                    "product_depth_(mm)": "9.53",
+                    "product_height_(mm)": "5"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 8,
+                "url": "https://www.arrow.com/en/products/tbm0750/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "TBM0750 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TBM0750",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink Tubing",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/6d49fb50e320e1ae1eec4266884f3d7aef5e02df/chs-kit_hs_blk_195x195.jpg"
+                ],
+                "country_of_origin": [
+                    "Canada"
+                ],
+                "minimum_order_quantity": "10",
+                "minimum_order_quantity_total_price": "$98.66",
+                "total_stock": "15",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "15",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "+",
+                            "manufacturer_lead_time": "10 weeks",
+                            "country_of_origin": "Canada"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "10+",
+                                "price": "$9.8663"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 9,
+                "url": "https://www.arrow.com/en/products/rsk-flag-b4/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "RSK-FLAG-B4 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "RSK-FLAG-B4",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories RSK Connector Copper",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/4fd90b136ae8b42f33c5dd1b9bcdacd5664bb9fa/rskflag.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.34",
+                "total_stock": "7",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "7",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2302+",
+                            "manufacturer_lead_time": "54 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.3432"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "LTB",
+                    "type": "RSK Connector",
+                    "body_material": "Copper"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 10,
+                "url": "https://www.arrow.com/en/products/gsc287/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Connectors",
+                    "Connector Other",
+                    "Connector Terminals",
+                    "GSC287 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "GSC287",
+                "product_name": "Connector Terminals",
+                "product_description": "Crimp Sleeve Terminal Soft Bronze 8.3mm Tin",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/2eaa551d723aee10aa9617e99309476de35240d/gsc-194.jpg"
+                ],
+                "country_of_origin": [
+                    "United States of America"
+                ],
+                "minimum_order_quantity": "242",
+                "minimum_order_quantity_total_price": "$148.49",
+                "total_stock": "1,946",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,946",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2411+",
+                            "manufacturer_lead_time": "20 weeks",
+                            "country_of_origin": "United States of America"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "242+",
+                                "price": "$0.6136"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Crimp Sleeve Terminal",
+                    "termination_method": "Crimp",
+                    "body_orientation": "Straight",
+                    "plating": "Tin",
+                    "insulation": "Non-Insulated",
+                    "product_length_(mm)": "8.3",
+                    "product_depth_(mm)": "6.35",
+                    "mounting": "Cable Mount"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 11,
+                "url": "https://www.arrow.com/en/products/gsc415/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Connectors",
+                    "Connector Other",
+                    "Connector Terminals",
+                    "GSC415 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "GSC415",
+                "product_name": "Connector Terminals",
+                "product_description": "Sleeve Soft Bronze Blue 6.35mm Tin Carton",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/2eaa551d723aee10aa9617e99309476de35240d/gsc-194.jpg"
+                ],
+                "country_of_origin": [
+                    "United States of America"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$1.06",
+                "total_stock": "1,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2033+",
+                            "manufacturer_lead_time": "30 weeks",
+                            "country_of_origin": "United States of America"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$1.0592"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Sleeve",
+                    "termination_method": "Crimp",
+                    "body_orientation": "Straight",
+                    "plating": "Tin",
+                    "insulation": "Non-Insulated",
+                    "packaging": "Carton",
+                    "product_weight_(g)": "1.361",
+                    "product_length_(mm)": "6.35",
+                    "product_depth_(mm)": "11.76",
+                    "color": "Blue",
+                    "mounting": "Cable Mount"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 13,
+                "url": "https://www.arrow.com/en/products/pig0301-0-d/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "PIG0301-0-D - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "PIG0301-0-D",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink Polyolefin Black",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/1a94b2a15e5675d39dd18b5e6cdf1dc07bc49ab8/chs-kit_hs_blk.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$23.31",
+                "total_stock": "5",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "5",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "+",
+                            "manufacturer_lead_time": "30 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$23.3112"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "body_material": "Polyolefin",
+                    "color": "Black"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 14,
+                "url": "https://www.arrow.com/en/products/pig2408-0-d/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "PIG2408-0-D - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "PIG2408-0-D",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink for Cables",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/1a94b2a15e5675d39dd18b5e6cdf1dc07bc49ab8/chs-kit_hs_blk.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "9",
+                "minimum_order_quantity_total_price": "$191.28",
+                "total_stock": "36",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "36",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2319+",
+                            "manufacturer_lead_time": "10 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "9+",
+                                "price": "$21.2533"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 15,
+                "url": "https://www.arrow.com/en/products/tyht25m/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYHT25M - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYHT25M",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Nylon 4/6 Light Green 45mm 222N Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/9b40f1809edb0520f87da392c9558ca79693ffa6/1668694145869600_tyht25m_pidatasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "United States of America"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.47",
+                "total_stock": "3,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "3,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2435+",
+                            "manufacturer_lead_time": "131 weeks",
+                            "country_of_origin": "United States of America"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.4738"
+                            },
+                            {
+                                "quantity": "500+",
+                                "price": "$0.4632"
+                            },
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.4559"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Standard Locking",
+                    "color": "Light Green",
+                    "body_material": "Nylon 4/6",
+                    "maximum_bundle_diameter_(mm)": "45",
+                    "tensile_strength_(n)": "222",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "150",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "186",
+                    "product_depth_(mm)": "4.7"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 16,
+                "url": "https://www.arrow.com/en/products/ty524mr/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY524MR - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY524MR",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Tie 30Lb 5.5 Nat Nylon 2-Pc",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/c57e918f227f38dfe179d3d5db0ace677affa7a3/254572192322200_ty523mhead_tr1datasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.04",
+                "total_stock": "100",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "100",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2334+",
+                            "manufacturer_lead_time": "20 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.0400"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 17,
+                "url": "https://www.arrow.com/en/products/ty125-40-39-100/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY125-40-39-100 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY125-40-39-100",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Cable Tie Nylon/Polyamide 6.6 Natural 31.75mm 180N",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/29bd6ad5ba6893e2478eb57236d1bb66eb6253fa/tf_3_g_standard_0_ph_wh_195x195.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1585",
+                "minimum_order_quantity_total_price": "$67.20",
+                "total_stock": "1,585",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,585",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2320+",
+                            "manufacturer_lead_time": "60 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1585+",
+                                "price": "$0.0424"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Supplier Unconfirmed",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Cable Tie",
+                    "color": "Natural",
+                    "body_material": "Nylon/Polyamide 6.6",
+                    "maximum_bundle_diameter_(mm)": "31.75",
+                    "tensile_strength_(n)": "180",
+                    "product_depth_(mm)": "141.48",
+                    "product_height_(mm)": "1.17"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 18,
+                "url": "https://www.arrow.com/en/products/ts1435hf/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TS1435HF - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TS1435HF",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Flame Retardant Polyamide 6/6 White 36mm 180N Bag",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/537212075310aa102e277eb4aa3bbd925c503d9e/ty30040_cm1.jpg"
+                ],
+                "country_of_origin": [
+                    "Thailand"
+                ],
+                "minimum_order_quantity": "1500",
+                "minimum_order_quantity_total_price": "$112.95",
+                "total_stock": "1,900",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,900",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "+",
+                            "manufacturer_lead_time": "60 weeks",
+                            "country_of_origin": "Thailand"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1500+",
+                                "price": "$0.0753"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Flame Retardant",
+                    "color": "White",
+                    "body_material": "Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "36",
+                    "tensile_strength_(n)": "180",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bag",
+                    "product_length_(mm)": "140",
+                    "product_depth_(mm)": "3.5"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 19,
+                "url": "https://www.arrow.com/en/products/tc376/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "TC376 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TC376",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Stand-Off Bracket Nylon/Polyamide 6.6 Natural Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/57b4cf4f2663e7336334c02e9c91a482d29b5588/1668632224845600_tc375_ca2ph_1datasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Great Britain"
+                ],
+                "minimum_order_quantity": "100",
+                "minimum_order_quantity_total_price": "$170.91",
+                "total_stock": "200",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "200",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2307+",
+                            "manufacturer_lead_time": "56 weeks",
+                            "country_of_origin": "Great Britain"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "100+",
+                                "price": "$1.7091"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Stand-Off Bracket",
+                    "color": "Natural",
+                    "body_material": "Nylon/Polyamide 6.6",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "44.45",
+                    "product_depth_(mm)": "17.5",
+                    "product_height_(mm)": "17"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 20,
+                "url": "https://www.arrow.com/en/products/m20m16m/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "M20M16M - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "M20M16M",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Conduit Reducer With Round Form Nickel Plated Brass Metallic",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/c507d8ac63b32f1c7b725036319f80eab9effbed/167301057029395_m16m12m_pa1.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "63",
+                "minimum_order_quantity_total_price": "$115.51",
+                "total_stock": "100",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "100",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2244+",
+                            "manufacturer_lead_time": "4 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "63+",
+                                "price": "$1.8335"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Conduit Reducer With Round Form",
+                    "color": "Metallic",
+                    "body_material": "Nickel Plated Brass",
+                    "minimum_operating_temperature_(\u00b0c)": "-60",
+                    "maximum_operating_temperature_(\u00b0c)": "200"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 21,
+                "url": "https://www.arrow.com/en/products/nvnv-m160-10/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "NVNV-M160-10 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "NVNV-M160-10",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Connector-Straight Polyamide Black",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/e74f81fc6456cad17df40a8f823b470c4e89a6b6/nvnzm323s8_pa1_3d.jpg"
+                ],
+                "country_of_origin": [
+                    "Switzerland"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$9.19",
+                "total_stock": "10",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "10",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2504+",
+                            "manufacturer_lead_time": "4 weeks",
+                            "country_of_origin": "Switzerland"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$9.1943"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "Unknown",
+                    "ppap": "Unknown",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Connector-Straight",
+                    "color": "Black",
+                    "body_material": "Polyamide",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "135",
+                    "product_diameter_(mm)": "12",
+                    "product_length_(mm)": "40"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 24,
+                "url": "https://www.arrow.com/en/products/2522/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "2522 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "2522",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Liquidtight Strain Relief Zinc Die Cast Metallic",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/77109bfe0b5da025fa3708c3264ed9e2cf1a8a14/2516_tc1.jpg"
+                ],
+                "country_of_origin": [
+                    "Canada"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$2.56",
+                "total_stock": "19",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "19",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2241+",
+                            "manufacturer_lead_time": "7 weeks",
+                            "country_of_origin": "Canada"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$2.5567"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Liquidtight Strain Relief",
+                    "color": "Metallic",
+                    "body_material": "Zinc Die Cast",
+                    "product_diameter_(mm)": "29.36",
+                    "product_length_(mm)": "42.86"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 25,
+                "url": "https://www.arrow.com/en/products/hsb375-c/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "HSB375-C - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "HSB375-C",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink for Cables",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/15cdc0b2ff43f0751e71a76043c0c8e47cb0bbd7/chs-kit_hs_clr.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "10",
+                "minimum_order_quantity_total_price": "$101.29",
+                "total_stock": "13",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "13",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2316+",
+                            "manufacturer_lead_time": "10 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "10+",
+                                "price": "$10.1291"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 27,
+                "url": "https://www.arrow.com/en/products/tc140/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "TC140 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TC140",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Saddle Support Base Nylon 6/6 Natural Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/cabf79e38729489305c0e54e6bb640c22818bcaa/tc5141_tr1_1.jpg"
+                ],
+                "country_of_origin": [
+                    "Great Britain"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.46",
+                "total_stock": "411",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "411",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2412+",
+                            "manufacturer_lead_time": "25 weeks",
+                            "country_of_origin": "Great Britain"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.4640"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "type": "Saddle Support Base",
+                    "color": "Natural",
+                    "body_material": "Nylon 6/6",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bulk"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 28,
+                "url": "https://www.arrow.com/en/products/ty125-40-100/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY125-40-100 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY125-40-100",
+                "product_name": "Cable Ties",
+                "product_description": "Ty-Fast Cable Ties",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/f14580b48137200123f9df5d102d8be6ddc32cb1/1669422209560700_ty_series_ty-fast_nat_pidatasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "26051",
+                "minimum_order_quantity_total_price": "$263.12",
+                "total_stock": "98,300",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "98,300",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2138+",
+                            "manufacturer_lead_time": "60 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "26051+",
+                                "price": "$0.0101"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 29,
+                "url": "https://www.arrow.com/en/products/ty200-40/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY200-40 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY200-40",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Nylon 6/6 Natural Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/9109499c800b7ff6b9ed1bb84e6b2798e0093313/1669121790675400_tf_3_g_standard_0_ph_whdatasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.02",
+                "total_stock": "1,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2303+",
+                            "manufacturer_lead_time": "60 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.0219"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "LTB",
+                    "style": "Standard Locking",
+                    "color": "Natural",
+                    "body_material": "Nylon 6/6",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "203.2",
+                    "product_depth_(mm)": "3.55"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 31,
+                "url": "https://www.arrow.com/en/products/tyb25mx/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYB25MX - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYB25MX",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Nylon/Polyamide 6/6 Black 48mm 222N",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/9dc13addbf6e45dd135cd6e770eb254d7e58df01/tyc25mx_tr1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1000",
+                "minimum_order_quantity_total_price": "$60.00",
+                "total_stock": "1,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2429+",
+                            "manufacturer_lead_time": "1 week",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.0600"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "color": "Black",
+                    "body_material": "Nylon/Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "48",
+                    "tensile_strength_(n)": "222",
+                    "minimum_operating_temperature_(\u00b0c)": "-60",
+                    "maximum_operating_temperature_(\u00b0c)": "105",
+                    "product_length_(mm)": "183",
+                    "product_depth_(mm)": "4.9",
+                    "product_height_(mm)": "1.09"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 32,
+                "url": "https://www.arrow.com/en/products/tyb23mx/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYB23MX - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYB23MX",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Nylon/Polyamide 6/6 Black 16mm 80N",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/f4426b09b50208ab9a125ac7f51fe8f11e7fc1b/ty523mx_tr1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "4388",
+                "minimum_order_quantity_total_price": "$116.28",
+                "total_stock": "30,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "30,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2519+",
+                            "manufacturer_lead_time": "3 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "4388+",
+                                "price": "$0.0265"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "color": "Black",
+                    "body_material": "Nylon/Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "16",
+                    "tensile_strength_(n)": "80",
+                    "minimum_operating_temperature_(\u00b0c)": "-60",
+                    "maximum_operating_temperature_(\u00b0c)": "105",
+                    "product_length_(mm)": "92",
+                    "product_depth_(mm)": "2.3",
+                    "product_height_(mm)": "1"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 33,
+                "url": "https://www.arrow.com/en/products/ty23mfr/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY23MFR - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY23MFR",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Polyamide 6/6 Natural 16mm 80N Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/80612e45a197a64a8f41f98f14f888eef843e0ed/1667128307957000_ty23mfr_pidatasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1000",
+                "minimum_order_quantity_total_price": "$320.50",
+                "total_stock": "1,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2410+",
+                            "manufacturer_lead_time": "14 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.3205"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "style": "Standard Locking",
+                    "color": "Natural",
+                    "body_material": "Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "16",
+                    "tensile_strength_(n)": "80",
+                    "minimum_operating_temperature_(\u00b0c)": "-20",
+                    "maximum_operating_temperature_(\u00b0c)": "65",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "92",
+                    "product_depth_(mm)": "3.6"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 35,
+                "url": "https://www.arrow.com/en/products/ra49v/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Connectors",
+                    "Connector Other",
+                    "Connector Terminals",
+                    "RA49V - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "RA49V",
+                "product_name": "Connector Terminals",
+                "product_description": "NYLON-INSULATED RING TERMINALS",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/52dbd888efcdccce301a432680b95e88ec1f2a93/metric_rav_rbv_rcv_sk2_ph.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.36",
+                "total_stock": "500",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "500",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "1916+",
+                            "manufacturer_lead_time": "45 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.3581"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "maximum_voltage_rating": "600000V",
+                    "color": "Red"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 36,
+                "url": "https://www.arrow.com/en/products/hsb125/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "HSB125 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "HSB125",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink Polyolefin Black",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/1a94b2a15e5675d39dd18b5e6cdf1dc07bc49ab8/chs-kit_hs_blk.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "8",
+                "minimum_order_quantity_total_price": "$115.64",
+                "total_stock": "36",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "36",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2223+",
+                            "manufacturer_lead_time": "30 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "8+",
+                                "price": "$14.4553"
+                            },
+                            {
+                                "quantity": "10+",
+                                "price": "$13.8216"
+                            },
+                            {
+                                "quantity": "25+",
+                                "price": "$13.6263"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "body_material": "Polyolefin",
+                    "color": "Black"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 37,
+                "url": "https://www.arrow.com/en/products/tyb25m/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYB25M - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYB25M",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Polyamide 6/6 Natural 45mm 220N Box",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/c57e918f227f38dfe179d3d5db0ace677affa7a3/254572192322200_ty523mhead_tr1datasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1000",
+                "minimum_order_quantity_total_price": "$88.20",
+                "total_stock": "23,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "23,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2519+",
+                            "manufacturer_lead_time": "1 week",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.0882"
+                            },
+                            {
+                                "quantity": "2000+",
+                                "price": "$0.0874"
+                            },
+                            {
+                                "quantity": "3000+",
+                                "price": "$0.0865"
+                            },
+                            {
+                                "quantity": "4000+",
+                                "price": "$0.0863"
+                            },
+                            {
+                                "quantity": "5000+",
+                                "price": "$0.0819"
+                            },
+                            {
+                                "quantity": "10000+",
+                                "price": "$0.0745"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "style": "Standard Locking",
+                    "color": "Natural",
+                    "body_material": "Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "45",
+                    "tensile_strength_(n)": "220(Min)",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Box",
+                    "product_length_(mm)": "186"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 38,
+                "url": "https://www.arrow.com/en/products/ty27m-2/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY27M-2 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY27M-2",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Tie 120Lb 13in Red Nylon 2-Pc",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/d0e56c29f5980e07e4d6990a1863f455a6831d1/tr_3_s_colour_0_ph_red.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "371",
+                "minimum_order_quantity_total_price": "$131.30",
+                "total_stock": "482",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "482",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2247+",
+                            "manufacturer_lead_time": "20 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "371+",
+                                "price": "$0.3539"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "packaging": "Bulk"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 39,
+                "url": "https://www.arrow.com/en/products/ty300-40-100/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY300-40-100 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY300-40-100",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Self Locking Polyamide 6/6 Natural 76mm 180N Ty-Fast\u00ae Bag",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/f14580b48137200123f9df5d102d8be6ddc32cb1/1669422209560700_ty_series_ty-fast_nat_pidatasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "800",
+                "minimum_order_quantity_total_price": "$29.84",
+                "total_stock": "800",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "800",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2140+",
+                            "manufacturer_lead_time": "75 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "800+",
+                                "price": "$0.0373"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Self Locking",
+                    "color": "Natural",
+                    "body_material": "Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "76",
+                    "tensile_strength_(n)": "180",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bag",
+                    "product_length_(mm)": "290",
+                    "tradename": "Ty-Fast\u00ae"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 40,
+                "url": "https://www.arrow.com/en/products/ty23mx/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY23MX - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY23MX",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Nylon 6/6 Black 15.87mm 80N Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/80c76104447c8502b1e4af4b35f3fb15d8b1a504/ty23mxa_tr1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "4000",
+                "minimum_order_quantity_total_price": "$103.60",
+                "total_stock": "4,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "4,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2507+",
+                            "manufacturer_lead_time": "66 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "4000+",
+                                "price": "$0.0259"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "Yes",
+                    "ppap": "Unknown",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "style": "Standard Locking",
+                    "color": "Black",
+                    "body_material": "Nylon 6/6",
+                    "maximum_bundle_diameter_(mm)": "15.87",
+                    "tensile_strength_(n)": "80",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "91.94",
+                    "product_depth_(mm)": "2.36"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 41,
+                "url": "https://www.arrow.com/en/products/ty400-50-100/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY400-50-100 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY400-50-100",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Cable Tie Polyamide Natural 101.6mm 222N",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/e5cd2c2836be35adf075cd2be182d1d5cbf12aec/4556ty30040_cm1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1700",
+                "minimum_order_quantity_total_price": "$110.84",
+                "total_stock": "3,200",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "3,200",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2412+",
+                            "manufacturer_lead_time": "60 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1700+",
+                                "price": "$0.0652"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Cable Tie",
+                    "color": "Natural",
+                    "body_material": "Polyamide",
+                    "maximum_bundle_diameter_(mm)": "101.6",
+                    "tensile_strength_(n)": "222",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "product_length_(mm)": "365.8",
+                    "product_depth_(mm)": "4.7"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 43,
+                "url": "https://www.arrow.com/en/products/srpe-6-9/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "SRPE-6-9 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "SRPE-6-9",
+                "product_name": "Cable Accessories",
+                "product_description": "Accessories for Cables",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/754f11b7e58b9471c3cd4bcb1ec2e022ecd7c764/3946srpe7509c_cm1.jpg"
+                ],
+                "country_of_origin": [
+                    "Thailand"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$6.35",
+                "total_stock": "20",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "20",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "+",
+                            "manufacturer_lead_time": "35 weeks",
+                            "country_of_origin": "Thailand"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$6.3458"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 44,
+                "url": "https://www.arrow.com/en/products/hsb750/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "HSB750 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "HSB750",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink IP60 Tubing Polyolefin Black Thin Box",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/1a94b2a15e5675d39dd18b5e6cdf1dc07bc49ab8/chs-kit_hs_blk.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$15.15",
+                "total_stock": "7",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "7",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2512+",
+                            "manufacturer_lead_time": "10 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$15.1482"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "IP60 Tubing",
+                    "body_material": "Polyolefin",
+                    "color": "Black",
+                    "shrink_wall_type": "Thin",
+                    "dielectric_strength_(v/mm)": "20K",
+                    "inside_diameter_before_shrinking_(mm)": "1.6",
+                    "inside_diameter_after_shrinking_(mm)": "0.8",
+                    "minimum_operating_temperature_(\u00b0c)": "-55",
+                    "maximum_operating_temperature_(\u00b0c)": "125",
+                    "packaging": "Box",
+                    "product_thickness_(mm)": "0.4",
+                    "factory_product_length_(mm)": "12000",
+                    "shrink_ratio": "2:1"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 45,
+                "url": "https://www.arrow.com/en/products/tyhb23m/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYHB23M - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYHB23M",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Tie Wrap Polyamide 6/6 Natural",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/b1de2fa86681a03122cce2ad57e13e142e81d9b9/4566tyh525m_tr1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "11",
+                "minimum_order_quantity_total_price": "$0.66",
+                "total_stock": "3,011",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "3,011",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2510+",
+                            "manufacturer_lead_time": "44 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "11+",
+                                "price": "$0.0599"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Tie Wrap",
+                    "color": "Natural",
+                    "body_material": "Polyamide 6/6",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "product_length_(mm)": "92"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 46,
+                "url": "https://www.arrow.com/en/products/ty100-18x-c/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TY100-18X-C - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY100-18X-C",
+                "product_name": "Cable Ties",
+                "product_description": "UV-Resistant Cable Ties",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/be88d381ec8f64911d3a90b157e738bd62bafe12/9paa00000135609_195x195.jpg"
+                ],
+                "country_of_origin": [
+                    "China"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.02",
+                "total_stock": "14,300",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "14,300",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2440+",
+                            "manufacturer_lead_time": "4 weeks",
+                            "country_of_origin": "China"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.0176"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 47,
+                "url": "https://www.arrow.com/en/products/ty524mr-ndt/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Assemblies",
+                    "Unclassified Cable Assemblies",
+                    "TY524MR-NDT - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TY524MR-NDT",
+                "product_name": "Cable Assembly Other",
+                "product_description": "Detectable Cable Tie, Bright Blue Polyamide Nylon 6.6",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/2d91a5fedb0e3d7af590667f6cb077d16c7528de/ndtseries_blu_pi_195x195.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$0.18",
+                "total_stock": "300",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "300",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2517+",
+                            "manufacturer_lead_time": "36 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$0.1835"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eccn_(us)": "EAR99",
+                    "color": "Blue"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 48,
+                "url": "https://www.arrow.com/en/products/tc5344a/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "TC5344A - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TC5344A",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Mounting Base Nylon 6/6 Natural",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/b243b9f7712514422de650c272b017e413c8f5dd/1667729782916600_tc5344a_pidatasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "United States of America"
+                ],
+                "minimum_order_quantity": "244",
+                "minimum_order_quantity_total_price": "$116.17",
+                "total_stock": "400",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "400",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2411+",
+                            "manufacturer_lead_time": "25 weeks",
+                            "country_of_origin": "United States of America"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "244+",
+                                "price": "$0.4761"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "Mounting Base",
+                    "color": "Natural",
+                    "body_material": "Nylon 6/6",
+                    "minimum_operating_temperature_(\u00b0c)": "0",
+                    "maximum_operating_temperature_(\u00b0c)": "65",
+                    "product_length_(mm)": "19.05",
+                    "product_depth_(mm)": "19.05",
+                    "mounting": "Adhesive"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 49,
+                "url": "https://www.arrow.com/en/products/rc63v/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Connectors",
+                    "Connector Other",
+                    "Connector Terminals",
+                    "RC63V - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "RC63V",
+                "product_name": "Connector Terminals",
+                "product_description": "Yellow Fully Insulated Nylon Discon",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/52dbd888efcdccce301a432680b95e88ec1f2a93/metric_rav_rbv_rcv_sk2_ph.jpg"
+                ],
+                "country_of_origin": [
+                    "Japan"
+                ],
+                "minimum_order_quantity": "288",
+                "minimum_order_quantity_total_price": "$116.06",
+                "total_stock": "350",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "350",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2223+",
+                            "manufacturer_lead_time": "24 weeks",
+                            "country_of_origin": "Japan"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "288+",
+                                "price": "$0.4030"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "color": "Yellow"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 50,
+                "url": "https://www.arrow.com/en/products/tc142/thomas-betts",
+                "location": [
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "TC142 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TC142",
+                "product_name": "Cable Accessories",
+                "product_description": "Cable Accessories Mounting Base Nylon 6/6 Natural Bulk",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/de3062eaf6411464018977d62e293d932b5f8be8/1667133216180200_tc142_pidatasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Great Britain"
+                ],
+                "minimum_order_quantity": "281",
+                "minimum_order_quantity_total_price": "$121.39",
+                "total_stock": "1,399",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "1,399",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2516+",
+                            "manufacturer_lead_time": "25 weeks",
+                            "country_of_origin": "Great Britain"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "269+",
+                                "price": "$0.4320"
+                            },
+                            {
+                                "quantity": "500+",
+                                "price": "$0.4277"
+                            },
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.4234"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "hts": "3926.90.99.89",
+                    "type": "Mounting Base",
+                    "color": "Natural",
+                    "body_material": "Nylon 6/6",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Bulk",
+                    "product_length_(mm)": "23.41",
+                    "product_depth_(mm)": "14.3"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 51,
+                "url": "https://www.arrow.com/en/products/srpe-6-9/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Fastener Accessories",
+                    "SRPE-6-9 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "SRPE-6-9",
+                "product_name": "Cable Accessories",
+                "product_description": "Accessories for Cables",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/754f11b7e58b9471c3cd4bcb1ec2e022ecd7c764/3946srpe7509c_cm1.jpg"
+                ],
+                "country_of_origin": [
+                    "Thailand"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$6.35",
+                "total_stock": "20",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "20",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "+",
+                            "manufacturer_lead_time": "35 weeks",
+                            "country_of_origin": "Thailand"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$6.3458"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 52,
+                "url": "https://www.arrow.com/en/products/hsb750/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Heat Shrink Tubing",
+                    "HSB750 - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "HSB750",
+                "product_name": "Heat Shrink",
+                "product_description": "Heat Shrink IP60 Tubing Polyolefin Black Thin Box",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/1a94b2a15e5675d39dd18b5e6cdf1dc07bc49ab8/chs-kit_hs_blk.jpg"
+                ],
+                "country_of_origin": [
+                    "Germany"
+                ],
+                "minimum_order_quantity": "1",
+                "minimum_order_quantity_total_price": "$15.15",
+                "total_stock": "7",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "7",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2512+",
+                            "manufacturer_lead_time": "10 weeks",
+                            "country_of_origin": "Germany"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1+",
+                                "price": "$15.1482"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "type": "IP60 Tubing",
+                    "body_material": "Polyolefin",
+                    "color": "Black",
+                    "shrink_wall_type": "Thin",
+                    "dielectric_strength_(v/mm)": "20K",
+                    "inside_diameter_before_shrinking_(mm)": "1.6",
+                    "inside_diameter_after_shrinking_(mm)": "0.8",
+                    "minimum_operating_temperature_(\u00b0c)": "-55",
+                    "maximum_operating_temperature_(\u00b0c)": "125",
+                    "packaging": "Box",
+                    "product_thickness_(mm)": "0.4",
+                    "factory_product_length_(mm)": "12000",
+                    "shrink_ratio": "2:1"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 53,
+                "url": "https://www.arrow.com/en/products/tyb232m/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYB232M - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYB232M",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Standard Locking Polyamide 6/6 Natural 50mm 80N Box",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/c57e918f227f38dfe179d3d5db0ace677affa7a3/254572192322200_ty523mhead_tr1datasheet_200.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "1000",
+                "minimum_order_quantity_total_price": "$69.60",
+                "total_stock": "7,000",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "7,000",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2427+",
+                            "manufacturer_lead_time": "2 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "1000+",
+                                "price": "$0.0696"
+                            },
+                            {
+                                "quantity": "2000+",
+                                "price": "$0.0674"
+                            },
+                            {
+                                "quantity": "3000+",
+                                "price": "$0.0667"
+                            },
+                            {
+                                "quantity": "4000+",
+                                "price": "$0.0662"
+                            },
+                            {
+                                "quantity": "5000+",
+                                "price": "$0.0659"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Standard Locking",
+                    "color": "Natural",
+                    "body_material": "Polyamide 6/6",
+                    "maximum_bundle_diameter_(mm)": "50",
+                    "tensile_strength_(n)": "80(Min)",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "packaging": "Box",
+                    "product_length_(mm)": "203",
+                    "product_depth_(mm)": "2.4"
+                }
+            }
+        ]
+    },
+    {
+        "product": [
+            {
+                "id": 54,
+                "url": "https://www.arrow.com/en/products/tyhb23m/thomas-betts",
+                "location": [
+                    "Back",
+                    "Home",
+                    "Categories",
+                    "Wire and Cable",
+                    "Cable Management Accessories",
+                    "Cable Ties",
+                    "TYHB23M - ABB Installation Products, Inc"
+                ],
+                "company_name": "ABB Installation Products, Inc",
+                "part_number": "TYHB23M",
+                "product_name": "Cable Ties",
+                "product_description": "Cable Ties, Tie Wrap Polyamide 6/6 Natural",
+                "image_links": [
+                    "https://static6.arrow.com/aropdfconversion/arrowimages/b1de2fa86681a03122cce2ad57e13e142e81d9b9/4566tyh525m_tr1.jpg"
+                ],
+                "country_of_origin": [
+                    "Hungary"
+                ],
+                "minimum_order_quantity": "11",
+                "minimum_order_quantity_total_price": "$0.66",
+                "total_stock": "3,011",
+                "shipper_details": [
+                    {
+                        "name": "IN STOCK",
+                        "service_fee": "",
+                        "shipping": "Ships in 2 days",
+                        "stock": "3,011",
+                        "specifications": {
+                            "ships_from": "Netherlands",
+                            "date_code": "2510+",
+                            "manufacturer_lead_time": "44 weeks",
+                            "country_of_origin": "Hungary"
+                        },
+                        "price_tiers": [
+                            {
+                                "quantity": "11+",
+                                "price": "$0.0599"
+                            }
+                        ]
+                    }
+                ],
+                "product_technical_specifications": {
+                    "automotive": "No",
+                    "ppap": "No",
+                    "eu_rohs": "Compliant",
+                    "eccn_(us)": "EAR99",
+                    "part_status": "Active",
+                    "style": "Tie Wrap",
+                    "color": "Natural",
+                    "body_material": "Polyamide 6/6",
+                    "minimum_operating_temperature_(\u00b0c)": "-40",
+                    "maximum_operating_temperature_(\u00b0c)": "85",
+                    "product_length_(mm)": "92"
+                }
+            }
+        ]
+    }
+]

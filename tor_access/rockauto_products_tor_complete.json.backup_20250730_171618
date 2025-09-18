@@ -1,0 +1,4458 @@
+{
+  "scrape_session": {
+    "timestamp": "2025-07-30T16:38:35.007544",
+    "total_urls": 24363,
+    "base_url": "https://www.rockauto.com",
+    "save_interval": 5,
+    "delay": 3,
+    "log_file": "logs/rockauto_tor_complete_scraper_20250730_163810.log",
+    "tor_enabled": true,
+    "headless": false,
+    "includes_pricing": true,
+    "includes_images": true,
+    "successful_scrapes": 80,
+    "failed_scrapes": 0,
+    "processed_urls": 80,
+    "last_updated": "2025-07-30T17:14:59.310450",
+    "resumed_at": "2025-07-30T16:43:29.546898"
+  },
+  "products": [
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:38:53.006430",
+      "status": "success",
+      "response_time": 18.0,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "BLACKHAT"
+        },
+        "header_description": "Unstructured Cap; Black",
+        "product_description": "Wear your RockAuto pride with a RockAuto Hat! Unstructured fit, mid profile, unwashed, chino cottonBlack hat with silver stitching detailAdjustable velcro closureEmbroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": null,
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/blackHat_19_FR.jpg",
+          "https://www.rockauto.com/info/999/blackHat_19_BK.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "BLACKHAT",
+          "price": "€4.76",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:39:05.153387",
+      "status": "success",
+      "response_time": 9.13,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B1"
+        },
+        "header_description": "12\" Cuffed Beanie; Heather Charcoal",
+        "product_description": "Keep warm in this RockAuto branded beanie! Offered in both fleece lined and unlined options, this comfortable beanie is the perfect addition to your cooler weather wardrobe. Features: 100% acrylic exterior12\" cuffed beanie fits all head sizes without pullingLined option: 100% polyester fleeceAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B1-U",
+          "B1-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B1L_9-27.jpg",
+          "https://www.rockauto.com/info/999/B1L-2_9-27.jpg",
+          "https://www.rockauto.com/info/999/B1U_9-27.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B1",
+          "price": "Choose Lining Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.81)",
+              "package": "Unlined",
+              "total_price": "(€7.81)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Fleece Lined",
+              "total_price": "(€8.62)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108561&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:43:46.389492",
+      "status": "success",
+      "response_time": 16.84,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B2"
+        },
+        "header_description": "12\" Cuffed Beanie; Heather Navy",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, unlined beanie is the perfect addition to your cooler weather wardrobe. Features: 50/50 acrylic/polyester12\" cuffed beanie fits all head sizes without pullingAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B2-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B2U_9-27-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B2",
+          "price": "€7.81",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108565&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:02.558961",
+      "status": "success",
+      "response_time": 13.16,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B3"
+        },
+        "header_description": "12\" Cuffed Beanie; Maroon",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, unlined beanie is the perfect addition to your cooler weather wardrobe. Features: 100% acrylic exterior12\" cuffed beanie fits all head sizes without pullingAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B3-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B3U_9-27-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B3",
+          "price": "€7.81",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16215297&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:15.513655",
+      "status": "success",
+      "response_time": 9.94,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B4"
+        },
+        "header_description": "12\" Cuffed Beanie; Black",
+        "product_description": "Keep warm in this RockAuto branded beanie! Offered in both jersey lined and unlined options, this comfortable beanie is the perfect addition to your cooler weather wardrobe.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B4-JL",
+          "B4-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/b4_10-2.jpg",
+          "https://www.rockauto.com/info/999/b4Wliner_10-2.jpg",
+          "https://www.rockauto.com/info/999/b4Lined_10-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B4",
+          "price": "Choose Lining Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.81)",
+              "package": "Unlined",
+              "total_price": "(€7.81)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Jersey Lined",
+              "total_price": "(€8.62)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16215301&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:33.500840",
+      "status": "success",
+      "response_time": 14.96,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B5"
+        },
+        "header_description": "12\" Cuffed Beanie; Navy",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, jersey lined beanie is the perfect addition to your cooler weather wardrobe.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B5-JL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/b5_10-2.jpg",
+          "https://www.rockauto.com/info/999/b5Wliner_10-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B5",
+          "price": "€8.62",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16317845&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:44:42.015116",
+      "status": "success",
+      "response_time": 5.5,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H3"
+        },
+        "header_description": "Midweight Hoodie; 55/45 Blend; Army Heather",
+        "product_description": "Keep warm in this RockAuto-branded hoodie! This hoodie is a great addition to your cooler weather wardrobe. It features a midweight material with a jersey-lined hood, and front pouch pocket for comfort and warmth.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H3-XL",
+          "H3-L",
+          "H3-M",
+          "H3-2XL",
+          "H3-3XL",
+          "H3-4XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H3.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H3",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€15.56)",
+              "package": "Medium",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "Large",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "XL",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€17.46)",
+              "package": "2XL",
+              "total_price": "(€17.46)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "3XL",
+              "total_price": "(€18.41)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "4XL",
+              "total_price": "(€18.41)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16317849&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:44:49.460476",
+      "status": "success",
+      "response_time": 4.43,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H4"
+        },
+        "header_description": "Midweight Hoodie; 70/30 Blend; Storm Blue",
+        "product_description": "Keep warm in this RockAuto-branded hoodie! This hoodie is a great addition to your cooler weather wardrobe. It features a midweight material with a jersey-lined hood, and front pouch pocket for comfort and warmth.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H4-M",
+          "H4-L",
+          "H4-XL",
+          "H4-2XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H4.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H4",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€15.56)",
+              "package": "Medium",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "Large",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "XL",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€17.46)",
+              "package": "2XL",
+              "total_price": "(€17.46)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16322133&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:44:56.970738",
+      "status": "success",
+      "response_time": 4.49,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H5"
+        },
+        "header_description": "Midweight Hoodie; 80/20 Blend; Maroon",
+        "product_description": "Keep warm in this RockAuto-branded hoodie! This hoodie is a great addition to your cooler weather wardrobe. It features a midweight material with a jersey-lined hood, and front pouch pocket for comfort and warmth.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H5-4XL",
+          "H5-3XL",
+          "H5-2XL",
+          "H5-XL",
+          "H5-L",
+          "H5-M}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H5.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H5",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€15.56)",
+              "package": "Medium",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "Large",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€15.56)",
+              "package": "XL",
+              "total_price": "(€15.56)"
+            },
+            {
+              "price": "(€17.46)",
+              "package": "2XL",
+              "total_price": "(€17.46)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "3XL",
+              "total_price": "(€18.41)"
+            },
+            {
+              "price": "(€18.41)",
+              "package": "4XL",
+              "total_price": "(€18.41)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15104205&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:45:04.934054",
+      "status": "success",
+      "response_time": 4.95,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H1"
+        },
+        "header_description": "Lightweight Hoodie; 100% Ringspun Cotton; Black",
+        "product_description": "Wear your RockAuto pride with a RockAuto Lightweight Hoodie! This hoodie is great for year-round comfort, indoors and outdoors! It features lightweight material comparable to a long-sleeve T-Shirt, with the added benefits of a hood and front pocket. Throw your hoodie over a RockAuto T-Shirt, layer it with a jacket or wear it solo -- this versatile hoodie is a comfortable and stylish addition to your wardrobe! Features: RockAuto screen printed logo on front and back4.5 oz. 100% ring-spun cottonSlim fitUnlined hoodSplit stitch double needle sewing1x1 ribbing at cuffs & waistbandPouch pocketTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H1-3XL",
+          "H1-S",
+          "H1-2XL",
+          "H1-XL",
+          "H1-L",
+          "H1-M}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H1.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H1",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€16.59)",
+              "package": "Small",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Medium",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Large",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "XL",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "2XL",
+              "total_price": "(€18.49)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "3XL",
+              "total_price": "(€18.49)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15104209&cc=0&pt=1002098",
+      "scraped_at": "2025-07-30T16:45:12.574166",
+      "status": "success",
+      "response_time": 4.61,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "H2"
+        },
+        "header_description": "Lightweight Hoodie; 60/40 Blend; Classic Navy Heather",
+        "product_description": "Wear your RockAuto pride with a RockAuto Lightweight Hoodie! This hoodie is great for year-round comfort, indoors and outdoors! It features lightweight material comparable to a long-sleeve T-Shirt, with the added benefits of a hood and front pocket. Throw your hoodie over a RockAuto T-Shirt, layer it with a jacket or wear it solo -- this versatile hoodie is a comfortable and stylish addition to your wardrobe! Features: RockAuto screen printed logo on front and back60/40 cotton/polyester blend jerseySlim fitUnlined hoodSplit stitch double needle sewing1x1 ribbing at cuffs & waistbandPouch pocketTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "H2-3XL",
+          "H2-2XL",
+          "H2-M",
+          "H2-S",
+          "H2-XL",
+          "H2-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/H2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "H2",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€16.59)",
+              "package": "Small",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Medium",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "Large",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€16.59)",
+              "package": "XL",
+              "total_price": "(€16.59)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "2XL",
+              "total_price": "(€18.49)"
+            },
+            {
+              "price": "(€18.49)",
+              "package": "3XL",
+              "total_price": "(€18.49)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=9097025&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:22.205169",
+      "status": "success",
+      "response_time": 6.61,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T1"
+        },
+        "header_description": "Gray; Short-Sleeved; 50/50 Blend; (Tall sizes available!)",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is a 50% Polyester / 50% Cotton blend with screen printed logo on the front and back. The color is Dark Heather. Preshrunk jersey knitMoisture-wicking propertiesSeamless double-needle 7/8\" collarTaped neck and shouldersDouble-needle sleeve and bottom hems",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T1-M",
+          "T1-L",
+          "T1-XL",
+          "T1-2XL",
+          "T1-3XL",
+          "T1-S",
+          "T1-2XLT",
+          "T1-4XL",
+          "T1-XLT",
+          "T1-LT}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T1-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T1",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€5.47)",
+              "package": "Small",
+              "total_price": "(€5.47)"
+            },
+            {
+              "price": "(€5.47)",
+              "package": "Large",
+              "total_price": "(€5.47)"
+            },
+            {
+              "price": "(€5.47)",
+              "package": "XL",
+              "total_price": "(€5.47)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "Large - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "XL - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.38)",
+              "package": "2XL",
+              "total_price": "(€7.38)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "3XL",
+              "total_price": "(€8.34)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "4XL",
+              "total_price": "(€8.34)"
+            },
+            {
+              "price": "(€9.24)",
+              "package": "2XL - Tall",
+              "total_price": "(€9.24)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=10512261&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:29.970183",
+      "status": "success",
+      "response_time": 4.74,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T2"
+        },
+        "header_description": "Blue; Short-Sleeved; 65/35 Blend",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is a 65% Polyester / 35% Cotton blend with screen printed logo on the front and back. The color is Heather Sport Royal. Preshrunk jersey knitMoisture-wicking propertiesSeamless double-needle 7/8\" collarTaped neck and shouldersDouble-needle sleeve and bottom hems",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T2-S",
+          "T2-L",
+          "T2-3XL",
+          "T2-M",
+          "T2-XL",
+          "T2-2XL",
+          "T2-4XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T2-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T2",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€5.48)",
+              "package": "Small",
+              "total_price": "(€5.48)"
+            },
+            {
+              "price": "(€5.48)",
+              "package": "Medium",
+              "total_price": "(€5.48)"
+            },
+            {
+              "price": "(€5.48)",
+              "package": "XL",
+              "total_price": "(€5.48)"
+            },
+            {
+              "price": "(€7.38)",
+              "package": "2XL",
+              "total_price": "(€7.38)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "3XL",
+              "total_price": "(€8.34)"
+            },
+            {
+              "price": "(€8.34)",
+              "package": "4XL",
+              "total_price": "(€8.34)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=14919165&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:38.433748",
+      "status": "success",
+      "response_time": 5.45,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T3"
+        },
+        "header_description": "Black; Short-Sleeved; 50/50 Blend; (Tall sizes available!)",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt!\nThis RockAuto T-Shirt is a 50% Polyester / 50% Cotton blend with screen printed logo on the front and back. The color is Black. Features: Preshrunk jersey knitMoisture-wicking propertiesSeamless double-needle 7/8\" collarTaped neck and shouldersDouble-needle sleeve and bottom hems",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T3-XL",
+          "T3-M",
+          "T3-2XLT",
+          "T3-XLT",
+          "T3-3XL",
+          "T3-2XL",
+          "T3-S",
+          "T3-L",
+          "T3-LT",
+          "T3-4XL",
+          "}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T3-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T3",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€5.58)",
+              "package": "Small",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€5.58)",
+              "package": "Medium",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€5.58)",
+              "package": "Large",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€5.58)",
+              "package": "XL",
+              "total_price": "(€5.58)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "Large - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.10)",
+              "package": "XL - Tall",
+              "total_price": "(€7.10)"
+            },
+            {
+              "price": "(€7.48)",
+              "package": "2XL",
+              "total_price": "(€7.48)"
+            },
+            {
+              "price": "(€8.43)",
+              "package": "3XL",
+              "total_price": "(€8.43)"
+            },
+            {
+              "price": "(€8.43)",
+              "package": "4XL",
+              "total_price": "(€8.43)"
+            },
+            {
+              "price": "(€9.24)",
+              "package": "2XL - Tall",
+              "total_price": "(€9.24)"
+            },
+            {
+              "price": "(€9.81)",
+              "package": "3XL - Tall",
+              "total_price": "(€9.81)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138777&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:45:54.013740",
+      "status": "success",
+      "response_time": 12.56,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T10"
+        },
+        "header_description": "Charcoal/Black; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)",
+        "product_description": "Keep it comfortable with this Raglan Style RockAuto shirt! Featuring black 3/4 length raglan sleeves and neck, with matching logo ink, this dark-toned shirt is perfect for working under the car, or going out on a cool day! Features: 40% Recycled Polyester, 60% Combed Ring Spun CottonRelaxed fit, side seamed bodyClassic width, rib collar3/4 raglan sleeves for unrestricted movementTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T10-S}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T10-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T10",
+          "price": "€9.54",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138773&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:01.966504",
+      "status": "success",
+      "response_time": 4.91,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T9"
+        },
+        "header_description": "White/Black; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)",
+        "product_description": "Keep it classic with this RockAuto Baseball Shirt! Featuring contrasting colors on the 3/4 length raglan sleeves and neck, with matching logo ink, this traditional tee is comfortable and stylish! Features: 40% Recycled Polyester, 60% Combed Ring Spun CottonRelaxed fit, side seamed bodyContrasting, classic width, rib collar3/4 raglan sleeves for unrestricted movementTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T9-2XL",
+          "T9-M}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T9-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T9",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€9.54)",
+              "package": "Medium",
+              "total_price": "(€9.54)"
+            },
+            {
+              "price": "(€11.44)",
+              "package": "2XL",
+              "total_price": "(€11.44)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138781&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:17.762709",
+      "status": "success",
+      "response_time": 12.78,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T11"
+        },
+        "header_description": "Heather Bone/Heather Army; 3/4 Length Sleeve; 40/60 Blend; (Limited to Stock On Hand)",
+        "product_description": "Keep it comfortable with this Raglan Style RockAuto shirt! Featuring Heather Army 3/4 length raglan sleeves and neck, with black logo ink, this neutral-toned shirt is perfect for working under the car, or going out on a cool day! Features: 40% Recycled Polyester, 60% Combed Ring Spun CottonRelaxed fit, side seamed bodyClassic width, rib collar3/4 raglan sleeves for unrestricted movementTear away label",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T11-2XL}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T11-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T11",
+          "price": "€11.44",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15521065&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:25.362125",
+      "status": "success",
+      "response_time": 4.58,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T3C"
+        },
+        "header_description": "Dark Chocolate; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Dark Chocolate, with Light Grey screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T3C-M",
+          "T3C-S",
+          "T3C-L",
+          "T3C-XL",
+          "T3C-2XL",
+          "T3C-3XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T3C-28.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T3C",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.19)",
+              "package": "Small",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Medium",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Large",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "XL",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€9.10)",
+              "package": "2XL",
+              "total_price": "(€9.10)"
+            },
+            {
+              "price": "(€10.05)",
+              "package": "3XL",
+              "total_price": "(€10.05)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=14922125&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:33.142323",
+      "status": "success",
+      "response_time": 4.76,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T4"
+        },
+        "header_description": "Maroon; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Maroon, with Light Grey screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T4-3XL",
+          "T4-2XL",
+          "T4-XL",
+          "T4-M",
+          "T4-S",
+          "T4-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T4-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T4",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.19)",
+              "package": "Small",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Medium",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Large",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "XL",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€9.10)",
+              "package": "2XL",
+              "total_price": "(€9.10)"
+            },
+            {
+              "price": "(€10.05)",
+              "package": "3XL",
+              "total_price": "(€10.05)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15001073&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:40.875588",
+      "status": "success",
+      "response_time": 4.72,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T6"
+        },
+        "header_description": "Forest Green; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Forest Green, with Light Grey screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T6-3XL",
+          "T6-XL",
+          "T6-L",
+          "T6-M",
+          "T6-S",
+          "T6-2XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T6.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T6",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.19)",
+              "package": "Small",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Medium",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "Large",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€7.19)",
+              "package": "XL",
+              "total_price": "(€7.19)"
+            },
+            {
+              "price": "(€9.10)",
+              "package": "2XL",
+              "total_price": "(€9.10)"
+            },
+            {
+              "price": "(€10.05)",
+              "package": "3XL",
+              "total_price": "(€10.05)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=14922129&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:49.038068",
+      "status": "success",
+      "response_time": 5.09,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T5"
+        },
+        "header_description": "Sand; Short-Sleeved; 100% Combed Ringspun Cotton",
+        "product_description": "Wear your RockAuto pride with a RockAuto T-Shirt! This RockAuto T-Shirt is made from 100% combed ringspun cotton, for ultimate comfort. The shirt color is Sand, with orange screen printed logos on the front (top left corner) and back. 4.3 oz., 100% combed ringspun cotton in fine jerseyTear-away label1\"x1\" baby rib-knit set-in collarPreshrunk",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T5-2XL",
+          "T5-XL",
+          "T5-M",
+          "T5-S",
+          "T5-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T5-727.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T5",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.30)",
+              "package": "Small",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€7.30)",
+              "package": "Medium",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€7.30)",
+              "package": "Large",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€7.30)",
+              "package": "XL",
+              "total_price": "(€7.30)"
+            },
+            {
+              "price": "(€9.20)",
+              "package": "2XL",
+              "total_price": "(€9.20)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15138765&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:46:56.680204",
+      "status": "success",
+      "response_time": 4.62,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T7"
+        },
+        "header_description": "White/Black; Short-Sleeved Ringer Shirt; 100% Ringspun Cotton; (Limited to Stock On Hand)",
+        "product_description": "Keep it classic with this RockAuto Ringer Shirt! Featuring contrasting color bands on the sleeves and neck, with matching logo ink, this Ringer Shirt is both comfortable and stylish! Features: 4.3 oz., 100% Combed Ring-Spun CottonCrew Neck, Classic Fit3/4\" Double Fold Binding At Neckline And Sleeve",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T7-S",
+          "T7-M}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/T7-104.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T7",
+          "price": "€9.51",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Small",
+              "total_price": "Small"
+            },
+            {
+              "price": "",
+              "package": "Medium",
+              "total_price": "Medium"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15521069&cc=0&pt=256",
+      "scraped_at": "2025-07-30T16:47:05.169169",
+      "status": "success",
+      "response_time": 5.47,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "T3R"
+        },
+        "header_description": "Deep Red; Long-Sleeved; 100% Polyester",
+        "product_description": "Lightweight, roomy and highly breathable, these moisture-wicking, long-sleeved tees feature PosiCharge technology to lock in color and prevent logos from fading. The shirt color is Deep Red, with Light Grey screen printed logos on the front (top left corner) and back. Features & Benefits: 3.8-ounce, 100% polyester interlock with PosiCharge technologyRemovable tag for comfortSet-in sleeves",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "T3R-2XL",
+          "T3R-3XL",
+          "T3R-S",
+          "T3R-M",
+          "T3R-L",
+          "T3R-XL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/T13-26.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "T3R",
+          "price": "Choose Size Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€8.62)",
+              "package": "Small",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Medium",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Large",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "XL",
+              "total_price": "(€8.62)"
+            },
+            {
+              "price": "(€10.53)",
+              "package": "2XL",
+              "total_price": "(€10.53)"
+            },
+            {
+              "price": "(€11.48)",
+              "package": "3XL",
+              "total_price": "(€11.48)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=1285405&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:13.281881",
+      "status": "success",
+      "response_time": 5.09,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERTVAR"
+        },
+        "header_description": "Custom Amount Gift Certificate(Choose a format, and then update the \"Price\" field in the shopping cart.)",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERTVARE",
+          "GIFTCERTVARP}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_CSTM.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERTVAR",
+          "price": "€0.87",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368849&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:20.711529",
+      "status": "success",
+      "response_time": 4.41,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT25"
+        },
+        "header_description": "$25 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT25E",
+          "GIFTCERT25P}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_25.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT25",
+          "price": "€21.64",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368850&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:28.333562",
+      "status": "success",
+      "response_time": 4.59,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT50"
+        },
+        "header_description": "$50 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT50E",
+          "GIFTCERT50P}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_50.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT50",
+          "price": "€43.29",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368851&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:36.788956",
+      "status": "success",
+      "response_time": 5.44,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT75"
+        },
+        "header_description": "$75 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT75P",
+          "GIFTCERT75E}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_75.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT75",
+          "price": "€64.93",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=368852&cc=0&pt=260",
+      "scraped_at": "2025-07-30T16:47:45.087809",
+      "status": "success",
+      "response_time": 5.28,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "GIFTCERT100"
+        },
+        "header_description": "$100 Gift Certificate",
+        "product_description": "RockAuto Gift Certificates are the perfect gift for the car enthusiast in your life. They are easy to buy and even easier to use! Features & Benefits: Available in Paper and Email format, to fit any deadlinePaper: 5.25\" x 6.5\" color printed Gift CertificateEmail: Electronic Gift Certificate, delivered via email (one email per certificate)Available in popular preset values and custom values, to fit any budgetEasy to use toward any purchase on RockAuto.comCarry no fees Using Your RockAuto Gift Certificate To use your gift certificate, select \"Gift Certificate\" as your Payment Method and enter the code in the \"Code\" line of the check out page. Select \"Add Payment\" and the system will apply the gift certificate to your order. Gift certificates are not redeemable for cash and cannot be returned for a refund. We are not responsible for lost or stolen gift certificates. Each gift certificate is assigned a code which the recipient can use when entering an order. Guard your code carefully, so no one else learns it and purchases parts with your gift!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "GIFTCERT100P",
+          "GIFTCERT100E}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/GCcat_100.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "GIFTCERT100",
+          "price": "€86.57",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "",
+              "package": "Email (free shipping)",
+              "total_price": "shipping)"
+            },
+            {
+              "price": "",
+              "package": "Paper Copy (regular shipping costs apply)",
+              "total_price": "apply)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=2961354&cc=0&pt=1001191",
+      "scraped_at": "2025-07-30T16:48:00.512537",
+      "status": "success",
+      "response_time": 12.41,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "LANYARD"
+        },
+        "header_description": "5/8\" Heavy Duty Polyester Silk Screen Lanyard with RockAuto Logo",
+        "product_description": "Attention California Customers - Warning: This product can expose you to chemicals including Nickel, which is known to the State of California to cause cancer. For more information go to www.P65Warnings.ca.gov.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "PURPLE#WHITE}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/lanyard.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "LANYARD",
+          "price": "€1.13",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=1272469&cc=0&pt=1000000",
+      "scraped_at": "2025-07-30T16:48:17.247916",
+      "status": "success",
+      "response_time": 13.72,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "MAGPACK"
+        },
+        "header_description": "Set of 5 Random RockAuto Collector Magnets",
+        "product_description": "Features & Benefits: Random selection of 5 Collector Series Magnets to help complete your collection.Collector Series number and vehicle details printed on magnet.Feature real customers' cars, fixed with parts from RockAuto.com. What Are RockAuto Collector Series Magnets? For years, RockAuto has been featuring customers' cars on our Collector Series Magnets, and including one inside the shipping box with most customers' orders. They are real cars that are still on the road today, thanks to their owners' loving care and parts purchased on RockAuto.com. We regularly issue batches of new magnets in limited quantities so more customers get a chance to have their cars in the magnet limelight. We hope all customers have fun receiving the magnets with their orders and expanding their magnet collection! If you purchase parts from RockAuto.com, we would like to give you the opportunity to have your car or truck possibly featured on a RockAuto Collector Magnet! New, old, import, domestic, daily driver, trailer queen, classic, antique, we want to see them all! Tips & Instructions for Submitting Pictures of Your Car View the Full Collection of Collector Series Magnets",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": null,
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/MagnetPack.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "MAGPACK",
+          "price": "€1.08",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=2867487&cc=0&pt=1001187",
+      "scraped_at": "2025-07-30T16:48:33.513084",
+      "status": "success",
+      "response_time": 13.22,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "WINDOWDECAL"
+        },
+        "header_description": "5.5\" x 2\" Static Cling Window Decal (White on Clear Vinyl)",
+        "product_description": "Decal Features: Screen Printed For Indoor and Outdoor DurabilityRemovable Clear Static Cling VinylStatic On Face Of Sticker",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "DECAL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/Window-Cling.jpg",
+          "https://www.rockauto.com/info/999/2867487.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "WINDOWDECAL",
+          "price": "€0.60",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=2867484&cc=0&pt=1001187",
+      "scraped_at": "2025-07-30T16:48:49.746582",
+      "status": "success",
+      "response_time": 13.21,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "BUMPERDECAL"
+        },
+        "header_description": "7.5\" x 2.5\" Bumper Sticker (Ultra Blue on White)",
+        "product_description": "Bumper Sticker Features: White Removable Vinyl BackingScreen Printed For Indoor and Outdoor DurabilityLong Lasting Color",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "DECAL}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/Bumper-Sticker.jpg",
+          "https://www.rockauto.com/info/999/2867484.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "BUMPERDECAL",
+          "price": "€0.86",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=3472857&cc=0&pt=1001187",
+      "scraped_at": "2025-07-30T16:49:06.090615",
+      "status": "success",
+      "response_time": 13.33,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "BUMPERDECAL2"
+        },
+        "header_description": "11.5\" x 3.75\" Bumper Sticker (Ultra Blue on White)",
+        "product_description": "Bumper Sticker Features: White Removable Vinyl BackingScreen Printed For Indoor and Outdoor DurabilityLong Lasting Color",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": null,
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/BUMPERDECAL2.jpg",
+          "https://www.rockauto.com/info/999/3472857.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "BUMPERDECAL2",
+          "price": "€0.86",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16702137&cc=0&pt=1001873",
+      "scraped_at": "2025-07-30T16:49:25.155345",
+      "status": "success",
+      "response_time": 16.05,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "R20E"
+        },
+        "header_description": "20 oz. Essential RTIC Tumbler",
+        "product_description": "Keep your drinks hot or cold for longer with this 20 oz. Essential RTIC Tumbler, featuring an engraved RockAuto logo! The Essential Tumbler is designed for great taste on the go, is easy to clean, and the engraved logo won't fade or peel off.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "R20E-N}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/16702137_1.jpg",
+          "https://www.rockauto.com/info/999/16702137_4.jpg",
+          "https://www.rockauto.com/info/999/16702137_3.jpg",
+          "https://www.rockauto.com/info/999/16702137_2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "R20E",
+          "price": "€11.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16338925&cc=0&pt=1001873",
+      "scraped_at": "2025-07-30T16:49:44.090083",
+      "status": "success",
+      "response_time": 15.92,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "R30E"
+        },
+        "header_description": "30 oz. Essential RTIC Tumbler",
+        "product_description": "Keep your drinks hot or cold for longer with this 30 oz. Essential RTIC Tumbler, featuring an engraved RockAuto logo! The Essential Tumbler is designed for great taste on the go, is easy to clean, and the engraved logo won't fade or peel off.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "R30E-B}"
+        ],
+        "warranty_info": null,
+        "images": [
+          "https://www.rockauto.com/info/999/RticBlack.jpg",
+          "https://www.rockauto.com/info/999/16338925-_4.jpg",
+          "https://www.rockauto.com/info/999/16338925_3.jpg",
+          "https://www.rockauto.com/info/999/16338925-_2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "R30E",
+          "price": "€13.46",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=101270&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:50:02.667921",
+      "status": "success",
+      "response_time": 15.52,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "6012"
+        },
+        "header_description": "SportLine; 29/32\" x 33 3/8\"",
+        "product_description": "Specially designed for mini-bikes, all-terrain vehicles, golf carts, vintage \n snowmobiles and other recreational vehicles that utilize a continuously variable \n speed transmission. Retains dependability throughout wide range of speed and load variations. Low temperature flexibility helps assure smooth vehicle operation.Reinforced with aramid fibers for extra strength on higher horsepower, \n high speed recreational application drives. NOTE: Do not use Sportline Belts as timing belts.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "100201",
+          "11137",
+          "187202",
+          "2937225",
+          "4711",
+          "60547",
+          "704039",
+          "817202",
+          "82069",
+          "900044",
+          "900047",
+          "900391",
+          "B1034",
+          "SV103",
+          "XL2 Show Fewer"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/5710-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/5710-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "6012",
+          "price": "€6.50",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 6012",
+          "specifications": {
+            "Angle": "32",
+            "Application Type": "Power Sports",
+            "Belt Material": "EPDM",
+            "Cord Material": "Polyester",
+            "Cross Section Designation": "RSV-R",
+            "Effective Length (IN)": "33.38",
+            "Effective Length (MM)": "848",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "33.58",
+            "Outside Circumference (MM)": "853",
+            "Top Width (IN)": ".92",
+            "Top Width (MM)": "23",
+            "Type": "Snowmobile CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:50:18.915353",
+      "status": "success",
+      "response_time": 13.22,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "6013"
+        },
+        "header_description": "SportLine; 29/32\" x 36 3/4\"",
+        "product_description": "Specially designed for mini-bikes, all-terrain vehicles, golf carts, vintage \n snowmobiles and other recreational vehicles that utilize a continuously variable \n speed transmission. Retains dependability throughout wide range of speed and load variations. Low temperature flexibility helps assure smooth vehicle operation.Reinforced with aramid fibers for extra strength on higher horsepower, \n high speed recreational application drives. NOTE: Do not use Sportline Belts as timing belts.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3211010",
+          "590111071",
+          "A9330"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/5710-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/5710-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "6013",
+          "price": "€20.60",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 6013",
+          "specifications": {
+            "Angle": "30",
+            "Application Type": "Power Sports",
+            "Belt Material": "EPDM",
+            "Cord Material": "Polyester",
+            "Cross Section Designation": "RVS-R",
+            "Effective Length (IN)": "36.75",
+            "Effective Length (MM)": "933",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "36.94",
+            "Outside Circumference (MM)": "938",
+            "Top Width (IN)": ".92",
+            "Top Width (MM)": "23",
+            "Type": "Snowmobile CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784733&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:50:34.395058",
+      "status": "success",
+      "response_time": 12.45,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2006"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "1012289",
+          "1336",
+          "300623",
+          "704041"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv03.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2006",
+          "price": "€30.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2006",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "36.741",
+            "Outside Circumference (MM)": "933.222",
+            "Thickness (IN)": ".386",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "0.922",
+            "Top Width (MM)": "23.419"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784742&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:50:49.369352",
+      "status": "success",
+      "response_time": 11.95,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2023"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "590111071"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2023_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2023",
+          "price": "€30.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2023",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "36.525",
+            "Outside Circumference (MM)": "927.735",
+            "Thickness (IN)": ".550",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "0.906",
+            "Top Width (MM)": "23.013"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=12873533&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:51:13.121907",
+      "status": "success",
+      "response_time": 20.73,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "93G3865"
+        },
+        "header_description": "G-Force Continuously Variable Transmission (CVT) Belt; 15/16\" x 39 3/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "23100LLJ3E00"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/01G2748-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/01G2748-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "93G3865",
+          "price": "€32.71",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 93G3865",
+          "specifications": {
+            "Angle": "32",
+            "Belt Material": "Chloroprene",
+            "Bottom Material": "Yes",
+            "Color": "Black",
+            "Construction": "Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "39.323",
+            "Outside Circumference (MM)": "999",
+            "Top Width (IN)": ".934",
+            "Top Width (MM)": "24",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970700&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:51:30.469995",
+      "status": "success",
+      "response_time": 14.31,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "78G3640"
+        },
+        "header_description": "G-Force®; 25/32\" x 37 1/4\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3FA1764100",
+          "3FA176410000"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/01G2748-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/01G2748-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "78G3640",
+          "price": "€43.97",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 78G3640",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "37.25",
+            "Outside Circumference (MM)": "946",
+            "Top Width (IN)": ".781",
+            "Top Width (MM)": "20",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970706&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:51:48.081357",
+      "status": "success",
+      "response_time": 14.6,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "98G3541"
+        },
+        "header_description": "G-Force®; 31/32\" x 36 1/4\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3303782"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/01G2748-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/01G2748-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "98G3541",
+          "price": "€45.70",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 98G3541",
+          "specifications": {
+            "Angle": "30",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "36.25",
+            "Outside Circumference (MM)": "921",
+            "Top Width (IN)": ".969",
+            "Top Width (MM)": "25",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=12873173&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:52:05.741757",
+      "status": "success",
+      "response_time": 14.61,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "77G3158"
+        },
+        "header_description": "G-Force Continuously Variable Transmission (CVT) Belt; 25/32\" x 32 1/4\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0452496",
+          "23100KN76712"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/01G2748-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/01G2748-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "77G3158",
+          "price": "€53.66",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 77G3158",
+          "specifications": {
+            "Angle": "30",
+            "Belt Material": "Chloroprene",
+            "Bottom Material": "Yes",
+            "Color": "Black",
+            "Construction": "Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "32.253",
+            "Outside Circumference (MM)": "819",
+            "Top Width (IN)": ".769",
+            "Top Width (MM)": "20",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=101279&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:52:21.526732",
+      "status": "success",
+      "response_time": 12.77,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "6061"
+        },
+        "header_description": "SportLine; 5/8\" x 27 1/4\"",
+        "product_description": "Specially designed for mini-bikes, all-terrain vehicles, golf carts, vintage \n snowmobiles and other recreational vehicles that utilize a continuously variable \n speed transmission. Retains dependability throughout wide range of speed and load variations. Low temperature flexibility helps assure smooth vehicle operation.Reinforced with aramid fibers for extra strength on higher horsepower, \n high speed recreational application drives. NOTE: Do not use Sportline Belts as timing belts.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "17617"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/5710-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/5710-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "6061",
+          "price": "€12.41",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 6061",
+          "specifications": {
+            "Angle": "33",
+            "Application Type": "Power Sports",
+            "Belt Material": "EPDM",
+            "Cord Material": "Polyester",
+            "Cross Section Designation": "RSV-R",
+            "Effective Length (IN)": "27.36",
+            "Effective Length (MM)": "695",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "27.34",
+            "Outside Circumference (MM)": "694",
+            "Top Width (IN)": ".63",
+            "Top Width (MM)": "16",
+            "Type": "Snowmobile CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=101322&cc=0&pt=1001344",
+      "scraped_at": "2025-07-30T16:52:36.628173",
+      "status": "success",
+      "response_time": 12.06,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "6354"
+        },
+        "header_description": "SportLine; 25/32\" x 56 3/4\" (180 Teeth)",
+        "product_description": "Specially designed for mini-bikes, all-terrain vehicles, golf carts, vintage \n snowmobiles and other recreational vehicles that utilize a continuously variable \n speed transmission. Retains dependability throughout wide range of speed and load variations. Low temperature flexibility helps assure smooth vehicle operation.Reinforced with aramid fibers for extra strength on higher horsepower, \n high speed recreational application drives. NOTE: Do not use Sportline Belts as timing belts.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "320063541",
+          "7540246",
+          "754246",
+          "9540246"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/6354-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "6354",
+          "price": "€49.16",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 6354",
+          "specifications": {
+            "Application Type": "Lawn & Garden Equipment",
+            "Belt Material": "HCR",
+            "Cog Quantity": "180",
+            "Cord Material": "Fiberglass",
+            "Notched": "No",
+            "Pitch (IN)": ".315",
+            "Pitch (MM)": "8",
+            "Pitch Length (IN)": "56.75",
+            "Pitch Length (MM)": "1440",
+            "Profile Type": "Curvilinear (II)",
+            "Timing Marks": "No",
+            "Top Width (IN)": ".79",
+            "Top Width (MM)": "20",
+            "Type": "Industrial Synchronous Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784736&cc=0&pt=1001356",
+      "scraped_at": "2025-07-30T16:52:45.380651",
+      "status": "success",
+      "response_time": 5.7,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2007"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "1014081",
+          "1016203",
+          "1017188",
+          "1345"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2007_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2007",
+          "price": "€30.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€30.98)",
+              "package": "",
+              "total_price": "(€30.98)"
+            },
+            {
+              "price": "(€48.30)",
+              "package": "",
+              "total_price": "(€48.30)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2007",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "37.344",
+            "Outside Circumference (MM)": "948.538",
+            "Thickness (IN)": ".436",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.000",
+            "Top Width (MM)": "25.400"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4776978&cc=0&pt=1001356",
+      "scraped_at": "2025-07-30T16:53:02.598472",
+      "status": "success",
+      "response_time": 14.19,
+      "data": {
+        "header": {
+          "brand": "CONTINENTAL",
+          "part_number": "27GBS912"
+        },
+        "header_description": "CVT Belt; Effective Length 35.94\"; Top Width 1.057\"",
+        "product_description": "Extensive testing and development of state-of-the-art materials have created a unique forward design yet to be established in CVT belts today. \nElite is the only ATV belt manufacturer to use a Carbon Fiber Reinforcement (CFR) in the body of the belt, creating a unique belt sidewall material\nwith firm gripping action in the belt contact area. It provides positive traction for a precise, immediate response. The aggressive belt \nmaterial maximizes grip without sacrificing belt wear, allowing for a quick and clean throttle response and abuse resistance under load. Elite \nSport ATV belt's superior wear-resistant qualities are maintained, offering maximum belt life under all-terrain conditions. Features: CFR: A unique compound containing Carbon Fiber creates transverse rigidity in the belt, offering an abrasion-resistant \n\tsidewall for maximum belt life under adverse conditions.Aramid: A patented aramid cord minimizes stretch, creating a belt with stable length under load. This gives Elite Sport \n\tthe dimensional stability to carry horsepower while maintaining less stretch over the life of the belt.Fit: The key to designing an \"original equipment\" replacement belt is to correctly \"reengineer\" the belt by precisely \n\tduplicating its dimensions. A belt that is dimensionally correct will achieve approved acceleration and speed. Elite Sport with its \n\trequired top width, length and sidewall has been designed to maximize performance in the pulley.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": [
+          "Attention California Customers - N"
+        ],
+        "oem_numbers": [
+          "590110011"
+        ],
+        "warranty_info": {
+          "provider": "CONTINENTAL",
+          "duration": "12 Months"
+        },
+        "images": [
+          "https://www.rockauto.com/info/147/27GBS912_VIEW%201.jpg",
+          "https://www.rockauto.com/info/147/27GBS912_VIEW%202.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "CONTINENTAL",
+          "part_number": "27GBS912",
+          "price": "Out of Stock",
+          "package": "",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "CONTINENTAL 27GBS912",
+          "specifications": {
+            "Belt Length": "35.940\"",
+            "Belt Top Width": "1.057\""
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=12871569&cc=0&pt=1001521",
+      "scraped_at": "2025-07-30T16:53:22.297944",
+      "status": "success",
+      "response_time": 16.68,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "02G3470"
+        },
+        "header_description": "G-Force Continuously Variable Transmission (CVT) Belt; 1 1/32\" x 35 7/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "606136"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/02G3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "02G3470",
+          "price": "SEK442.44",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 02G3470",
+          "specifications": {
+            "Angle": "26",
+            "Belt Material": "Chloroprene",
+            "Bottom Material": "Yes",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "35.874",
+            "Outside Circumference (MM)": "911",
+            "Top Width (IN)": "1.02",
+            "Top Width (MM)": "26",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970370&cc=0&pt=1001521",
+      "scraped_at": "2025-07-30T16:53:43.079195",
+      "status": "success",
+      "response_time": 17.74,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "03G3470"
+        },
+        "header_description": "G-Force®; 1 1/32\" x 35 7/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "590110011"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/03G3470-1_ANG_A.jpg",
+          "https://www.rockauto.com/info/64/03G3470-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "03G3470",
+          "price": "SEK672.87",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 03G3470",
+          "specifications": {
+            "Angle": "26",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "35.875",
+            "Outside Circumference (MM)": "911",
+            "Top Width (IN)": "1.031",
+            "Top Width (MM)": "26",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785003&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:53:50.305098",
+      "status": "success",
+      "response_time": 4.19,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2009"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3639882",
+          "3639882A"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2009_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2009",
+          "price": "SEK345.06",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(SEK345.06)",
+              "package": "",
+              "total_price": "(SEK345.06)"
+            },
+            {
+              "price": "(SEK537.89)",
+              "package": "",
+              "total_price": "(SEK537.89)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2009",
+          "specifications": {
+            "Angle": "26 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "35.740",
+            "Outside Circumference (MM)": "907.796",
+            "Thickness (IN)": ".497",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.217",
+            "Top Width (MM)": "30.912"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784796&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:54:07.752813",
+      "status": "success",
+      "response_time": 14.4,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HPX2217"
+        },
+        "header_description": "ATV Belt HPX",
+        "product_description": "The Dayco® HPX (High Performance Extreme) ATV Belt is designed to dominate any type of terrain, from mud hole to rocky trails to hill climbs to desert treks, the Dayco® HPX ATV belt delivers unparalleled response. Features & Benefits: Constructed with extra strong p-aramid cord reinforcement and engineered fiber loaded polychloroprene rubber compounding this belt delivers the \"muscle\" and durability demanded by today's high performance engines and high performance enthusiasts.Tested under severe field conditions the Dayco® HPX ATV Belt has been proven to run cooler and to provide longer belt life than competitive belts. Dayco HPX Belts",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3201242",
+          "590110003",
+          "590111080",
+          "HPX2218",
+          "K590110003"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv06.jpg",
+          "https://www.rockauto.com/info/33/HPX2203Angle.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HPX2217",
+          "price": "SEK480.04",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HPX2217",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "33.438",
+            "Outside Circumference (MM)": "849.326",
+            "Thickness (IN)": ".550",
+            "Top Cog Type": "Shallow",
+            "Top Cogged": "Yes",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.141",
+            "Top Width (MM)": "28.982"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:54:23.221627",
+      "status": "success",
+      "response_time": 12.45,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2027"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "2760138F00"
+        ],
+        "warranty_info": {
+          "provider": "DAYCO",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2027_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2027",
+          "price": "SEK537.89",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2027",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "33.438",
+            "Outside Circumference (MM)": "849.326",
+            "Thickness (IN)": ".550",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.147",
+            "Top Width (MM)": "29.134"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784919&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:54:39.516439",
+      "status": "success",
+      "response_time": 13.28,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "XTX2243"
+        },
+        "header_description": "ATV Belt XTX",
+        "product_description": "Dayco® XTX (Extreme Torque) ATV Belts are engineered for monster machines powered by 800cc and above engines. Features & Benefits: The specially-formulated high temperature polycloroprene rubber, with the highest level of aramid fiber loading available, delivers track churning performance for the most aggressive riders.An innovative breakthrough design features deeper cogs on top and rounded cogs on the bottom for ultimate flexibility and longer belt life.The Dayco XTX belt offers quicker, more consistent throttle response and reduced slippage during the highest levels of torque.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0823228",
+          "23100PWB1900"
+        ],
+        "warranty_info": {
+          "provider": "DAYCO",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv09.jpg",
+          "https://www.rockauto.com/info/33/XTX2217Front.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "XTX2243",
+          "price": "SEK1,068.16",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO XTX2243",
+          "specifications": {
+            "Angle": "26 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "Yes",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "33.359",
+            "Outside Circumference (MM)": "847.319",
+            "Thickness (IN)": ".605",
+            "Top Cog Type": "Fine",
+            "Top Cogged": "Yes",
+            "Top Material": "Rubber",
+            "Top Width (IN)": "1.132",
+            "Top Width (MM)": "28.753"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=5015469&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:55:00.514806",
+      "status": "success",
+      "response_time": 17.98,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "13G3218"
+        },
+        "header_description": "G-Force®; 1 1/8 x 33 3/8; 1 1/8\" x 33 3/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3313898",
+          "3402664",
+          "K590110003"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/02G3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "13G3218",
+          "price": "SEK1,099.01",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 13G3218",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Chloroprene",
+            "Bottom Material": "Yes",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "33.375",
+            "Outside Circumference (MM)": "848",
+            "Top Width (IN)": "1.125",
+            "Top Width (MM)": "29",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970373&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:55:21.955991",
+      "status": "success",
+      "response_time": 18.41,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "11G3218"
+        },
+        "header_description": "G-Force®; 1 1/8\" x 33 3/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0823228",
+          "23100PWB1900"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/02G3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "11G3218",
+          "price": "SEK1,116.37",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 11G3218",
+          "specifications": {
+            "Angle": "26",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "33.375",
+            "Outside Circumference (MM)": "848",
+            "Top Width (IN)": "1.125",
+            "Top Width (MM)": "29",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970298&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:55:43.541090",
+      "status": "success",
+      "response_time": 18.54,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "11C3218"
+        },
+        "header_description": "G-Force® C12®; 1 1/8\" x 33 3/8\"",
+        "product_description": "Gates continues to lead the way in CVT belt innovation, technology and development for today's recreational and utility all-terrain equipment. In addition to the G-Force line, Gates now offers thisG-Force® C12CVT belt. The G-Force® C12 belt is engineered for drop-in performance and features exceptional strength, flexibility and durability. Features & Benefits: Strength:The first CVT belt utilizing a carbon tensile cord, combining minimal stretch with extraordinary strength.Flexibility:High performance neoprene with a trapezoidal top-notch and rounded bottom cog design maximizing heat control and flexibility.Durability:Carbon tensile cords are bonded with specially formulated adhesion gum to aramid fiber loaded rubber resulting in increased side-load resistance which prevents belt distortion and edge cord pullout.Performance:Carbon tensile cords provide optimal power transmission resulting in faster acceleration, improved throttle response and consistent shifting performance.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0823228",
+          "23100PWB1900"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/03C3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/03C3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/03C3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/03C3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "11C3218",
+          "price": "SEK1,260.99",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 11C3218",
+          "specifications": {
+            "Angle": "26",
+            "Belt Material": "Chloroprene",
+            "Bottom Material": "Yes",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Carbon",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "33.375",
+            "Outside Circumference (MM)": "848",
+            "Top Width (IN)": "1.125",
+            "Top Width (MM)": "29",
+            "Type": "Power Sport High Performance CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=5015466&cc=0&pt=1001346",
+      "scraped_at": "2025-07-30T16:56:03.457824",
+      "status": "success",
+      "response_time": 16.87,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "13C3218"
+        },
+        "header_description": "G-Force® C12®; 1 1/8\" x 33 3/8\"",
+        "product_description": "Gates continues to lead the way in CVT belt innovation, technology and development for today's recreational and utility all-terrain equipment. In addition to the G-Force line, Gates now offers thisG-Force® C12CVT belt. The G-Force® C12 belt is engineered for drop-in performance and features exceptional strength, flexibility and durability. Features & Benefits: Strength:The first CVT belt utilizing a carbon tensile cord, combining minimal stretch with extraordinary strength.Flexibility:High performance neoprene with a trapezoidal top-notch and rounded bottom cog design maximizing heat control and flexibility.Durability:Carbon tensile cords are bonded with specially formulated adhesion gum to aramid fiber loaded rubber resulting in increased side-load resistance which prevents belt distortion and edge cord pullout.Performance:Carbon tensile cords provide optimal power transmission resulting in faster acceleration, improved throttle response and consistent shifting performance.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3313898",
+          "3402664",
+          "K590110003"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/03C3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/03C3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/03C3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/03C3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "13C3218",
+          "price": "SEK1,270.63",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 13C3218",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Chloroprene",
+            "Bottom Material": "Yes",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Carbon",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "33.375",
+            "Outside Circumference (MM)": "848",
+            "Top Width (IN)": "1.125",
+            "Top Width (MM)": "29",
+            "Type": "Power Sport High Performance CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785033&cc=0&pt=1001352",
+      "scraped_at": "2025-07-30T16:56:19.018443",
+      "status": "success",
+      "response_time": 12.54,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2019"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "590111084"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2019_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2019",
+          "price": "SEK345.06",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2019",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "33.813",
+            "Outside Circumference (MM)": "858.851",
+            "Thickness (IN)": ".550",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.168",
+            "Top Width (MM)": "29.668"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785048&cc=0&pt=1001352",
+      "scraped_at": "2025-07-30T16:56:33.807431",
+      "status": "success",
+      "response_time": 11.77,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2027"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "2760138F00"
+        ],
+        "warranty_info": {
+          "provider": "DAYCO",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2027_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2027",
+          "price": "SEK537.89",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2027",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "33.438",
+            "Outside Circumference (MM)": "849.326",
+            "Thickness (IN)": ".550",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.147",
+            "Top Width (MM)": "29.134"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=5015538&cc=0&pt=1001352",
+      "scraped_at": "2025-07-30T16:56:53.615743",
+      "status": "success",
+      "response_time": 16.79,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "46G3596"
+        },
+        "header_description": "G-Force®; 1 15/32 x 37 1/8; 1 15/32\" x 37 1/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0823231"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/02G3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "46G3596",
+          "price": "SEK643.94",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 46G3596",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "37.125",
+            "Outside Circumference (MM)": "943",
+            "Top Width (IN)": "1.469",
+            "Top Width (MM)": "37",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970379&cc=0&pt=1001352",
+      "scraped_at": "2025-07-30T16:57:12.394458",
+      "status": "success",
+      "response_time": 15.72,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "19G3218"
+        },
+        "header_description": "G-Force®; 1 5/32\" x 33 3/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0823364",
+          "2760138F00",
+          "3201242",
+          "590110003",
+          "590110019",
+          "590111080",
+          "590111084",
+          "924161"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/19G3218-1_ANG_A.jpg",
+          "https://www.rockauto.com/info/64/19G3218-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "19G3218",
+          "price": "SEK672.87",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 19G3218",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "33.375",
+            "Outside Circumference (MM)": "848",
+            "Top Width (IN)": "1.167",
+            "Top Width (MM)": "30",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784901&cc=0&pt=1001352",
+      "scraped_at": "2025-07-30T16:57:21.030923",
+      "status": "success",
+      "response_time": 5.59,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "XTX2217"
+        },
+        "header_description": "ATV Belt XTX",
+        "product_description": "Dayco® XTX (Extreme Torque) ATV Belts are engineered for monster machines powered by 800cc and above engines. Features & Benefits: The specially-formulated high temperature polycloroprene rubber, with the highest level of aramid fiber loading available, delivers track churning performance for the most aggressive riders.An innovative breakthrough design features deeper cogs on top and rounded cogs on the bottom for ultimate flexibility and longer belt life.The Dayco XTX belt offers quicker, more consistent throttle response and reduced slippage during the highest levels of torque.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0823364",
+          "3201242",
+          "590110003",
+          "590111080",
+          "K590110003"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv07.jpg",
+          "https://www.rockauto.com/info/33/XTX2217Front.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "XTX2217",
+          "price": "SEK692.15",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(SEK692.15)",
+              "package": "",
+              "total_price": "(SEK692.15)"
+            },
+            {
+              "price": "(SEK1,068.16)",
+              "package": "",
+              "total_price": "(SEK1,068.16)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO XTX2217",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "33.375",
+            "Outside Circumference (MM)": "847.725",
+            "Thickness (IN)": ".605",
+            "Top Cog Type": "Deep",
+            "Top Cogged": "Yes",
+            "Top Material": "Rubber",
+            "Top Width (IN)": "1.165",
+            "Top Width (MM)": "29.591"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970376&cc=0&pt=1001352",
+      "scraped_at": "2025-07-30T16:57:47.219843",
+      "status": "success",
+      "response_time": 23.15,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "16G3332"
+        },
+        "header_description": "G-Force®; 1 5/32\" x 34 1/2\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "5UH1764100",
+          "5UH176410000",
+          "5UH1764101",
+          "5UH176410100"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/02G3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "16G3332",
+          "price": "SEK489.68",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 16G3332",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "34.5",
+            "Outside Circumference (MM)": "876",
+            "Top Width (IN)": "1.156",
+            "Top Width (MM)": "29",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=12872325&cc=0&pt=1001352",
+      "scraped_at": "2025-07-30T16:58:09.067384",
+      "status": "success",
+      "response_time": 18.83,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "48R4867"
+        },
+        "header_description": "G-Force Redline Continuously Variable Transmission (CVT) Belt; 1 5/32\" x 49 7/8\"",
+        "product_description": "Extensively lab and field-tested, G-Force RedLine CVT belts are engineered to handle the wildest rides in the dunes, deserts, mountains and on race tracks. Features & Benefits: Greater heat resistance and recovery, even under severe duty cycles.Optimized, patented EE compound maximizes axial stiffness enabling belts to run at higher continuous torques or loads.Innovative design results in better acceleration, higher top speeds, less speed ratio and energy loss in extreme off-road environments.Improved durability, crack and wear-resistance means a longer-lasting, high-performance power transmission belt for the most demanding applications.Reduced environmental risk — made without harmful chlorinated compounds.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "0823529"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/19R3982-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/19R3982-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/19R3982-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/19R3982-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "48R4867",
+          "price": "SEK991.99",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 48R4867",
+          "specifications": {
+            "Angle": "26",
+            "Belt Material": "EPDM",
+            "Bottom Material": "Yes",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "49.84",
+            "Outside Circumference (MM)": "1266",
+            "Pitch Length (IN)": "48.666",
+            "Pitch Length (MM)": "1236",
+            "Pitch Width (in)": "1.406",
+            "Pitch Width (mm)": "36",
+            "Thickness (IN)": ".627",
+            "Thickness (MM)": "15.9",
+            "Top Width (IN)": "1.482",
+            "Top Width (MM)": "37.6",
+            "Type": "Power Sport Specialty High Performance CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785000&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T16:58:16.685108",
+      "status": "success",
+      "response_time": 4.56,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2008"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3639467"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2008_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2008",
+          "price": "SEK345.06",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(SEK345.06)",
+              "package": "",
+              "total_price": "(SEK345.06)"
+            },
+            {
+              "price": "(SEK537.89)",
+              "package": "",
+              "total_price": "(SEK537.89)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2008",
+          "specifications": {
+            "Angle": "34 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "36.737",
+            "Outside Circumference (MM)": "933.120",
+            "Thickness (IN)": ".436",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.187",
+            "Top Width (MM)": "30.150"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785006&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T16:58:31.869403",
+      "status": "success",
+      "response_time": 12.14,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2010"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3639892"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2010_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2010",
+          "price": "SEK345.06",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2010",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "35.600",
+            "Outside Circumference (MM)": "904.240",
+            "Thickness (IN)": ".497",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30.176"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785024&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T16:58:39.214209",
+      "status": "success",
+      "response_time": 4.31,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2016"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "J174624100"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2016_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2016",
+          "price": "SEK345.06",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(SEK345.06)",
+              "package": "",
+              "total_price": "(SEK345.06)"
+            },
+            {
+              "price": "(SEK537.89)",
+              "package": "",
+              "total_price": "(SEK537.89)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2016",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "36.375",
+            "Outside Circumference (MM)": "923.925",
+            "Thickness (IN)": ".550",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.187",
+            "Top Width (MM)": "30.150"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4970385&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T16:58:59.346395",
+      "status": "success",
+      "response_time": 17.11,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "19G3332"
+        },
+        "header_description": "G-Force®; 1 3/16\" x 34 1/2\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3C2176410000",
+          "5GH176410000",
+          "5GH1764110",
+          "5GH176411000"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/02G3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "19G3332",
+          "price": "SEK721.07",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 19G3332",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "34.5",
+            "Outside Circumference (MM)": "876",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784913&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T16:59:15.879042",
+      "status": "success",
+      "response_time": 13.49,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "XTX2240"
+        },
+        "header_description": "ATV Belt XTX",
+        "product_description": "Dayco® XTX (Extreme Torque) ATV Belts are engineered for monster machines powered by 800cc and above engines. Features & Benefits: The specially-formulated high temperature polycloroprene rubber, with the highest level of aramid fiber loading available, delivers track churning performance for the most aggressive riders.An innovative breakthrough design features deeper cogs on top and rounded cogs on the bottom for ultimate flexibility and longer belt life.The Dayco XTX belt offers quicker, more consistent throttle response and reduced slippage during the highest levels of torque.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "2760138F00",
+          "3402664",
+          "590110019",
+          "5UH1764100",
+          "5UH176410000",
+          "5UH1764101",
+          "5UH176410100"
+        ],
+        "warranty_info": {
+          "provider": "DAYCO",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv07.jpg",
+          "https://www.rockauto.com/info/33/XTX2217Front.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "XTX2240",
+          "price": "SEK1,068.16",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO XTX2240",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "33.563",
+            "Outside Circumference (MM)": "852.501",
+            "Thickness (IN)": ".605",
+            "Top Cog Type": "Deep",
+            "Top Cogged": "Yes",
+            "Top Material": "Rubber",
+            "Top Width (IN)": "1.182",
+            "Top Width (MM)": "30.023"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=5545641&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T16:59:35.582112",
+      "status": "success",
+      "response_time": 16.69,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "19G3450"
+        },
+        "header_description": "G-Force®; 1 3/16\" x 35 5/8\"; 1 3/16\" x 35 5/8\"",
+        "product_description": "GatesG-Force®belts are the first of a new generation of Continuously Variable Transmission (CVT) belts. Designed using Finite Element Analysis (FEA) techniques, the latest construction, materials and measuring technology G-Force® drive belts are designed for superior fit, performance and durability for today's recreational and utility all-terrain equipment. Features & Benefits: OEM constructed drop-in belt with no clutching adjustments.Tested under extreme conditions in controlled environments as well as on race vehicles.Viability testing completed to match shift curves.Dynamometer testing proves G-Force® belts outlast other high-performance belts by as much as five times.Advanced aramid tensile cords and reinforced fiber loaded undercord are used in construction for durability and dependability.Proprietary measuring technology assures exact fit.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "590110031"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/02G3470-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-4_ANG_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-3_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/02G3470-2_FRO_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "19G3450",
+          "price": "SEK818.45",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 19G3450",
+          "specifications": {
+            "Angle": "28",
+            "Belt Material": "Ethylene Elastomer",
+            "Bottom Material": "No",
+            "Color": "Black",
+            "Construction": "Double Notched",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "35.625",
+            "Outside Circumference (MM)": "905",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30",
+            "Type": "Power Sport CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784988&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:12:58.423791",
+      "status": "success",
+      "response_time": 799.78,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2002"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3211095"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv01.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2002",
+          "price": "SEK345.06",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2002",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Fine",
+            "EBS (Engine Braking System) Belt": "Yes",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "40.875",
+            "Outside Circumference (MM)": "1038.225",
+            "Thickness (IN)": ".460",
+            "Top Cog Type": "Fine",
+            "Top Cogged": "No",
+            "Top Material": "Rubber",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30.176"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784994&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:13:24.386015",
+      "status": "success",
+      "response_time": 22.36,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2004"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3211069",
+          "3211091"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv01.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2004",
+          "price": "€30.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2004",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Fine",
+            "EBS (Engine Braking System) Belt": "Yes",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "40.906",
+            "Outside Circumference (MM)": "1039.013",
+            "Thickness (IN)": ".460",
+            "Top Cog Type": "Fine",
+            "Top Cogged": "No",
+            "Top Material": "Rubber",
+            "Top Width (IN)": "1.193",
+            "Top Width (MM)": "30.303"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785012&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:13:31.901266",
+      "status": "success",
+      "response_time": 4.5,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2012"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "1354",
+          "22337G1",
+          "3211039"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2012_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2012",
+          "price": "€31.07",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€31.07)",
+              "package": "",
+              "total_price": "(€31.07)"
+            },
+            {
+              "price": "(€48.30)",
+              "package": "",
+              "total_price": "(€48.30)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2012",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "41.000",
+            "Outside Circumference (MM)": "1041.400",
+            "Thickness (IN)": ".497",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30.176"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785015&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:13:46.878012",
+      "status": "success",
+      "response_time": 11.96,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2013"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "1342",
+          "1351",
+          "27077G02"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2013_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2013",
+          "price": "€30.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2013",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "40.750",
+            "Outside Circumference (MM)": "1035.050",
+            "Thickness (IN)": ".497",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30.176"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785018&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:13:54.785473",
+      "status": "success",
+      "response_time": 4.88,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2014"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "113532",
+          "216502",
+          "72054G01"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2014_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2014",
+          "price": "€30.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€30.98)",
+              "package": "",
+              "total_price": "(€30.98)"
+            },
+            {
+              "price": "(€48.30)",
+              "package": "",
+              "total_price": "(€48.30)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2014",
+          "specifications": {
+            "Angle": "32 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "41.750",
+            "Outside Circumference (MM)": "1060.450",
+            "Thickness (IN)": ".497",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30.176"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4785036&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:14:02.453407",
+      "status": "success",
+      "response_time": 4.55,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HP2020"
+        },
+        "header_description": "HP Outdoor Activity Belt",
+        "product_description": "Designed for use on all terrain vehicles, golf carts and farm and ranch utility vehicles, the Dayco® HP (High Performance) ATV Belt is proven under grueling actual all-terrain test conditions. Features & Benefits: The Dayco HP belt has fast become the ATVer's belt of choice.Manufactured from a specially formulated aramid reinforced polychloroprene rubber and p-aramid cord, the Dayco HP Outdoor Activity Belt delivers superior strength, enhanced dimensional integrity and stability for long lasting belt life.Dayco HP ATV belts...Built to get you there and back!",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "590111065"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/DY_HP2020_Fro.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HP2020",
+          "price": "€30.98",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€30.98)",
+              "package": "",
+              "total_price": "(€30.98)"
+            },
+            {
+              "price": "(€48.30)",
+              "package": "",
+              "total_price": "(€48.30)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HP2020",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Round",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "39.250",
+            "Outside Circumference (MM)": "996.950",
+            "Thickness (IN)": ".550",
+            "Top Cog Type": "Flat",
+            "Top Cogged": "No",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.187",
+            "Top Width (MM)": "30.150"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=101318&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:14:18.455888",
+      "status": "success",
+      "response_time": 12.99,
+      "data": {
+        "header": {
+          "brand": "GATES",
+          "part_number": "6314"
+        },
+        "header_description": "SportLine; 1 3/16\" x 45\"",
+        "product_description": "Specially designed for mini-bikes, all-terrain vehicles, golf carts, vintage \n snowmobiles and other recreational vehicles that utilize a continuously variable \n speed transmission. Retains dependability throughout wide range of speed and load variations. Low temperature flexibility helps assure smooth vehicle operation.Reinforced with aramid fibers for extra strength on higher horsepower, \n high speed recreational application drives. NOTE: Do not use Sportline Belts as timing belts.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "14153G1",
+          "23557G1"
+        ],
+        "warranty_info": {
+          "provider": "GATES",
+          "duration": "Limited Lifetime"
+        },
+        "images": [
+          "https://www.rockauto.com/info/64/5710-1_TOP_R.jpg",
+          "https://www.rockauto.com/info/64/5710-2_ANG_R.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "GATES",
+          "part_number": "6314",
+          "price": "€42.24",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "GATES 6314",
+          "specifications": {
+            "Angle": "32",
+            "Application Type": "Power Sports",
+            "Belt Material": "EPDM",
+            "Cord Material": "Aramid",
+            "Cross Section Designation": "RVS-R",
+            "Effective Length (IN)": "45",
+            "Effective Length (MM)": "1143",
+            "Notched": "Yes",
+            "Outside Circumference (IN)": "46.82",
+            "Outside Circumference (MM)": "1189",
+            "Top Width (IN)": "1.19",
+            "Top Width (MM)": "30",
+            "Type": "Snowmobile CVT Belt"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784790&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:14:32.744718",
+      "status": "success",
+      "response_time": 11.27,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HPX2203"
+        },
+        "header_description": "ATV Belt HPX",
+        "product_description": "The Dayco® HPX (High Performance Extreme) ATV Belt is designed to dominate any type of terrain, from mud hole to rocky trails to hill climbs to desert treks, the Dayco® HPX ATV belt delivers unparalleled response. Features & Benefits: Constructed with extra strong p-aramid cord reinforcement and engineered fiber loaded polychloroprene rubber compounding this belt delivers the \"muscle\" and durability demanded by today's high performance engines and high performance enthusiasts.Tested under severe field conditions the Dayco® HPX ATV Belt has been proven to run cooler and to provide longer belt life than competitive belts. Dayco HPX Belts",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3211048",
+          "3211077",
+          "3211093"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv06.jpg",
+          "https://www.rockauto.com/info/33/HPX2203Angle.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HPX2203",
+          "price": "€42.41",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€42.41)",
+              "package": "",
+              "total_price": "(€42.41)"
+            },
+            {
+              "price": "(€65.61)",
+              "package": "",
+              "total_price": "(€65.61)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HPX2203",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "No",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "40.875",
+            "Outside Circumference (MM)": "1038.225",
+            "Thickness (IN)": ".436",
+            "Top Cog Type": "Shallow",
+            "Top Cogged": "Yes",
+            "Top Material": "Fabric",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30.176"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784793&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:14:42.130904",
+      "status": "success",
+      "response_time": 6.33,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HPX2204"
+        },
+        "header_description": "ATV Belt HPX",
+        "product_description": "The Dayco® HPX (High Performance Extreme) ATV Belt is designed to dominate any type of terrain, from mud hole to rocky trails to hill climbs to desert treks, the Dayco® HPX ATV belt delivers unparalleled response. Features & Benefits: Constructed with extra strong p-aramid cord reinforcement and engineered fiber loaded polychloroprene rubber compounding this belt delivers the \"muscle\" and durability demanded by today's high performance engines and high performance enthusiasts.Tested under severe field conditions the Dayco® HPX ATV Belt has been proven to run cooler and to provide longer belt life than competitive belts. Dayco HPX Belts",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "3211069",
+          "3211091",
+          "3211095"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv05.jpg",
+          "https://www.rockauto.com/info/33/HPX2203Angle.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HPX2204",
+          "price": "€42.41",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€42.41)",
+              "package": "",
+              "total_price": "(€42.41)"
+            },
+            {
+              "price": "(€65.61)",
+              "package": "",
+              "total_price": "(€65.61)"
+            }
+          ]
+        },
+        "specifications": {
+          "product_name": "DAYCO HPX2204",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Fine",
+            "EBS (Engine Braking System) Belt": "Yes",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "40.906",
+            "Outside Circumference (MM)": "1039.013",
+            "Thickness (IN)": ".460",
+            "Top Cog Type": "Fine",
+            "Top Cogged": "Yes",
+            "Top Material": "Rubber",
+            "Top Width (IN)": "1.193",
+            "Top Width (MM)": "30.303"
+          }
+        }
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=4784808&cc=0&pt=1001349",
+      "scraped_at": "2025-07-30T17:14:59.282455",
+      "status": "success",
+      "response_time": 14.11,
+      "data": {
+        "header": {
+          "brand": "DAYCO",
+          "part_number": "HPX2237"
+        },
+        "header_description": "ATV Belt HPX",
+        "product_description": "The Dayco® HPX (High Performance Extreme) ATV Belt is designed to dominate any type of terrain, from mud hole to rocky trails to hill climbs to desert treks, the Dayco® HPX ATV belt delivers unparalleled response. Features & Benefits: Constructed with extra strong p-aramid cord reinforcement and engineered fiber loaded polychloroprene rubber compounding this belt delivers the \"muscle\" and durability demanded by today's high performance engines and high performance enthusiasts.Tested under severe field conditions the Dayco® HPX ATV Belt has been proven to run cooler and to provide longer belt life than competitive belts. Dayco HPX Belts",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "1268",
+          "3211106",
+          "3211118"
+        ],
+        "warranty_info": {
+          "provider": "Closeout Inventory",
+          "duration": "12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."
+        },
+        "images": [
+          "https://www.rockauto.com/info/33/snowatv06.jpg",
+          "https://www.rockauto.com/info/33/HPX2203Angle.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "DAYCO",
+          "part_number": "HPX2237",
+          "price": "€42.41",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": {
+          "product_name": "DAYCO HPX2237",
+          "specifications": {
+            "Angle": "28 Degrees",
+            "Bottom Cog Type": "Square",
+            "EBS (Engine Braking System) Belt": "Yes",
+            "Maximum Operating Temperature": "235 F",
+            "Minimum Operating Temperature": "-40 F",
+            "Outside Circumference (IN)": "41.224",
+            "Outside Circumference (MM)": "1047.090",
+            "Thickness (IN)": ".580",
+            "Top Cog Type": "Shallow",
+            "Top Cogged": "Yes",
+            "Top Material": "Rubber",
+            "Top Width (IN)": "1.188",
+            "Top Width (MM)": "30.176"
+          }
+        }
+      }
+    }
+  ]
+}

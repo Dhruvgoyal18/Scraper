@@ -1,0 +1,31 @@
+{
+    "brand_name": "MERKUR",
+    "brand_url": "https://www.rockauto.com/en/catalog/merkur",
+    "years": [
+        {
+            "year": "1989",
+            "year_url": "https://www.rockauto.com/en/catalog/merkur,1989",
+            "models": []
+        },
+        {
+            "year": "1988",
+            "year_url": "https://www.rockauto.com/en/catalog/merkur,1988",
+            "models": []
+        },
+        {
+            "year": "1987",
+            "year_url": "https://www.rockauto.com/en/catalog/merkur,1987",
+            "models": []
+        },
+        {
+            "year": "1986",
+            "year_url": "https://www.rockauto.com/en/catalog/merkur,1986",
+            "models": []
+        },
+        {
+            "year": "1985",
+            "year_url": "https://www.rockauto.com/en/catalog/merkur,1985",
+            "models": []
+        }
+    ]
+}

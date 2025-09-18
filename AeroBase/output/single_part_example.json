@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "scrape_date": "2025-09-02T16:09:09.263731",
+    "total_parts": 1,
+    "source_website": "https://aerobasegroup.com",
+    "scraper_version": "1.0"
+  },
+  "parts": [
+    {
+      "url": "https://aerobasegroup.com/aircraft-parts-catalog/airbus/51061406-0154",
+      "scraped_at": "2025-09-02T16:09:09.257833",
+      "brand_name": "Airbus",
+      "part_number": "51061406-0154",
+      "description": "Hose Assembly",
+      "airbus_models": [
+        "A340-211",
+        "A340-212",
+        "A340-213",
+        "A340-311",
+        "A340-312",
+        "A340-313"
+      ],
+      "all_applicable_aircraft_models": "Airbus (A340-211, -212, -213, -311, -312, -313)",
+      "oem_number": null
+    }
+  ]
+}

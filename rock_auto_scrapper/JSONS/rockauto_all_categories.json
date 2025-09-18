@@ -1,0 +1,366 @@
+{
+  "Apparel & Gifts": {
+    "info": {
+      "name": "Apparel & Gifts",
+      "href": "/en/tools/apparel+&+gifts",
+      "depth": 0,
+      "group_index": "1",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Apparel & Gifts",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Belt Drive": {
+    "info": {
+      "name": "Belt Drive",
+      "href": "/en/tools/belt+drive",
+      "depth": 0,
+      "group_index": "2",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Belt Drive",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Body & Lamp Assembly": {
+    "info": {
+      "name": "Body & Lamp Assembly",
+      "href": "/en/tools/body+&+lamp+assembly",
+      "depth": 0,
+      "group_index": "3",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Body & Lamp Assembly",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Brake & Wheel Hub": {
+    "info": {
+      "name": "Brake & Wheel Hub",
+      "href": "/en/tools/brake+&+wheel+hub",
+      "depth": 0,
+      "group_index": "4",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Brake & Wheel Hub",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Cooling System": {
+    "info": {
+      "name": "Cooling System",
+      "href": "/en/tools/cooling+system",
+      "depth": 0,
+      "group_index": "5",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Cooling System",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Drivetrain": {
+    "info": {
+      "name": "Drivetrain",
+      "href": "/en/tools/drivetrain",
+      "depth": 0,
+      "group_index": "6",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Drivetrain",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Electrical": {
+    "info": {
+      "name": "Electrical",
+      "href": "/en/tools/electrical",
+      "depth": 0,
+      "group_index": "7",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Electrical",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Electrical-Bulb & Socket": {
+    "info": {
+      "name": "Electrical-Bulb & Socket",
+      "href": "/en/tools/electrical-bulb+&+socket",
+      "depth": 0,
+      "group_index": "8",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Electrical-Bulb & Socket",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Electrical-Connector": {
+    "info": {
+      "name": "Electrical-Connector",
+      "href": "/en/tools/electrical-connector",
+      "depth": 0,
+      "group_index": "9",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Electrical-Connector",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Electrical-Switch & Relay": {
+    "info": {
+      "name": "Electrical-Switch & Relay",
+      "href": "/en/tools/electrical-switch+&+relay",
+      "depth": 0,
+      "group_index": "10",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Electrical-Switch & Relay",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Engine": {
+    "info": {
+      "name": "Engine",
+      "href": "/en/tools/engine",
+      "depth": 0,
+      "group_index": "11",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Engine",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Exhaust & Emission": {
+    "info": {
+      "name": "Exhaust & Emission",
+      "href": "/en/tools/exhaust+&+emission",
+      "depth": 0,
+      "group_index": "12",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Exhaust & Emission",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Fuel & Air": {
+    "info": {
+      "name": "Fuel & Air",
+      "href": "/en/tools/fuel+&+air",
+      "depth": 0,
+      "group_index": "13",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Fuel & Air",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Garage Equipment": {
+    "info": {
+      "name": "Garage Equipment",
+      "href": "/en/tools/garage+equipment",
+      "depth": 0,
+      "group_index": "14",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Garage Equipment",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Hardware": {
+    "info": {
+      "name": "Hardware",
+      "href": "/en/tools/hardware",
+      "depth": 0,
+      "group_index": "15",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Hardware",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Heat & Air Conditioning": {
+    "info": {
+      "name": "Heat & Air Conditioning",
+      "href": "/en/tools/heat+&+air+conditioning",
+      "depth": 0,
+      "group_index": "16",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Heat & Air Conditioning",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Hoses/Lines & Clamps": {
+    "info": {
+      "name": "Hoses/Lines & Clamps",
+      "href": "/en/tools/hoses/lines+&+clamps",
+      "depth": 0,
+      "group_index": "17",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Hoses/Lines & Clamps",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Ignition": {
+    "info": {
+      "name": "Ignition",
+      "href": "/en/tools/ignition",
+      "depth": 0,
+      "group_index": "18",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Ignition",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Interior": {
+    "info": {
+      "name": "Interior",
+      "href": "/en/tools/interior",
+      "depth": 0,
+      "group_index": "19",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Interior",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Literature": {
+    "info": {
+      "name": "Literature",
+      "href": "/en/tools/literature",
+      "depth": 0,
+      "group_index": "20",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Literature",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Steering": {
+    "info": {
+      "name": "Steering",
+      "href": "/en/tools/steering",
+      "depth": 0,
+      "group_index": "21",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Steering",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Suspension": {
+    "info": {
+      "name": "Suspension",
+      "href": "/en/tools/suspension",
+      "depth": 0,
+      "group_index": "22",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Suspension",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Transmission-Automatic": {
+    "info": {
+      "name": "Transmission-Automatic",
+      "href": "/en/tools/transmission-automatic",
+      "depth": 0,
+      "group_index": "23",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Transmission-Automatic",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Transmission-Manual": {
+    "info": {
+      "name": "Transmission-Manual",
+      "href": "/en/tools/transmission-manual",
+      "depth": 0,
+      "group_index": "24",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Transmission-Manual",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Wheel": {
+    "info": {
+      "name": "Wheel",
+      "href": "/en/tools/wheel",
+      "depth": 0,
+      "group_index": "25",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Wheel",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  },
+  "Wiper & Washer": {
+    "info": {
+      "name": "Wiper & Washer",
+      "href": "/en/tools/wiper+&+washer",
+      "depth": 0,
+      "group_index": "26",
+      "parent_group_index": "PNODE__GIP",
+      "group_name": "Wiper & Washer",
+      "subgroup_name": "",
+      "tab": "extras",
+      "node_type": "groupname"
+    },
+    "secondary": {}
+  }
+}

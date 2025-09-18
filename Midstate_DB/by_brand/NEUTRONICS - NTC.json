@@ -1,0 +1,478 @@
+{
+    "brand_name": "NEUTRONICS - NTC",
+    "brand_info": {
+        "name": "NEUTRONICS - NTC",
+        "url": "https://www.midstatetool.com/catalog/shop/NEUTRONICS-NTC/mfr-7E1?a=1",
+        "products": [
+            {
+                "title": "NTC6026001041-Refrigerant Battery Kit-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026001041-refrigerant-battery-kit-neutronics-automotive/CLENC2bcb17b47dfd9576259ee4032673eca6?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC7081000510-Automotive Sealant Detection Kit-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc7081000510-automotive-sealant-detection-kit-neutronics-automotive/CLENCb9dd05e6ff83f1cd382e401e0e855e72?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTCACSD-25-Sealant Detector Refill Cartridge-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntcacsd-25-sealant-detector-refill-cartridge-neutronics-automotive/CLENC7174c2a12141f7d4ecbaaff69ce5b7a0?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC6026000080-Analyzer Sample Filter-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026000080-analyzer-sample-filter-neutronics-automotive/CLENC2bcb17b47dfd9576d275fb582680437d?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC7081234300-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc7081234300-neutronics-automotive/CLENCe7cd34e4e3b3ccb0edd14118133f5f09?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC7081234330-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc7081234330-neutronics-automotive/CLENCe7cd34e4e3b3ccb086b4a56ce348d084?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC5031000080-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc5031000080-neutronics-automotive/CLENCe17b2586fca5e5c5e931a6a83ca1b8e8?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC6026000020-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026000020-neutronics-automotive/CLENC2bcb17b47dfd95769c85e8a5e5108d6d?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC6026000090-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026000090-neutronics-automotive/CLENC2bcb17b47dfd9576bba8311de2685d18?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            {
+                "title": "NTC6026001000-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026001000-neutronics-automotive/CLENC2bcb17b47dfd95762e4edd25a823c48b?ID=/NEUTRONICS-NTC/mfr-7E1"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-03T10:54:21.423656",
+    "total_products": 10,
+    "successful_scrapes": 10,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc6026001041-refrigerant-battery-kit-neutronics-automotive/CLENC2bcb17b47dfd9576259ee4032673eca6?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:21.875690",
+            "original_product_data": {
+                "title": "NTC6026001041-Refrigerant Battery Kit-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026001041-refrigerant-battery-kit-neutronics-automotive/CLENC2bcb17b47dfd9576259ee4032673eca6?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC6026001041-Refrigerant Battery Kit-NEUTRONICS AUTOMOTIVE",
+            "description_short": "OPT BATT PACK/CHRGR(DROPSHIP ONLY)",
+            "description_list": [
+                "Refrigerant Battery Kit",
+                "Item Battery Kit",
+                "Used On Item Analyzer",
+                "Used On Model/Brand RI-2004"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "RI-2004DXB",
+            "manufacturer_part_number": "RI-2004DXB",
+            "unspsc": "25172700",
+            "price": "Your Price:$516.22 / EA",
+            "availability": "Your Price:$516.22 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": "(NEUTRONICS)",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Neutronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC6026001041",
+                "Item Desc": "OPT BATT PACK/CHRGR(DROPSHIP ONLY)",
+                "MANUFACTURER LONG NAME": "Bacharach Inc. (Neutronics Inc.)",
+                "MANUFACTURER PART NUMBER": "RI-2004DXB",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ131",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC6026001041-Refrigerant Battery Kit-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc7081000510-automotive-sealant-detection-kit-neutronics-automotive/CLENCb9dd05e6ff83f1cd382e401e0e855e72?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:23.824918",
+            "original_product_data": {
+                "title": "NTC7081000510-Automotive Sealant Detection Kit-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc7081000510-automotive-sealant-detection-kit-neutronics-automotive/CLENCb9dd05e6ff83f1cd382e401e0e855e72?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC7081000510-Automotive Sealant Detection Kit-NEUTRONICS AUTOMOTIVE",
+            "description_short": "ACSD QUICK DETECT SEALANT DETECTOR",
+            "description_list": [
+                "Automotive Sealant Detection Kit",
+                "Item Quick Detect, Automotive Sealant Detection Kit",
+                "Used On Item Passenger Vehicle Testing, Sealant Coupler",
+                "Used On Model/Brand R12/R134a/R-1234yf",
+                "Kit Contents (10) Disposable Cartridge, High Side Coupler, Flow Meter, Syringe, Hose, Storage Case"
+            ],
+            "features_benefits": [
+                "The Neutronics ACSD Sealant Detection kit is an inexpensive way to determine if active harmful sealant is present in the A/C System",
+                "The device mimics a small leak on the High Side service port",
+                "A flow meter is used to measure the flow of refrigerant through a calibrated orifice",
+                "A reduction of flow over the 3-minute test time indicates the presence of active sealant with the potential to harm A/C service machines"
+            ],
+            "upc": null,
+            "part_number": "7-08-1000-51-0",
+            "manufacturer_part_number": "7-08-1000-51-0",
+            "unspsc": "25172700",
+            "price": "Your Price:$646.76 / EA",
+            "availability": "Your Price:$646.76 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": "(NEUTRONICS)",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Neutronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/NTC7081000510_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC7081000510",
+                "Item Desc": "ACSD QUICK DETECT SEALANT DETECTOR",
+                "MANUFACTURER LONG NAME": "Bacharach Inc. (Neutronics Inc.)",
+                "ADDITIONAL INFORMATION": "Kit Contents (10) Disposable Cartridge, High Side Coupler, Flow Meter, Syringe, Hose, Storage Case",
+                "MANUFACTURER PART NUMBER": "7-08-1000-51-0",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ131",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/Bacharach-Neutronics_00002_INST.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC7081000510-Automotive Sealant Detection Kit-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntcacsd-25-sealant-detector-refill-cartridge-neutronics-automotive/CLENC7174c2a12141f7d4ecbaaff69ce5b7a0?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:25.805681",
+            "original_product_data": {
+                "title": "NTCACSD-25-Sealant Detector Refill Cartridge-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntcacsd-25-sealant-detector-refill-cartridge-neutronics-automotive/CLENC7174c2a12141f7d4ecbaaff69ce5b7a0?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTCACSD-25-Sealant Detector Refill Cartridge-NEUTRONICS AUTOMOTIVE",
+            "description_short": "REPLACEMENT CARTRIDGES KIT",
+            "description_list": [
+                "Sealant Detector Refill Cartridge",
+                "Item Sealant Detector Refill Cartridge",
+                "Used On Item Sealant Detector",
+                "Used On Model/Brand ACSD"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "ACSD-25",
+            "manufacturer_part_number": "ACSD-25",
+            "unspsc": "25172700",
+            "price": "Your Price:$392.20 / KIT",
+            "availability": "Your Price:$392.20 / KITAvailability:1 KIT",
+            "manufacturer": "(NEUTRONICS)",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Neutronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/NTCACSD-25_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100300/Bacharach-Neutronics_ACSD25_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "NTCACSD-25",
+                "Item Desc": "REPLACEMENT CARTRIDGES KIT",
+                "MANUFACTURER LONG NAME": "Bacharach Inc. (Neutronics Inc.)",
+                "MANUFACTURER PART NUMBER": "ACSD-25",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ131",
+                "Default Selling Unit": "KIT",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [
+                {
+                    "title": "Specification Sheet",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Bacharach-Neutronics_00002_1_2_SPEC.pdf"
+                }
+            ],
+            "package_info": {
+                "Package/Shipping Quantity": "25 per Pack"
+            },
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTCACSD-25-Sealant Detector Refill Cartridge-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc6026000080-analyzer-sample-filter-neutronics-automotive/CLENC2bcb17b47dfd9576d275fb582680437d?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:27.776960",
+            "original_product_data": {
+                "title": "NTC6026000080-Analyzer Sample Filter-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026000080-analyzer-sample-filter-neutronics-automotive/CLENC2bcb17b47dfd9576d275fb582680437d?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC6026000080-Analyzer Sample Filter-NEUTRONICS AUTOMOTIVE",
+            "description_short": "SPARE FILTER",
+            "description_list": [
+                "Analyzer Sample Filter",
+                "Item Sample Filter",
+                "Color/Finish White",
+                "Used On Item Internal Automotive Analyzer, HVAC Refrigerant Analyzer, Portable Commercial HVAC Analyzer",
+                "Used On Model/Brand EID-1234yf-VDA/EID-1234yf-SAE/EID-1234yf/134a-SAE/EID-134a/RI-2004HV/RI-700H",
+                "Used On Item Part No 7-08-1234-00-2, 7-08-1234-02-2, 7-08-1234-26-1, 7-08-1000-70-0, 7-08-1000-71-0"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "6-02-6000-08-0",
+            "manufacturer_part_number": "6-02-6000-08-0",
+            "unspsc": "25172700",
+            "price": "Your Price:$67.78 / EA",
+            "availability": "Your Price:$67.78 / EAAvailability:4 ea",
+            "manufacturer": "(NEUTRONICS)",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Neutronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/NTC6026000080_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC6026000080",
+                "Item Desc": "SPARE FILTER",
+                "MANUFACTURER LONG NAME": "Bacharach Inc. (Neutronics Inc.)",
+                "MANUFACTURER PART NUMBER": "6-02-6000-08-0",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ131",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [
+                {
+                    "title": "Other Document 1",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Bacharach-Neutronics_00004_11_OTHER1.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC6026000080-Analyzer Sample Filter-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc7081234300-neutronics-automotive/CLENCe7cd34e4e3b3ccb0edd14118133f5f09?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:29.727963",
+            "original_product_data": {
+                "title": "NTC7081234300-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc7081234300-neutronics-automotive/CLENCe7cd34e4e3b3ccb0edd14118133f5f09?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC7081234300-NEUTRONICS AUTOMOTIVE",
+            "description_short": "LEGEND W/PRINTER (RPLCS RI-2004DXP)",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$5,385.91 / EA",
+            "availability": "Your Price:$5,385.91 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC7081234300",
+                "Item Desc": "LEGEND W/PRINTER (RPLCS RI-2004DXP)",
+                "Product Group Id": "NTC00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC7081234300-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc7081234330-neutronics-automotive/CLENCe7cd34e4e3b3ccb086b4a56ce348d084?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:31.731008",
+            "original_product_data": {
+                "title": "NTC7081234330-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc7081234330-neutronics-automotive/CLENCe7cd34e4e3b3ccb086b4a56ce348d084?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC7081234330-NEUTRONICS AUTOMOTIVE",
+            "description_short": "LEGEND BASE UNIT (RPLCS RI-2004DX)",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$5,098.60 / EA",
+            "availability": "Your Price:$5,098.60 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC7081234330",
+                "Item Desc": "LEGEND BASE UNIT (RPLCS RI-2004DX)",
+                "Product Group Id": "NTC00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC7081234330-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc5031000080-neutronics-automotive/CLENCe17b2586fca5e5c5e931a6a83ca1b8e8?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:33.777923",
+            "original_product_data": {
+                "title": "NTC5031000080-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc5031000080-neutronics-automotive/CLENCe17b2586fca5e5c5e931a6a83ca1b8e8?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC5031000080-NEUTRONICS AUTOMOTIVE",
+            "description_short": "A ROLL (50 TEST)",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$7.53 / EA",
+            "availability": "Your Price:$7.53 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/NTC5031000080_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC5031000080",
+                "Item Desc": "A ROLL (50 TEST)",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ131",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC5031000080-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc6026000020-neutronics-automotive/CLENC2bcb17b47dfd95769c85e8a5e5108d6d?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:35.743868",
+            "original_product_data": {
+                "title": "NTC6026000020-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026000020-neutronics-automotive/CLENC2bcb17b47dfd95769c85e8a5e5108d6d?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC6026000020-NEUTRONICS AUTOMOTIVE",
+            "description_short": "R12 HOSE ASSY",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$195.36 / EA",
+            "availability": "Your Price:$195.36 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/NTC6026000020_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC6026000020",
+                "Item Desc": "R12 HOSE ASSY",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ131",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC6026000020-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc6026000090-neutronics-automotive/CLENC2bcb17b47dfd9576bba8311de2685d18?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:37.747752",
+            "original_product_data": {
+                "title": "NTC6026000090-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026000090-neutronics-automotive/CLENC2bcb17b47dfd9576bba8311de2685d18?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC6026000090-NEUTRONICS AUTOMOTIVE",
+            "description_short": "SPARE R134A HOSE",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$214.30 / EA",
+            "availability": "Your Price:$214.30 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/NTC6026000090_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC6026000090",
+                "Item Desc": "SPARE R134A HOSE",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ111",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC6026000090-NEUTRONICS AUTOMOTIVE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/ntc6026001000-neutronics-automotive/CLENC2bcb17b47dfd95762e4edd25a823c48b?ID=/NEUTRONICS-NTC/mfr-7E1",
+            "scraped_timestamp": "2025-09-03T10:54:39.729448",
+            "original_product_data": {
+                "title": "NTC6026001000-NEUTRONICS AUTOMOTIVE",
+                "url": "https://www.midstatetool.com/buy/product/ntc6026001000-neutronics-automotive/CLENC2bcb17b47dfd95762e4edd25a823c48b?ID=/NEUTRONICS-NTC/mfr-7E1"
+            },
+            "product_name": "NTC6026001000-NEUTRONICS AUTOMOTIVE",
+            "description_short": "TEST RIG",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$148.00 / EA",
+            "availability": "Your Price:$148.00 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/NTC6026001000_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "NTC6026001000",
+                "Item Desc": "TEST RIG",
+                "Product Group Id": "NTC00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90268000",
+                "Bin Code": "AJ131",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "NEUTRONICS AUTOMOTIVE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersNEUTRONICS - NTCNTC6026001000-NEUTRONICS AUTOMOTIVE"
+        }
+    ],
+    "failed_urls": []
+}

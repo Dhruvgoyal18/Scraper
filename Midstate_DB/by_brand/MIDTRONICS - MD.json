@@ -1,0 +1,813 @@
+{
+    "brand_name": "MIDTRONICS - MD",
+    "brand_info": {
+        "name": "MIDTRONICS - MD",
+        "url": "https://www.midstatetool.com/catalog/shop/MIDTRONICS-MD/mfr-7A1?a=1",
+        "products": [
+            {
+                "title": "MDPBT300-Battery Conductance Tester-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdpbt300-battery-conductance-tester-midtronics-inc/CLENC9c2ed76bf3e840f5b246c43f46775e0c?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDEXP-1000HD-Expandable Electrical Diagnostic Tester-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdexp-1000hd-expandable-electrical-diagnostic-tester-midtronics-inc/CLENC55fb5410a3e20b62b501a9d0276b5913?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDMDX-640-Battery Conductance Analyzer-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmdx-640-battery-conductance-analyzer-midtronics-inc/CLENC39865ae5829d6840b777d86fc335f532?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDMDX-P300-Battery and Electrical System Tester-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmdx-p300-battery-and-electrical-system-tester-midtronics-inc/CLENCbe52132bcb77ad9c0c946a7218b44cf2?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDMSP-070-5-Power Supply Charger-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmsp-070-5-power-supply-charger-midtronics-inc/CLENCaab6e07b44ba1d89f8724be49548d74f?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDMDX-650-Battery and Electrical System Analyzer-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmdx-650-battery-and-electrical-system-analyzer-midtronics-inc/CLENC2ea2a8e0f6bad597fe96c0d68134e08f?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA087-Battery/Electrical System Analyzer Infrared Printer-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda087-battery-electrical-system-analyzer-infrared-printer-midtronics-inc/CLENCff4bcfaa1c1682a3?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA104-Battery Charger Cable/Clamp Set-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda104-battery-charger-cable-clamp-set-midtronics-inc/CLENCfa5cc49fa46f7295?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA152-Electrical Diagnostic Station Battery/Starting/Charging System Test Cable-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda152-electrical-diagnostic-station-battery-starting-charging-system-test-cable-midtronics-inc/CLENC1163e9b5ee8f8597?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA208-Battery/Electrical System Analyzer Field Cable-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda208-battery-electrical-system-analyzer-field-cable-midtronics-inc/CLENC3f71f1ecfb446af3?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA018-N-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda018-n-midtronics-inc/CLENCfe9f2f464f03f281b376f73c35d79451?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA033-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda033-midtronics-inc/CLENC0dba9b43f6cd52ce?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA303-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda303-midtronics-inc/CLENC58fedc76d9c21c75?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            {
+                "title": "MDA609-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda609-midtronics-inc/CLENCb2161090033c2d8c?ID=/MIDTRONICS-MD/mfr-7A1"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-03T08:33:29.784402",
+    "total_products": 14,
+    "successful_scrapes": 14,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/mdpbt300-battery-conductance-tester-midtronics-inc/CLENC9c2ed76bf3e840f5b246c43f46775e0c?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:30.197626",
+            "original_product_data": {
+                "title": "MDPBT300-Battery Conductance Tester-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdpbt300-battery-conductance-tester-midtronics-inc/CLENC9c2ed76bf3e840f5b246c43f46775e0c?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDPBT300-Battery Conductance Tester-\"MIDTRONICS, INC\"",
+            "description_short": "DIAGNOSTIC ELECTRICAL BATTERY*",
+            "description_list": [
+                "Battery Conductance Tester",
+                "Item Battery Conductance Tester",
+                "Display Type 3 LED Green/Yellow/Red, 3 Position LED Screen",
+                "Voltage Rating 8 to 19 Volt DC",
+                "Housing Material Acid-Resistant ABS Plastic",
+                "Housing Dimension 75 Inch x 3.5 Inch x 2 Inch",
+                "Housing Weight 16 Ounce",
+                "Operating Temperature 0 to 120 Deg F",
+                "Includes Diagnostic Battery/Electrical System Tester, Lead Stud Adapter"
+            ],
+            "features_benefits": [
+                "Uses The Power Of The Battery Under Test",
+                "Expanded measurement range from 100 to 1400 CCA",
+                "Green and red LEDs give fast decisions on starter and charging system testing"
+            ],
+            "upc": null,
+            "part_number": "PBT-300",
+            "manufacturer_part_number": "PBT-300",
+            "unspsc": "26111719",
+            "price": "Your Price:$518.99 / EA",
+            "availability": "Your Price:$518.99 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MDPBT300_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Midtronics_PBT300_Image1-REP.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MDPBT300",
+                "Item Desc": "DIAGNOSTIC ELECTRICAL BATTERY*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Display Type 3 LED Green/Yellow/Red, 3 Position LED Screen; Voltage Rating 8 to 19 Volt DC; Housing Material Acid-Resistant ABS Plastic; Housing Dimension 75 Inch x 3.5 Inch x 2 Inch; Housing Weight 16 Ounce; Operating Temperature 0 to 120 Deg F; Includes Diagnostic Battery/Electrical System Tester, Lead Stud Adapter",
+                "MANUFACTURER PART NUMBER": "PBT-300",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90303901",
+                "Bin Code": "CG092",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Brochure",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00008_1_2_BROC.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/Midtronics_00007_INST.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDPBT300-Battery Conductance Tester-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mdexp-1000hd-expandable-electrical-diagnostic-tester-midtronics-inc/CLENC55fb5410a3e20b62b501a9d0276b5913?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:32.102499",
+            "original_product_data": {
+                "title": "MDEXP-1000HD-Expandable Electrical Diagnostic Tester-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdexp-1000hd-expandable-electrical-diagnostic-tester-midtronics-inc/CLENC55fb5410a3e20b62b501a9d0276b5913?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDEXP-1000HD-Expandable Electrical Diagnostic Tester-\"MIDTRONICS, INC\"",
+            "description_short": "TESTER FLEET MODEL HD  F/CLASS 8 TRUCKS*",
+            "description_list": [
+                "Expandable Electrical Diagnostic Tester",
+                "Item Expandable Electrical Diagnostic Tester, Heavy Duty",
+                "Used On Testing 12 Volt Truck, Automotive Battery, 12 and 24 Volt Charging System"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "EXP-1000HD",
+            "manufacturer_part_number": "EXP-1000HD",
+            "unspsc": "26111719",
+            "price": "Your Price:$2,410.28 / EA",
+            "availability": "Your Price:$2,410.28 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDEXP-1000HD",
+                "Item Desc": "TESTER FLEET MODEL HD  F/CLASS 8 TRUCKS*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Used On Testing 12 Volt Truck, Automotive Battery, 12 and 24 Volt Charging System",
+                "MANUFACTURER PART NUMBER": "EXP-1000HD",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90303901",
+                "Bin Code": "CG094",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/Midtronics_00001_INST.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDEXP-1000HD-Expandable Electrical Diagnostic Tester-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mdmdx-640-battery-conductance-analyzer-midtronics-inc/CLENC39865ae5829d6840b777d86fc335f532?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:34.020872",
+            "original_product_data": {
+                "title": "MDMDX-640-Battery Conductance Analyzer-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmdx-640-battery-conductance-analyzer-midtronics-inc/CLENC39865ae5829d6840b777d86fc335f532?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDMDX-640-Battery Conductance Analyzer-\"MIDTRONICS, INC\"",
+            "description_short": "BATTERY TESTER 6 V & 12V*",
+            "description_list": [
+                "Battery Conductance Analyzer",
+                "Item Battery Conductance Analyzer",
+                "Display Type 5-Line Text/Graphical Backlit Display",
+                "Operating Temperature Rating 0 to 50 Deg C",
+                "Voltage Rating 1 to 30 Volt DC",
+                "Housing Material Acid-Resistant ABS Plastic",
+                "Housing Dimension 7.7 Inch x 3.9 Inch x 2.4 Inch",
+                "Includes Analyzer, Software (Installed), Manual, Lead Stud Adapter Set, 4-Foot Cable Set",
+                "Applications Automotive, Motorcycle, Marine Cranking, Lawn and Garden, Group 31, Commercial 4D/8D, 6 and 12 Volt Battery"
+            ],
+            "features_benefits": [
+                "Improves customer service by reducing wait times",
+                "increases sales by proactively testing batteries and electrical systems",
+                "Increases customer satisfaction by identifying potential problems before they occur",
+                "MDX-600 Series products can be purchased with an integrated printer or a portable IR printer to provide a professional diagnostic report to your customers",
+                "Complete system information in an easy-to-read format"
+            ],
+            "upc": null,
+            "part_number": "MDX-640",
+            "manufacturer_part_number": "MDX-640",
+            "unspsc": "26111719",
+            "price": "Your Price:$889.97 / EA",
+            "availability": "Your Price:$889.97 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MDMDX-640_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Midtronics_MDX640_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MDMDX-640",
+                "Item Desc": "BATTERY TESTER 6 V & 12V*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Display Type 5-Line Text/Graphical Backlit Display; Operating Temperature Rating 0 to 50 Deg C; Voltage Rating 1 to 30 Volt DC; Housing Material Acid-Resistant ABS Plastic; Housing Dimension 7.7 Inch x 3.9 Inch x 2.4 Inch; Includes Analyzer, Software (Installed), Manual, Lead Stud Adapter Set, 4-Foot Cable Set; Applications Automotive, Motorcycle, Marine Cranking, Lawn and Garden, Group 31, Commercial 4D/8D, 6 and 12 Volt Battery",
+                "MANUFACTURER PART NUMBER": "MDX-640",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90303901",
+                "Bin Code": "CG091",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Brochure",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00005_1-4_BROC.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/Midtronics_00005_INST.pdf"
+                },
+                {
+                    "title": "Video URL",
+                    "url": "https://youtu.be/oHc1fxHZ0wE"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "1.200 Pound"
+            },
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDMDX-640-Battery Conductance Analyzer-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mdmdx-p300-battery-and-electrical-system-tester-midtronics-inc/CLENCbe52132bcb77ad9c0c946a7218b44cf2?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:35.952995",
+            "original_product_data": {
+                "title": "MDMDX-P300-Battery and Electrical System Tester-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmdx-p300-battery-and-electrical-system-tester-midtronics-inc/CLENCbe52132bcb77ad9c0c946a7218b44cf2?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDMDX-P300-Battery and Electrical System Tester-\"MIDTRONICS, INC\"",
+            "description_short": "Battery 12V & Electric System Tester*",
+            "description_list": [
+                "Battery and Electrical System Tester",
+                "Item Battery and Electrical System Tester",
+                "Overall Dimension 9 Inch Length x 4 Inch Width x 2.5 Inch Height",
+                "Voltmeter 0.9 to 16 Volt DC, +/- 0.05 Volt DC",
+                "Housing Material Acid Resistant ABS Plastic",
+                "Cable Length 21 Inch",
+                "Temperature Rating 32 to 120 Deg F",
+                "Used On Testing 12 Volt Battery"
+            ],
+            "features_benefits": [
+                "Simple and safe to use",
+                "Performs accurate battery and system tests in seconds",
+                "Results can be printed and reviewed immediately with customers",
+                "Supports preventative maintenance programs for proactive customer service",
+                "Tests 12-volt regular lead-acid and AGM batteries and electrical systems for cars and light trucks",
+                "Tests starting and charging system voltage",
+                "Tests discharged batteries down to one volt",
+                "Bad cell detection and reverse polarity protection",
+                "Integrated printer",
+                "customizable header on printout"
+            ],
+            "upc": null,
+            "part_number": "MDX-P300",
+            "manufacturer_part_number": "MDX-P300",
+            "unspsc": "26111719",
+            "price": "Your Price:$1,004.43 / EA",
+            "availability": "Your Price:$1,004.43 / EAAvailability:8 ea",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MDMDX-P300_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Midtronics_MDXP300_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MDMDX-P300",
+                "Item Desc": "Battery 12V & Electric System Tester*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Overall Dimension 9 Inch Length x 4 Inch Width x 2.5 Inch Height; Voltmeter 0.9 to 16 Volt DC, +/- 0.05 Volt DC; Housing Material Acid Resistant ABS Plastic; Cable Length 21 Inch; Temperature Rating 32 to 120 Deg F; Used On Testing 12 Volt Battery",
+                "MANUFACTURER PART NUMBER": "MDX-P300",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90303901",
+                "Bin Code": "CG092",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Brochure",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00007_1_2_BROC.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/Midtronics_00004_INST.pdf"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "1.160 Pound"
+            },
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDMDX-P300-Battery and Electrical System Tester-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mdmsp-070-5-power-supply-charger-midtronics-inc/CLENCaab6e07b44ba1d89f8724be49548d74f?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:37.878315",
+            "original_product_data": {
+                "title": "MDMSP-070-5-Power Supply Charger-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmsp-070-5-power-supply-charger-midtronics-inc/CLENCaab6e07b44ba1d89f8724be49548d74f?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDMSP-070-5-Power Supply Charger-\"MIDTRONICS, INC\"",
+            "description_short": "REGULATED DC POWER SUPPLY 70 AMP*",
+            "description_list": [
+                "Power Supply Charger",
+                "Item Power Supply Charger",
+                "Input Supply Rating 110 to 240 Volt AC 50 to 60 Hertz",
+                "Current Rating 12 Amp",
+                "Output Rating 14.4 Volt DC 70 Amp (Maximum)",
+                "Overall Dimension 15.35 Inch Length x 10.24 Inch Width x 3.4 Inch Height",
+                "Temperature Rating 32 to 140 Deg F (Operating)/14 to 185 Deg F (Storage)",
+                "Application Automotive, Heavy Duty, Power Sport, Group 31, Commercial 4D/8D",
+                "Includes Power Supply Charger, AC Power Cord, 5 Meter Field Replaceable Charge Cable"
+            ],
+            "features_benefits": [
+                "Selectable constant voltage",
+                "Reverse polarity protection",
+                "Clamp disconnect detection",
+                "Circuit breaker for DC output protection",
+                "Clamp high temperature detection",
+                "Input surge protection",
+                "Power factor correction"
+            ],
+            "upc": null,
+            "part_number": "MSP-070-5",
+            "manufacturer_part_number": "MSP-070-5",
+            "unspsc": "26111704",
+            "price": "Your Price:$2,048.32 / EA",
+            "availability": "Your Price:$2,048.32 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDMSP-070-5",
+                "Item Desc": "REGULATED DC POWER SUPPLY 70 AMP*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Input Supply Rating 110 to 240 Volt AC 50 to 60 Hertz; Current Rating 12 Amp; Output Rating 14.4 Volt DC 70 Amp (Maximum); Overall Dimension 15.35 Inch Length x 10.24 Inch Width x 3.4 Inch Height; Temperature Rating 32 to 140 Deg F (Operating)/14 to 185 Deg F (Storage); Application Automotive, Heavy Duty, Power Sport, Group 31, Commercial 4D/8D; Includes Power Supply Charger, AC Power Cord, 5 Meter Field Replaceable Charge Cable",
+                "MANUFACTURER PART NUMBER": "MSP-070-5",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Bin Code": "CG092",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Additional Specification Sheet",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00002_1_2_DATA.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/Midtronics_00009_INST.pdf"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "19.430 Pound"
+            },
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDMSP-070-5-Power Supply Charger-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mdmdx-650-battery-and-electrical-system-analyzer-midtronics-inc/CLENC2ea2a8e0f6bad597fe96c0d68134e08f?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:39.799036",
+            "original_product_data": {
+                "title": "MDMDX-650-Battery and Electrical System Analyzer-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mdmdx-650-battery-and-electrical-system-analyzer-midtronics-inc/CLENC2ea2a8e0f6bad597fe96c0d68134e08f?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDMDX-650-Battery and Electrical System Analyzer-\"MIDTRONICS, INC\"",
+            "description_short": "BATTERY & ELEC TESTER 6V & 12 V*",
+            "description_list": [
+                "Battery and Electrical System Analyzer",
+                "Item Battery and Electrical System Analyzer",
+                "Display Type 5-Line Text/Graphical Backlit Display",
+                "Operating Temperature Rating 0 to 50 Deg C",
+                "Voltage Rating 1 to 30 Volt DC",
+                "Housing Material Acid-Resistant ABS Plastic",
+                "Housing Dimension 7.7 Inch x 3.9 Inch x 2.4 Inch",
+                "Includes MDX-600 Series Analyzer, MDX-650 Software (Installed), Manual, Lead Stud Adapter Set, 10 Foot Cable Set, Carrying Bag",
+                "Applications Automotive, Motorcycle, Marine Cranking, Lawn and Garden, Group 31, Commercial 4D/8D, 6 and 12 Volt Battery, 12 and 24 Volt Charging System"
+            ],
+            "features_benefits": [
+                "Improves customer service by reducing wait times",
+                "increases sales by proactively testing batteries and electrical systems",
+                "Increases customer satisfaction by identifying potential problems before they occur"
+            ],
+            "upc": null,
+            "part_number": "MDX-650",
+            "manufacturer_part_number": "MDX-650",
+            "unspsc": "26111719",
+            "price": "Your Price:$1,341.87 / EA",
+            "availability": "Your Price:$1,341.87 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MDMDX-650_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Midtronics_MDX650_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MDMDX-650",
+                "Item Desc": "BATTERY & ELEC TESTER 6V & 12 V*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Display Type 5-Line Text/Graphical Backlit Display; Operating Temperature Rating 0 to 50 Deg C; Voltage Rating 1 to 30 Volt DC; Housing Material Acid-Resistant ABS Plastic; Housing Dimension 7.7 Inch x 3.9 Inch x 2.4 Inch; Includes MDX-600 Series Analyzer, MDX-650 Software (Installed), Manual, Lead Stud Adapter Set, 10 Foot Cable Set, Carrying Bag; Applications Automotive, Motorcycle, Marine Cranking, Lawn and Garden, Group 31, Commercial 4D/8D, 6 and 12 Volt Battery, 12 and 24 Volt Charging System",
+                "MANUFACTURER PART NUMBER": "MDX-650",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90303901",
+                "Bin Code": "CG093",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Brochure",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00005_1-4_BROC.pdf"
+                },
+                {
+                    "title": "Installation Instructions",
+                    "url": "https://images.tradeservice.com/INSTALLATIONSHEETS/DIR100017/Midtronics_00011_INST.pdf"
+                },
+                {
+                    "title": "Video URL",
+                    "url": "https://youtu.be/oHc1fxHZ0wE"
+                }
+            ],
+            "package_info": {
+                "Individual Item Weight": "2.400 Pound"
+            },
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDMDX-650-Battery and Electrical System Analyzer-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda087-battery-electrical-system-analyzer-infrared-printer-midtronics-inc/CLENCff4bcfaa1c1682a3?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:41.735622",
+            "original_product_data": {
+                "title": "MDA087-Battery/Electrical System Analyzer Infrared Printer-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda087-battery-electrical-system-analyzer-infrared-printer-midtronics-inc/CLENCff4bcfaa1c1682a3?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA087-Battery/Electrical System Analyzer Infrared Printer-\"MIDTRONICS, INC\"",
+            "description_short": "PRINTER INFARED*",
+            "description_list": [
+                "Battery/Electrical System Analyzer Infrared Printer",
+                "Item Infrared Printer",
+                "Includes Charger",
+                "Used On MDX-600 Series Battery and Electrical System Analyzer"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "A087",
+            "manufacturer_part_number": "A087",
+            "unspsc": "26111700",
+            "price": "Your Price:$643.31 / EA",
+            "availability": "Your Price:$643.31 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MDA087_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Midtronics_A087_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MDA087",
+                "Item Desc": "PRINTER INFARED*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Includes Charger; Used On MDX-600 Series Battery and Electrical System Analyzer",
+                "MANUFACTURER PART NUMBER": "A087",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90303090",
+                "Bin Code": "CG095",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Brochure",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00005_1_4_BROC.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA087-Battery/Electrical System Analyzer Infrared Printer-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda104-battery-charger-cable-clamp-set-midtronics-inc/CLENCfa5cc49fa46f7295?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:43.644018",
+            "original_product_data": {
+                "title": "MDA104-Battery Charger Cable/Clamp Set-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda104-battery-charger-cable-clamp-set-midtronics-inc/CLENCfa5cc49fa46f7295?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA104-Battery Charger Cable/Clamp Set-\"MIDTRONICS, INC\"",
+            "description_short": "SET CABLE/CLAMP FOR PSC SERIES*",
+            "description_list": [
+                "Battery Charger Cable/Clamp Set",
+                "Item Cable/Clamp Set",
+                "Used On PSC Series Battery Charger"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "A104",
+            "manufacturer_part_number": "A104",
+            "unspsc": "26111700",
+            "price": "Your Price:$116.43 / SET",
+            "availability": "Your Price:$116.43 / SETAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDA104",
+                "Item Desc": "SET CABLE/CLAMP FOR PSC SERIES*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Used On PSC Series Battery Charger",
+                "MANUFACTURER PART NUMBER": "A104",
+                "Product Group Id": "MD00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "85444915",
+                "Bin Code": "CG095",
+                "Default Selling Unit": "SET",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA104-Battery Charger Cable/Clamp Set-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda152-electrical-diagnostic-station-battery-starting-charging-system-test-cable-midtronics-inc/CLENC1163e9b5ee8f8597?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:45.549443",
+            "original_product_data": {
+                "title": "MDA152-Electrical Diagnostic Station Battery/Starting/Charging System Test Cable-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda152-electrical-diagnostic-station-battery-starting-charging-system-test-cable-midtronics-inc/CLENC1163e9b5ee8f8597?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA152-Electrical Diagnostic Station Battery/Starting/Charging System Test Cable-\"MIDTRONICS, INC\"",
+            "description_short": "CABLE 10' STD METAL CLAMPS EXP-800 MODL*",
+            "description_list": [
+                "Electrical Diagnostic Station Battery/Starting/Charging System Test Cable",
+                "Item Battery/Starting/Charging System Test Cable",
+                "Length 10 Foot",
+                "Used On GR8-1200 Multi-Tasking Battery and Electrical Diagnostic Station"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "A152",
+            "manufacturer_part_number": "A152",
+            "unspsc": "26111700",
+            "price": "Your Price:$124.32 / EA",
+            "availability": "Your Price:$124.32 / EAAvailability:2 ea",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDA152",
+                "Item Desc": "CABLE 10' STD METAL CLAMPS EXP-800 MODL*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Length 10 Foot; Used On GR8-1200 Multi-Tasking Battery and Electrical Diagnostic Station",
+                "MANUFACTURER PART NUMBER": "A152",
+                "Product Group Id": "MD00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "85444915",
+                "Bin Code": "CG094",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Brochure",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00006_1_4_BROC.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA152-Electrical Diagnostic Station Battery/Starting/Charging System Test Cable-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda208-battery-electrical-system-analyzer-field-cable-midtronics-inc/CLENC3f71f1ecfb446af3?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:47.487497",
+            "original_product_data": {
+                "title": "MDA208-Battery/Electrical System Analyzer Field Cable-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda208-battery-electrical-system-analyzer-field-cable-midtronics-inc/CLENC3f71f1ecfb446af3?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA208-Battery/Electrical System Analyzer Field Cable-\"MIDTRONICS, INC\"",
+            "description_short": "BATTERY TEST CABLE 10 FT*",
+            "description_list": [
+                "Battery/Electrical System Analyzer Field Cable",
+                "Item Field Cable",
+                "Length 10 Foot",
+                "Used On MDX-600 Series Battery and Electrical System Analyzer"
+            ],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": "A208",
+            "manufacturer_part_number": "A208",
+            "unspsc": "26111700",
+            "price": "Your Price:$124.32 / EA",
+            "availability": "Your Price:$124.32 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Midtronics.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MDA208_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100299/Midtronics_A208_Image1.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MDA208",
+                "Item Desc": "BATTERY TEST CABLE 10 FT*",
+                "MANUFACTURER LONG NAME": "Midtronics, Inc.",
+                "ADDITIONAL INFORMATION": "Length 10 Foot; Used On MDX-600 Series Battery and Electrical System Analyzer",
+                "MANUFACTURER PART NUMBER": "A208",
+                "Product Group Id": "MD00",
+                "Bin Code": "CG094",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [
+                {
+                    "title": "Brochure",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/Midtronics_00005_1_4_BROC.pdf"
+                }
+            ],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA208-Battery/Electrical System Analyzer Field Cable-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda018-n-midtronics-inc/CLENCfe9f2f464f03f281b376f73c35d79451?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:49.403383",
+            "original_product_data": {
+                "title": "MDA018-N-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda018-n-midtronics-inc/CLENCfe9f2f464f03f281b376f73c35d79451?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA018-N-\"MIDTRONICS, INC\"",
+            "description_short": "Inductive Amp Clamp for EXP Models*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$444.00 / EA",
+            "availability": "Your Price:$444.00 / EAAvailability:2 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDA018-N",
+                "Item Desc": "Inductive Amp Clamp for EXP Models*",
+                "Product Group Id": "MD00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "90303090",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA018-N-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda033-midtronics-inc/CLENC0dba9b43f6cd52ce?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:51.339829",
+            "original_product_data": {
+                "title": "MDA033-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda033-midtronics-inc/CLENC0dba9b43f6cd52ce?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA033-\"MIDTRONICS, INC\"",
+            "description_short": "LEAD STUD ADAPTOR SET 2 MALE 2 FEMALE*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$49.33 / EA",
+            "availability": "Your Price:$49.33 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MDA033_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDA033",
+                "Item Desc": "LEAD STUD ADAPTOR SET 2 MALE 2 FEMALE*",
+                "Product Group Id": "MD00",
+                "Country of Origin": "US",
+                "Harmonization Code": "90299088",
+                "Bin Code": "CG095",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA033-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda303-midtronics-inc/CLENC58fedc76d9c21c75?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:53.269434",
+            "original_product_data": {
+                "title": "MDA303-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda303-midtronics-inc/CLENC58fedc76d9c21c75?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA303-\"MIDTRONICS, INC\"",
+            "description_short": "\"GR8 FUSED CABLE, NON-BENCH MODELS*\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$57.23 / EA",
+            "availability": "Your Price:$57.23 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDA303",
+                "Item Desc": "\"GR8 FUSED CABLE, NON-BENCH MODELS*\"",
+                "Product Group Id": "MD00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "85444915",
+                "Bin Code": "CG094",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA303-\"MIDTRONICS, INC\""
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mda609-midtronics-inc/CLENCb2161090033c2d8c?ID=/MIDTRONICS-MD/mfr-7A1",
+            "scraped_timestamp": "2025-09-03T08:33:55.208747",
+            "original_product_data": {
+                "title": "MDA609-\"MIDTRONICS, INC\"",
+                "url": "https://www.midstatetool.com/buy/product/mda609-midtronics-inc/CLENCb2161090033c2d8c?ID=/MIDTRONICS-MD/mfr-7A1"
+            },
+            "product_name": "MDA609-\"MIDTRONICS, INC\"",
+            "description_short": "PRINTER CABLE - REPLACED THE A065*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$33.57 / EA",
+            "availability": "Your Price:$33.57 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MDA609",
+                "Item Desc": "PRINTER CABLE - REPLACED THE A065*",
+                "Product Group Id": "MD00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "\"MIDTRONICS, INC\""
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMIDTRONICS - MDMDA609-\"MIDTRONICS, INC\""
+        }
+    ],
+    "failed_urls": []
+}

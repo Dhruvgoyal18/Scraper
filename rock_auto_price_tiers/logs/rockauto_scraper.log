@@ -1,0 +1,54 @@
+2025-08-05 13:35:06,874 - __main__ - INFO - Using Tor binary: C:\Users\Dhruv Goyal/Desktop/Tor Browser/Browser/firefox.exe
+2025-08-05 13:35:06,876 - __main__ - ERROR - Failed to start Tor browser: WebDriver.__init__() got an unexpected keyword argument 'firefox_profile'
+2025-08-05 13:35:06,876 - __main__ - ERROR - Error scraping product: Failed to start Tor browser
+2025-08-05 13:36:36,814 - __main__ - INFO - Using Tor binary: C:\Users\Dhruv Goyal/Desktop/Tor Browser/Browser/firefox.exe
+2025-08-05 13:36:36,815 - __main__ - INFO - Using Tor profile: C:\Users\Dhruv Goyal/Desktop/Tor Browser/Browser/TorBrowser/Data/Browser/profile.default
+2025-08-05 13:36:48,876 - __main__ - ERROR - Error verifying Tor connection: Message: Reached error page: about:neterror?e=proxyConnectFailure&u=https%3A//check.torproject.org/&c=UTF-8&d=The%20connection%20was%20refused%20when%20attempting%20to%20contact%20the%20proxy%20server%20you%20have%20configured.%20Please%20check%20your%20proxy%20settings%20and%20try%20again.
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+UnknownError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:832:5
+checkReadyState@chrome://remote/content/marionette/navigate.sys.mjs:58:24
+onNavigation@chrome://remote/content/marionette/navigate.sys.mjs:330:39
+emit@resource://gre/modules/EventEmitter.sys.mjs:148:20
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteEventsParent.sys.mjs:33:25
+
+2025-08-05 13:36:48,877 - __main__ - ERROR - Failed to verify Tor connection
+2025-08-05 13:36:48,878 - __main__ - ERROR - Error scraping product: Failed to start Tor browser
+2025-08-05 13:36:51,480 - __main__ - INFO - Browser closed successfully
+2025-08-05 13:40:18,111 - __main__ - INFO - Using Tor binary: C:\Users\Dhruv Goyal/Desktop/Tor Browser/Browser/firefox.exe
+2025-08-05 13:40:18,114 - __main__ - INFO - Using Tor profile: C:\Users\Dhruv Goyal/Desktop/Tor Browser/Browser/TorBrowser/Data/Browser/profile.default
+2025-08-05 13:40:35,895 - __main__ - ERROR - Error verifying Tor connection: Message: Reached error page: about:neterror?e=proxyConnectFailure&u=https%3A//check.torproject.org/&c=UTF-8&d=The%20connection%20was%20refused%20when%20attempting%20to%20contact%20the%20proxy%20server%20you%20have%20configured.%20Please%20check%20your%20proxy%20settings%20and%20try%20again.
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+UnknownError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:832:5
+checkReadyState@chrome://remote/content/marionette/navigate.sys.mjs:58:24
+onNavigation@chrome://remote/content/marionette/navigate.sys.mjs:330:39
+emit@resource://gre/modules/EventEmitter.sys.mjs:148:20
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteEventsParent.sys.mjs:33:25
+
+2025-08-05 13:40:35,896 - __main__ - ERROR - Failed to verify Tor connection
+2025-08-05 13:40:35,896 - __main__ - ERROR - Error scraping product: Failed to start Tor browser
+2025-08-05 13:40:38,599 - __main__ - INFO - Browser closed successfully
+2025-08-05 13:40:42,817 - __main__ - INFO - Using Tor binary: C:\Users\Dhruv Goyal/Desktop/Tor Browser/Browser/firefox.exe
+2025-08-05 13:40:42,818 - __main__ - INFO - Using Tor profile: C:\Users\Dhruv Goyal/Desktop/Tor Browser/Browser/TorBrowser/Data/Browser/profile.default
+2025-08-05 13:40:50,694 - __main__ - ERROR - Error verifying Tor connection: Message: Reached error page: about:neterror?e=proxyConnectFailure&u=https%3A//check.torproject.org/&c=UTF-8&d=The%20connection%20was%20refused%20when%20attempting%20to%20contact%20the%20proxy%20server%20you%20have%20configured.%20Please%20check%20your%20proxy%20settings%20and%20try%20again.
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+UnknownError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:832:5
+checkReadyState@chrome://remote/content/marionette/navigate.sys.mjs:58:24
+onNavigation@chrome://remote/content/marionette/navigate.sys.mjs:330:39
+emit@resource://gre/modules/EventEmitter.sys.mjs:148:20
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteEventsParent.sys.mjs:33:25
+openPromptSync@resource://gre/modules/Prompter.sys.mjs:1060:17
+confirmEx@resource://gre/modules/Prompter.sys.mjs:1488:10
+confirmEx@resource://gre/modules/Prompter.sys.mjs:302:14
+showConfirm@resource://gre/modules/TorLauncherUtil.sys.mjs:372:25
+showRestartPrompt@resource://gre/modules/TorLauncherUtil.sys.mjs:415:17
+firstWindowLoaded@resource://gre/modules/TorProviderBuilder.sys.mjs:249:45
+
+2025-08-05 13:40:50,695 - __main__ - ERROR - Failed to verify Tor connection
+2025-08-05 13:40:50,696 - __main__ - ERROR - Error scraping product: Failed to start Tor browser
+2025-08-05 13:40:53,353 - __main__ - INFO - Browser closed successfully

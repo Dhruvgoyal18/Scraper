@@ -1,0 +1,31 @@
+{
+    "brand_name": "FAW",
+    "brand_url": "https://www.rockauto.com/en/catalog/faw",
+    "years": [
+        {
+            "year": "2023",
+            "year_url": "https://www.rockauto.com/en/catalog/faw,2023",
+            "models": []
+        },
+        {
+            "year": "2022",
+            "year_url": "https://www.rockauto.com/en/catalog/faw,2022",
+            "models": []
+        },
+        {
+            "year": "2021",
+            "year_url": "https://www.rockauto.com/en/catalog/faw,2021",
+            "models": []
+        },
+        {
+            "year": "2009",
+            "year_url": "https://www.rockauto.com/en/catalog/faw,2009",
+            "models": []
+        },
+        {
+            "year": "2008",
+            "year_url": "https://www.rockauto.com/en/catalog/faw,2008",
+            "models": []
+        }
+    ]
+}

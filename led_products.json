@@ -1,0 +1,69 @@
+{
+  "product": [
+    {
+      "company_name": "MENTOR",
+      "product_id": "1258.7041",
+      "product_name": "LEDs",
+      "product_description": "LED Uni-Color Yellow 2-Pin T/R",
+      "image_link": "",
+      "product_technical_specifications": {
+        "Automotive": false,
+        "PPAP": false,
+        "Mounting": "Surface Mount",
+        "Package Height": 8.4,
+        "Package Width": 4.3,
+        "Package Length": 4.3,
+        "PCB changed": 2,
+        "EU RoHS": "Compliant",
+        "ECCN (US)": "EAR99",
+        "Part Status": "Active",
+        "Type": "Uni-Color",
+        "Product Category": "Chip LED",
+        "Color": "Yellow",
+        "Number of LEDs": 1,
+        "Lens Shape Type": "Circular",
+        "Lens Appearance": "Colored Diffused",
+        "Mounting Orientation": "Right Angle",
+        "Intensity": "12mcd(Max)",
+        "Dominant Wavelength (nm)": 588,
+        "Viewing Angle (°)": 100,
+        "Maximum Forward Current (mA)": 30,
+        "Test Current (mA)": 10,
+        "Maximum Forward Voltage (V)": 2.5,
+        "Reverse Voltage (V)": 5,
+        "Minimum Operating Temperature (°C)": -40,
+        "Maximum Operating Temperature (°C)": 85,
+        "Lead Standoff": false,
+        "Supplier Color": "Yellow",
+        "High Power": false,
+        "High Brightness": false,
+        "Packaging": "Tape and Reel",
+        "Pin Count": 2
+      },
+      "product_inventory": [
+        {
+          "stock_available": 637,
+          "minimum_order_quantity": 81,
+          "ship_from": "Netherlands",
+          "country_of_origin": "Tunisia",
+          "date_code": "2511+",
+          "manufacturer_lead_time": "0 weeks",
+          "price_breaks": [
+            {
+              "quantity_range": "81+",
+              "unit_price": 1.4514
+            },
+            {
+              "quantity_range": "100+",
+              "unit_price": 1.3994
+            },
+            {
+              "quantity_range": "500+",
+              "unit_price": 1.3621
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

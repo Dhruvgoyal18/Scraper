@@ -1,0 +1,300 @@
+{
+    "brand_name": "MERFIN (NPS CORP) - MH",
+    "brand_info": {
+        "name": "MERFIN (NPS CORP) - MH",
+        "url": "https://www.midstatetool.com/catalog/shop/MERFIN-NPS-CORP-MH/mfr-79Z?a=1",
+        "products": [
+            {
+                "title": "MH53822-Roll Wipe-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh53822-roll-wipe-merfin-hygienic-pro/CLENC6fea6dda5a54cae2?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            {
+                "title": "MH54094-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh54094-merfin-hygienic-pro/CLENCdd79d31e1b8ff42a?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            {
+                "title": "MH7800N-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh7800n-merfin-hygienic-pro/CLENC9088c9e62d1d4d9d?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            {
+                "title": "MH1000-2-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh1000-2-merfin-hygienic-pro/CLENC136a3949bb7bee15ed7d86a365a7ec22?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            {
+                "title": "MH1002-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh1002-merfin-hygienic-pro/CLENC07b85fea9ac1e22a?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            {
+                "title": "MH50840-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh50840-merfin-hygienic-pro/CLENC6c05ae4abc5b1a61?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-03T08:29:42.259352",
+    "total_products": 6,
+    "successful_scrapes": 6,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/mh53822-roll-wipe-merfin-hygienic-pro/CLENC6fea6dda5a54cae2?ID=/MERFIN-NPS-CORP-MH/mfr-79Z",
+            "scraped_timestamp": "2025-09-03T08:29:42.682705",
+            "original_product_data": {
+                "title": "MH53822-Roll Wipe-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh53822-roll-wipe-merfin-hygienic-pro/CLENC6fea6dda5a54cae2?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            "product_name": "MH53822-Roll Wipe-MERFIN HYGIENIC PRO",
+            "description_short": "$SPILFYTER LIGHT DUTY ROLL IN A BX",
+            "description_list": [
+                "Roll Wipe",
+                "Type 2-Ply, Full Embossed, Single Fold Pop-Up",
+                "Length 1400 Foot",
+                "Width 10 Inch",
+                "Material Paper",
+                "Color White",
+                "Packaging Type Branded Box",
+                "Application Grocery Check-Out Line, Shop or on Utility Truck",
+                "Applicable Standard EPA"
+            ],
+            "features_benefits": [
+                "Spilfyter Utility 2-Ply Single-Fold Pop-Up Wipe In A Box White",
+                "Fully embossed wipe",
+                "Easy, one-sheet dispensing eliminates waste",
+                "Streak-free glass and surface cleaning",
+                "Ideal for detail and assembly wiping",
+                "Use in grocery check-out lines, shops or on utility trucks",
+                "Convenient, portable box",
+                "100% recycled paper",
+                "Quality and performance at a great value",
+                "EPA compliant",
+                "Energy Star Certified"
+            ],
+            "upc": null,
+            "part_number": "53822",
+            "manufacturer_part_number": "53822",
+            "unspsc": "47131502",
+            "price": "Your Price:$83.55 / RL",
+            "availability": "Your Price:$83.55 / RLAvailability:17 RL",
+            "manufacturer": "CORP",
+            "manufacturer_logo": "https://images.tradeservice.com/MFRLOGOS/LOGO_Spilfyter.png",
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MH53822_L.jpg",
+                "additional_images": [
+                    "https://images.tradeservice.com/ProductImages/DIR100300/NPSCorp-Spilfyter_53822_Image1.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/NPSCorp-Spilfyter_53822_Image2.jpg",
+                    "https://images.tradeservice.com/ProductImages/DIR100300/NPSCorp-Spilfyter_53822_Image3.jpg"
+                ]
+            },
+            "specifications": {
+                "Order Part Number": "MH53822",
+                "Item Desc": "$SPILFYTER LIGHT DUTY ROLL IN A BX",
+                "MANUFACTURER LONG NAME": "NPS Corp. (Spilfyter)",
+                "ADDITIONAL INFORMATION": "Applicable Standard EPA",
+                "MANUFACTURER PART NUMBER": "53822",
+                "Product Group Id": "MH00",
+                "Bin Code": "APDOCK",
+                "Default Selling Unit": "RL",
+                "Product Group Desc": "MERFIN HYGIENIC PRO"
+            },
+            "resources": [
+                {
+                    "title": "Additional Specification Sheet",
+                    "url": "https://images.tradeservice.com/ATTACHMENTS/DIR100302/NPSCorp-Spilfyter_00004_1_DATA.pdf"
+                },
+                {
+                    "title": "Video URL",
+                    "url": "https://youtu.be/9oTIzDElDMY"
+                }
+            ],
+            "package_info": {
+                "Package/Shipping Quantity": "1200 Wipe per Roll",
+                "Package/Shipping Weight": "10.500 Pound",
+                "Package/Shipping Volume": "1.792 Cubic Foot"
+            },
+            "breadcrumb": "ManufacturersMERFIN (NPS CORP) - MHMH53822-Roll Wipe-MERFIN HYGIENIC PRO"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mh54094-merfin-hygienic-pro/CLENCdd79d31e1b8ff42a?ID=/MERFIN-NPS-CORP-MH/mfr-79Z",
+            "scraped_timestamp": "2025-09-03T08:29:44.710426",
+            "original_product_data": {
+                "title": "MH54094-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh54094-merfin-hygienic-pro/CLENCdd79d31e1b8ff42a?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            "product_name": "MH54094-MERFIN HYGIENIC PRO",
+            "description_short": "DISPENSER BRACKET F/8875",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Call for price",
+            "availability": "7 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MH54094",
+                "Item Desc": "DISPENSER BRACKET F/8875",
+                "Product Group Id": "MH00",
+                "Country of Origin": "US",
+                "Harmonization Code": "39249090",
+                "Bin Code": "AP103",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "MERFIN HYGIENIC PRO"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMERFIN (NPS CORP) - MHMH54094-MERFIN HYGIENIC PRO"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mh7800n-merfin-hygienic-pro/CLENC9088c9e62d1d4d9d?ID=/MERFIN-NPS-CORP-MH/mfr-79Z",
+            "scraped_timestamp": "2025-09-03T08:29:46.667887",
+            "original_product_data": {
+                "title": "MH7800N-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh7800n-merfin-hygienic-pro/CLENC9088c9e62d1d4d9d?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            "product_name": "MH7800N-MERFIN HYGIENIC PRO",
+            "description_short": "$HAND TOWELS/CS OF 6",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$68.61 / CS",
+            "availability": "Your Price:$68.61 / CSAvailability:1 CS",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MH7800N_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MH7800N",
+                "Item Desc": "$HAND TOWELS/CS OF 6",
+                "Product Group Id": "MH00",
+                "Country of Origin": "US",
+                "Harmonization Code": "48181200",
+                "Bin Code": "AQ021",
+                "Default Selling Unit": "CS",
+                "Product Group Desc": "MERFIN HYGIENIC PRO"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMERFIN (NPS CORP) - MHMH7800N-MERFIN HYGIENIC PRO"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mh1000-2-merfin-hygienic-pro/CLENC136a3949bb7bee15ed7d86a365a7ec22?ID=/MERFIN-NPS-CORP-MH/mfr-79Z",
+            "scraped_timestamp": "2025-09-03T08:29:48.643610",
+            "original_product_data": {
+                "title": "MH1000-2-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh1000-2-merfin-hygienic-pro/CLENC136a3949bb7bee15ed7d86a365a7ec22?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            "product_name": "MH1000-2-MERFIN HYGIENIC PRO",
+            "description_short": "GRAY DISPENSER* f/820J & 8350J/each",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$21.46 / EA",
+            "availability": "Your Price:$21.46 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MH1000-2",
+                "Item Desc": "GRAY DISPENSER* f/820J & 8350J/each",
+                "Product Group Id": "MH00",
+                "Country of Origin": "US",
+                "Harmonization Code": "39249000",
+                "Bin Code": "AQ014",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "MERFIN HYGIENIC PRO"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMERFIN (NPS CORP) - MHMH1000-2-MERFIN HYGIENIC PRO"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mh1002-merfin-hygienic-pro/CLENC07b85fea9ac1e22a?ID=/MERFIN-NPS-CORP-MH/mfr-79Z",
+            "scraped_timestamp": "2025-09-03T08:29:50.592255",
+            "original_product_data": {
+                "title": "MH1002-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh1002-merfin-hygienic-pro/CLENC07b85fea9ac1e22a?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            "product_name": "MH1002-MERFIN HYGIENIC PRO",
+            "description_short": "DISPENSER CENTER PULL - EA",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$45.18 / EA",
+            "availability": "Your Price:$45.18 / EAAvailability:13 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/MH1002_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MH1002",
+                "Item Desc": "DISPENSER CENTER PULL - EA",
+                "Product Group Id": "MH00",
+                "Country of Origin": "US",
+                "Harmonization Code": "39249090",
+                "Bin Code": "FF044",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "MERFIN HYGIENIC PRO"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMERFIN (NPS CORP) - MHMH1002-MERFIN HYGIENIC PRO"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/mh50840-merfin-hygienic-pro/CLENC6c05ae4abc5b1a61?ID=/MERFIN-NPS-CORP-MH/mfr-79Z",
+            "scraped_timestamp": "2025-09-03T08:29:52.534390",
+            "original_product_data": {
+                "title": "MH50840-MERFIN HYGIENIC PRO",
+                "url": "https://www.midstatetool.com/buy/product/mh50840-merfin-hygienic-pro/CLENC6c05ae4abc5b1a61?ID=/MERFIN-NPS-CORP-MH/mfr-79Z"
+            },
+            "product_name": "MH50840-MERFIN HYGIENIC PRO",
+            "description_short": "BLUE ROLL 200 SHEETS 4/CS",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Call for price",
+            "availability": "1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "MH50840",
+                "Item Desc": "BLUE ROLL 200 SHEETS 4/CS",
+                "Product Group Id": "MH00",
+                "Bin Code": "APDOCK",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "MERFIN HYGIENIC PRO"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersMERFIN (NPS CORP) - MHMH50840-MERFIN HYGIENIC PRO"
+        }
+    ],
+    "failed_urls": []
+}

@@ -1,0 +1,448 @@
+{
+    "categories": [
+        {
+            "category": "Apparel & Garments",
+            "url": "https://textilepages.com/textile-products/apparel-garments",
+            "subcategories": [
+                {
+                    "subcategory_name": "Children's Wear",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/childrens-wear"
+                },
+                {
+                    "subcategory_name": "Ethnic Wear",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/ethnic-wear"
+                },
+                {
+                    "subcategory_name": "Formal Dress",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/formal-dress"
+                },
+                {
+                    "subcategory_name": "Jeans",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/jeans"
+                },
+                {
+                    "subcategory_name": "Ladies Wear",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/ladies-wear"
+                },
+                {
+                    "subcategory_name": "Mens Wear",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/mens-wear"
+                },
+                {
+                    "subcategory_name": "Sportswear",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/sportswear"
+                },
+                {
+                    "subcategory_name": "Swimwear & Beachwear",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/swimwear-beachwear"
+                },
+                {
+                    "subcategory_name": "T-Shirt",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/t-shirts"
+                },
+                {
+                    "subcategory_name": "Underwear & Nightwear",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/underwear-nightwear"
+                },
+                {
+                    "subcategory_name": "Winter Clothes",
+                    "subcategory_url": "https://textilepages.com/apparel-garments/winter-clothes"
+                }
+            ]
+        },
+        {
+            "category": "Fabric",
+            "url": "https://textilepages.com/textile-products/fabric",
+            "subcategories": [
+                {
+                    "subcategory_name": "Blended & Interweave",
+                    "subcategory_url": "https://textilepages.com/fabric/blended-interweave"
+                },
+                {
+                    "subcategory_name": "Canvas Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/canvas-fabric"
+                },
+                {
+                    "subcategory_name": "Cotton Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/cotton-fabric"
+                },
+                {
+                    "subcategory_name": "Denim Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/denim-fabric"
+                },
+                {
+                    "subcategory_name": "Jacquard Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/jacquard-fabric"
+                },
+                {
+                    "subcategory_name": "Knitted Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/knitted-fabric"
+                },
+                {
+                    "subcategory_name": "Linen Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/linen-fabric"
+                },
+                {
+                    "subcategory_name": "Non Woven Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/non-woven-fabric"
+                },
+                {
+                    "subcategory_name": "Satin Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/satin-fabric"
+                },
+                {
+                    "subcategory_name": "Silk Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/silk-fabric"
+                },
+                {
+                    "subcategory_name": "Suiting Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/suiting-fabric"
+                },
+                {
+                    "subcategory_name": "Twill Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/twill-fabric"
+                },
+                {
+                    "subcategory_name": "Viscose Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/viscose-fabric"
+                },
+                {
+                    "subcategory_name": "Wool Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/wool-fabric"
+                },
+                {
+                    "subcategory_name": "Woven Fabric",
+                    "subcategory_url": "https://textilepages.com/fabric/woven-fabric"
+                },
+                {
+                    "subcategory_name": "Other Fabrics",
+                    "subcategory_url": "https://textilepages.com/fabric/other-fabrics"
+                }
+            ]
+        },
+        {
+            "category": "Fibre & Raw Textiles",
+            "url": "https://textilepages.com/textile-products/fibre-raw-textiles",
+            "subcategories": [
+                {
+                    "subcategory_name": "Cotton",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/cotton"
+                },
+                {
+                    "subcategory_name": "Hemp Fiber",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/hemp-fiber"
+                },
+                {
+                    "subcategory_name": "Manmade Fibres",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/manmade-fibres"
+                },
+                {
+                    "subcategory_name": "Natural Fibres",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/natural-fibres"
+                },
+                {
+                    "subcategory_name": "Silk",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/silk"
+                },
+                {
+                    "subcategory_name": "Synthetic Fibres",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/synthetic-fibres"
+                },
+                {
+                    "subcategory_name": "Wool & Feather",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/wool-feather"
+                },
+                {
+                    "subcategory_name": "Other textile Fiber",
+                    "subcategory_url": "https://textilepages.com/fibre-raw-textiles/other-textile-fiber"
+                }
+            ]
+        },
+        {
+            "category": "Garment Accessories",
+            "url": "https://textilepages.com/textile-products/garment-accessories",
+            "subcategories": [
+                {
+                    "subcategory_name": "Button",
+                    "subcategory_url": "https://textilepages.com/garment-accessories/garments-button"
+                },
+                {
+                    "subcategory_name": "Flake & Sequin",
+                    "subcategory_url": "https://textilepages.com/garment-accessories/flake-sequin"
+                },
+                {
+                    "subcategory_name": "Labels & Tags",
+                    "subcategory_url": "https://textilepages.com/garment-accessories/garment-labels-tags"
+                },
+                {
+                    "subcategory_name": "Lining & Pads",
+                    "subcategory_url": "https://textilepages.com/garment-accessories/garments-lining-pads"
+                },
+                {
+                    "subcategory_name": "Ribbon",
+                    "subcategory_url": "https://textilepages.com/garment-accessories/ribbon"
+                },
+                {
+                    "subcategory_name": "Zipper & Slider",
+                    "subcategory_url": "https://textilepages.com/garment-accessories/zipper-slider"
+                },
+                {
+                    "subcategory_name": "Other Garment Accessories",
+                    "subcategory_url": "https://textilepages.com/garment-accessories/other-garment-accessories"
+                }
+            ]
+        },
+        {
+            "category": "Home Textiles",
+            "url": "https://textilepages.com/textile-products/home-textiles",
+            "subcategories": [
+                {
+                    "subcategory_name": "Beddings",
+                    "subcategory_url": "https://textilepages.com/home-textiles/beddings"
+                },
+                {
+                    "subcategory_name": "Blanket",
+                    "subcategory_url": "https://textilepages.com/home-textiles/blanket"
+                },
+                {
+                    "subcategory_name": "Curtains",
+                    "subcategory_url": "https://textilepages.com/home-textiles/curtains"
+                },
+                {
+                    "subcategory_name": "Cushion",
+                    "subcategory_url": "https://textilepages.com/home-textiles/cushion"
+                },
+                {
+                    "subcategory_name": "Kitchen Textiles",
+                    "subcategory_url": "https://textilepages.com/home-textiles/kitchen-textiles"
+                },
+                {
+                    "subcategory_name": "Table Cloths",
+                    "subcategory_url": "https://textilepages.com/home-textiles/table-cloths"
+                },
+                {
+                    "subcategory_name": "Towel",
+                    "subcategory_url": "https://textilepages.com/home-textiles/towel"
+                },
+                {
+                    "subcategory_name": "Other Home Textiles",
+                    "subcategory_url": "https://textilepages.com/home-textiles/other-home-textiles"
+                }
+            ]
+        },
+        {
+            "category": "Leather & Footwear",
+            "url": "https://textilepages.com/textile-products/leather-footwear",
+            "subcategories": [
+                {
+                    "subcategory_name": "Finished Leather",
+                    "subcategory_url": "https://textilepages.com/leather-footwear/finished-leather"
+                },
+                {
+                    "subcategory_name": "Footwear",
+                    "subcategory_url": "https://textilepages.com/leather-footwear/footwear"
+                },
+                {
+                    "subcategory_name": "Leather Bags & Accessories",
+                    "subcategory_url": "https://textilepages.com/leather-footwear/leather-bags-accessories"
+                },
+                {
+                    "subcategory_name": "Leather Garments",
+                    "subcategory_url": "https://textilepages.com/leather-footwear/leather-garments"
+                },
+                {
+                    "subcategory_name": "Synthetic Leather",
+                    "subcategory_url": "https://textilepages.com/leather-footwear/synthetic-leather"
+                }
+            ]
+        },
+        {
+            "category": "Technical Textiles",
+            "url": "https://textilepages.com/textile-products/technical-textiles",
+            "subcategories": [
+                {
+                    "subcategory_name": "Agro Textiles",
+                    "subcategory_url": "https://textilepages.com/technical-textiles/agro-textiles"
+                },
+                {
+                    "subcategory_name": "Automotive",
+                    "subcategory_url": "https://textilepages.com/technical-textiles/automotive"
+                },
+                {
+                    "subcategory_name": "Construction Textiles",
+                    "subcategory_url": "https://textilepages.com/technical-textiles/construction-textiles"
+                },
+                {
+                    "subcategory_name": "Medical Textiles",
+                    "subcategory_url": "https://textilepages.com/technical-textiles/medical-textiles"
+                },
+                {
+                    "subcategory_name": "Packaging Textiles",
+                    "subcategory_url": "https://textilepages.com/technical-textiles/packaging-textiles"
+                },
+                {
+                    "subcategory_name": "Sport Textiles",
+                    "subcategory_url": "https://textilepages.com/technical-textiles/sport-textiles"
+                }
+            ]
+        },
+        {
+            "category": "Textile Dyes & Chemicals",
+            "url": "https://textilepages.com/textile-products/textile-dyes-chemicals",
+            "subcategories": [
+                {
+                    "subcategory_name": "Dye Intermediates",
+                    "subcategory_url": "https://textilepages.com/textile-dyes-chemicals/dye-intermediates"
+                },
+                {
+                    "subcategory_name": "Dyes",
+                    "subcategory_url": "https://textilepages.com/textile-dyes-chemicals/dyes"
+                },
+                {
+                    "subcategory_name": "Finishing Chemicals",
+                    "subcategory_url": "https://textilepages.com/textile-dyes-chemicals/finishing-chemicals"
+                },
+                {
+                    "subcategory_name": "Pigments",
+                    "subcategory_url": "https://textilepages.com/textile-dyes-chemicals/pigments"
+                },
+                {
+                    "subcategory_name": "Preparatory Chemicals",
+                    "subcategory_url": "https://textilepages.com/textile-dyes-chemicals/preparatory-chemicals"
+                },
+                {
+                    "subcategory_name": "Processing Chemicals",
+                    "subcategory_url": "https://textilepages.com/textile-dyes-chemicals/processing-chemicals"
+                },
+                {
+                    "subcategory_name": "Other Textile Chemicals",
+                    "subcategory_url": "https://textilepages.com/textile-dyes-chemicals/other-textile-chemicals"
+                }
+            ]
+        },
+        {
+            "category": "Textile Machinery",
+            "url": "https://textilepages.com/textile-products/textile-machinery",
+            "subcategories": [
+                {
+                    "subcategory_name": "Clothing Industry Equipment",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/clothing-industry-equipment"
+                },
+                {
+                    "subcategory_name": "Coating Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/coating-machinery"
+                },
+                {
+                    "subcategory_name": "Dyeing, Printing & Finishing",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/dyeing-printing-finishing"
+                },
+                {
+                    "subcategory_name": "Knitting Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/knitting-machinery"
+                },
+                {
+                    "subcategory_name": "Laundry",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/laundry"
+                },
+                {
+                    "subcategory_name": "Nonwoven Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/nonwoven-machinery"
+                },
+                {
+                    "subcategory_name": "Preparatory  Process Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/preparatory-process-machinery"
+                },
+                {
+                    "subcategory_name": "Sewing & Garments Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/sewing-garments-machinery"
+                },
+                {
+                    "subcategory_name": "Spinning Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/spinning-machinery"
+                },
+                {
+                    "subcategory_name": "Textile Machinery Parts",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/textile-machinery-parts"
+                },
+                {
+                    "subcategory_name": "Weaving Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/weaving-machinery"
+                },
+                {
+                    "subcategory_name": "Other Textile Machinery",
+                    "subcategory_url": "https://textilepages.com/textile-machinery/other-textile-machinery"
+                }
+            ]
+        },
+        {
+            "category": "Yarn",
+            "url": "https://textilepages.com/textile-products/yarn",
+            "subcategories": [
+                {
+                    "subcategory_name": "Blended Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/blended-yarn"
+                },
+                {
+                    "subcategory_name": "Chemical Fiber Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/chemical-fiber-yarn"
+                },
+                {
+                    "subcategory_name": "Cotton Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/cotton-yarn"
+                },
+                {
+                    "subcategory_name": "Fancy Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/fancy-yarn"
+                },
+                {
+                    "subcategory_name": "Filament Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/filament-yarn"
+                },
+                {
+                    "subcategory_name": "Jute Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/jute-yarn"
+                },
+                {
+                    "subcategory_name": "Knitting Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/knitting-yarn"
+                },
+                {
+                    "subcategory_name": "Metallic Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/metallic-yarn"
+                },
+                {
+                    "subcategory_name": "Silk Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/silk-yarn"
+                },
+                {
+                    "subcategory_name": "Spun Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/spun-yarn"
+                },
+                {
+                    "subcategory_name": "Textured Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/textured-yarn"
+                },
+                {
+                    "subcategory_name": "Thread",
+                    "subcategory_url": "https://textilepages.com/yarn/thread"
+                },
+                {
+                    "subcategory_name": "Wool Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/wool-yarn"
+                },
+                {
+                    "subcategory_name": "Woven Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/woven-yarn"
+                },
+                {
+                    "subcategory_name": "Yarn Waste",
+                    "subcategory_url": "https://textilepages.com/yarn/yarn-waste"
+                },
+                {
+                    "subcategory_name": "Other Textile Yarn",
+                    "subcategory_url": "https://textilepages.com/yarn/other-textile-yarn"
+                }
+            ]
+        }
+    ]
+}

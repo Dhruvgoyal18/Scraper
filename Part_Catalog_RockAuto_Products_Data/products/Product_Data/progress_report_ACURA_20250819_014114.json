@@ -1,0 +1,24 @@
+{
+  "brand_name": "ACURA",
+  "report_timestamp": "2025-08-19T01:41:14.917622",
+  "total_subcategories": 37131,
+  "processed_subcategories": 0,
+  "remaining_subcategories": 37131,
+  "completion_percentage": 0.0,
+  "total_products_found": 0,
+  "existing_files": [],
+  "processed_urls": [],
+  "remaining_urls": [
+    "https://www.rockauto.com/en/catalog/acura,2025,adx,1.5l+l4+turbocharged,3458284,engine,oil+filter,5340",
+    "https://www.rockauto.com/en/catalog/acura,2025,adx,1.5l+l4+turbocharged,3458284,fuel+&+air,air+filter,6192",
+    "https://www.rockauto.com/en/catalog/acura,2025,adx,1.5l+l4+turbocharged,3458284,heat+&+air+conditioning,a/c+refrigerant+oil,6928",
+    "https://www.rockauto.com/en/catalog/acura,2025,adx,1.5l+l4+turbocharged,3458284,heat+&+air+conditioning,cabin+air+filter,6832",
+    "https://www.rockauto.com/en/catalog/acura,2025,integra,1.5l+l4+turbocharged,3455476,body+&+lamp+assembly,bumper+bracket,12236",
+    "https://www.rockauto.com/en/catalog/acura,2025,integra,1.5l+l4+turbocharged,3455476,body+&+lamp+assembly,bumper+cover,1344",
+    "https://www.rockauto.com/en/catalog/acura,2025,integra,1.5l+l4+turbocharged,3455476,body+&+lamp+assembly,bumper+cover+retainer,690",
+    "https://www.rockauto.com/en/catalog/acura,2025,integra,1.5l+l4+turbocharged,3455476,body+&+lamp+assembly,bumper+cover+support,689",
+    "https://www.rockauto.com/en/catalog/acura,2025,integra,1.5l+l4+turbocharged,3455476,body+&+lamp+assembly,bumper+reinforcement,12238",
+    "https://www.rockauto.com/en/catalog/acura,2025,integra,1.5l+l4+turbocharged,3455476,body+&+lamp+assembly,fender,1380"
+  ],
+  "sample_note": "Only first 10 remaining URLs shown"
+}

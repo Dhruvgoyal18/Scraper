@@ -1,0 +1,16 @@
+{
+    "brand_name": "ALLSTATE",
+    "brand_url": "https://www.rockauto.com/en/catalog/allstate",
+    "years": [
+        {
+            "year": "1953",
+            "year_url": "https://www.rockauto.com/en/catalog/allstate,1953",
+            "models": []
+        },
+        {
+            "year": "1952",
+            "year_url": "https://www.rockauto.com/en/catalog/allstate,1952",
+            "models": []
+        }
+    ]
+}

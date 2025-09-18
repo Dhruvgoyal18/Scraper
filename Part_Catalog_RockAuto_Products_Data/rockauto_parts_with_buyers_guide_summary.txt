@@ -1,0 +1,57 @@
+RockAuto Parts Extraction Summary
+==================================================
+
+Total parts found: 2
+
+--- Part 1 ---
+Manufacturer: RAYBESTOS
+Part Number: MGD9M
+Description: R-Line; Semi-Metallic
+Category: Unknown
+Price: $12.72
+Total: 
+Pack Size: 1
+Market Flags: US
+Market Flags Details:
+  Flag 1:
+    Market: US
+    Type: US
+    Associated Text: Rear
+    Title: Flag indicates this part fits vehicles sold in the USA. It does not indicate where the part was made...
+Buyer's Guide Status: success
+  Title: Buyer's Guide : RAYBESTOS MGD9M Brake Pad
+  Compatible Vehicles: 44 entries
+  Vehicle Compatibility:
+    1. ABARTH | 1000 | 1962-1969
+    2. ABARTH | 850 | 1962-1966
+    3. ABARTH | SIMCA | 1962-1969
+    4. AC | 428 | 1967-1973
+    5. ALFA ROMEO | 2600 | 1963-1968
+    ... and 39 more entries
+
+--- Part 2 ---
+Manufacturer: RAYBESTOS
+Part Number: PGD9M
+Description: Element 3; Semi-Metallic
+Category: Unknown
+Price: $17.80
+Total: 
+Pack Size: 1
+Market Flags: US
+Market Flags Details:
+  Flag 1:
+    Market: US
+    Type: US
+    Associated Text: Rear
+    Title: Flag indicates this part fits vehicles sold in the USA. It does not indicate where the part was made...
+Buyer's Guide Status: success
+  Title: Buyer's Guide : RAYBESTOS PGD9M Brake Pad
+  Compatible Vehicles: 44 entries
+  Vehicle Compatibility:
+    1. ABARTH | 1000 | 1962-1969
+    2. ABARTH | 850 | 1962-1966
+    3. ABARTH | SIMCA | 1962-1969
+    4. AC | 428 | 1967-1973
+    5. ALFA ROMEO | 2600 | 1963-1968
+    ... and 39 more entries
+

@@ -1,0 +1,475 @@
+{
+  "company_name": "Wamco, Inc",
+  "company_link": "https://www.arrow.com/en/manufacturers/wamco",
+  "num_products": 155,
+  "all_products_link": [
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-1000/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-500/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-625/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-350/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-125/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-750/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-375/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a0351/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19091452/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2152a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2151a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6013m5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1090d3-28v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1091qm5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19040252/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19091450/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a0357/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a0350/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k-mp01/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1032qd5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1090a5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/m63638-5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-7152as15/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l7-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191u1-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m7-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k04l0300/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1050qa3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1050c3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1051a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19040351/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19080255/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19081250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-c7a/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2194a1-28v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-215/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-42030c-1200/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19011352/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a0250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19210252/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19211351/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a1250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a1350/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a1351/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19210350/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2110a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2111a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19210251/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2111a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2112a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2110a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2113a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2150a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2150a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2153a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l1-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l7-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l1-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191u1-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191u5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191u5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6010m1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m1-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m7-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m1-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6012qm5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k-lc01/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k04n0300/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k04w0300/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091qm5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1030d1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1030d3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1031d3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1031qd3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1032d5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1031qd1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1050a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1031d1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1033d5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1033qd5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1050c1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1050qc1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1050a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1051c1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1050qa1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1051c3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1051a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1051qa1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1052qc5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1052c5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1053c5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1052a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1051qa3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1053qc5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-1090a1-28v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19210250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a0250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19210252/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19211351/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a1250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a1350/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a1351/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19210350/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2110a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2111a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19210251/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2111a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2112a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2110a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2113a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2150a1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2150a3/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2153a5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l1-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l7-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l1-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191l5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191u1-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191u5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2191u5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6010m1/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m1-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m5-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m7-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091m1-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6012qm5/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k-lc01/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k04n0300/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k04w0300/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-6091qm5-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19011251/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-715as15/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19011352/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2194a1-12v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a0352/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05d09w0600/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-19081250/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-c7a/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2194a1-28v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-clip-310/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/ms25237-387/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-192a0251x/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/8gh004554-28/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/m63631-2/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl64621/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-b05k17l1200/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-7152-006/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-2194a1-24v/wamco"
+    },
+    {
+      "product_link": "https://www.arrow.com/en/products/wl-685as15/wamco"
+    }
+  ]
+}

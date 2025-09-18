@@ -1,0 +1,33 @@
+2025-08-03 19:42:01,244 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/hsb187/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:42:01,245 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/hsb187/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:42:01,247 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:42:03,585 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/tc814-tb/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:42:03,587 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/tc814-tb/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:42:03,600 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:42:05,629 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/tbm0750/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:42:05,629 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/tbm0750/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:42:05,646 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:42:07,245 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.
+2025-08-03 19:42:50,151 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/hsb187/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:42:50,151 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/hsb187/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:42:50,171 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:43:00,276 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/hsb187/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:43:00,277 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/hsb187/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:43:00,297 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:43:08,567 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/hsb187/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:43:08,568 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/hsb187/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:43:08,585 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:43:18,912 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/hsb187/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:43:18,912 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/hsb187/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:43:18,933 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:43:23,054 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.
+2025-08-03 19:43:47,821 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/hsb187/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:43:47,821 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/hsb187/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:43:47,823 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:43:55,284 - ERROR - Firecrawl scraping failed for https://www.arrow.com/en/products/hsb187/thomas-betts: Unsupported parameter(s) for scrape_url: params. Please refer to the API documentation for the correct parameters.
+2025-08-03 19:43:55,284 - ERROR - \u274c Scraping failed for URL: https://www.arrow.com/en/products/hsb187/thomas-betts. Error: Failed to get HTML content from Firecrawl
+2025-08-03 19:43:55,285 - INFO - Failed product data saved to failed_products.json
+2025-08-03 19:43:58,800 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.

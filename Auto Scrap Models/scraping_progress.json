@@ -1,0 +1,32 @@
+{
+  "status": "processing_brand",
+  "current_position": {
+    "brand_name": "CHANGAN",
+    "brand_index": 43,
+    "year": "1947",
+    "year_index": 24,
+    "model": "428",
+    "model_index": 1,
+    "submodel": "7.0L V8",
+    "submodel_index": 1,
+    "category": "Wiper & Washer",
+    "category_index": 11,
+    "subcategory": "Valve Stem Seal",
+    "subcategory_index": 25,
+    "last_successful_subcategory": "Valve Stem Seal"
+  },
+  "file_info": {
+    "current_file_counter": 1,
+    "created_files": [
+      "rockauto_complete_catalog_part_1.json"
+    ],
+    "current_file_size_bytes": 1389089
+  },
+  "totals": {
+    "brands_completed": 42,
+    "total_brands": 295,
+    "total_products_scraped": 2155,
+    "total_subcategories_completed": 561
+  },
+  "timestamp": "2025-08-28 06:36:46"
+}

@@ -1,0 +1,3681 @@
+2025-08-01 23:55:09,395 - INFO - 
+
+For url: https://www.arrow.com/en/products/hsb187/thomas-betts
+
+2025-08-04 14:56:30,561 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 14:56:47,020 - INFO - 
+
+For url: https://www.arrow.com/en/products/hsb187/thomas-betts
+
+2025-08-04 14:58:17,765 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLInputElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 14:58:20,373 - INFO - Single image present, so getting error for multi image component
+2025-08-04 14:58:22,432 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 14:58:37,249 - INFO - 
+
+For url: https://www.arrow.com/en/products/tc814-tb/thomas-betts
+
+2025-08-04 14:58:52,077 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 14:59:57,618 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 14:59:58,435 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:00:18,224 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:00:19,869 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:00:37,749 - INFO - 
+
+For url: https://www.arrow.com/en/products/tbm0750/thomas-betts
+
+2025-08-04 15:00:52,015 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:02:19,718 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.
+2025-08-04 15:02:39,480 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:02:51,601 - INFO - 
+
+For url: https://www.arrow.com/en/products/tbm0750/thomas-betts
+
+2025-08-04 15:03:10,005 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:04:12,524 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:04:49,999 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:04:51,830 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:05:07,875 - INFO - 
+
+For url: https://www.arrow.com/en/products/rsk-flag-b4/thomas-betts
+
+2025-08-04 15:05:27,861 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:05:31,530 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.
+2025-08-04 15:06:15,854 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:06:25,596 - INFO - 
+
+For url: https://www.arrow.com/en/products/rsk-flag-b4/thomas-betts
+
+2025-08-04 15:06:35,132 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:07:43,036 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLSelectElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:07:43,467 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:07:59,846 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:08:02,368 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:08:04,439 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:08:16,474 - INFO - 
+
+For url: https://www.arrow.com/en/products/gsc287/thomas-betts
+
+2025-08-04 15:08:25,361 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:08:33,757 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.
+2025-08-04 15:08:56,707 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:09:11,930 - INFO - 
+
+For url: https://www.arrow.com/en/products/gsc287/thomas-betts
+
+2025-08-04 15:09:20,762 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:09:37,825 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.
+2025-08-04 15:16:05,793 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:16:21,918 - INFO - 
+
+For url: https://www.arrow.com/en/products/gsc287/thomas-betts
+
+2025-08-04 15:16:40,444 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:17:58,541 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:18:00,642 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:18:17,725 - INFO - 
+
+For url: https://www.arrow.com/en/products/gsc415/thomas-betts
+
+2025-08-04 15:18:32,913 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:19:25,681 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:19:26,003 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:19:27,871 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:19:38,593 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:19:40,371 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:19:49,328 - INFO - 
+
+For url: https://www.arrow.com/en/products/hsb500-c/thomas-betts
+
+2025-08-04 15:20:05,768 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:21:17,870 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:21:20,438 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:21:22,226 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:21:33,117 - INFO - 
+
+For url: https://www.arrow.com/en/products/pig0301-0-d/thomas-betts
+
+2025-08-04 15:21:50,242 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:22:58,124 - WARNING - Realistic click simulation failed: Message: element not interactable: [object HTMLParagraphElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:23:20,415 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:23:22,434 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:23:38,680 - INFO - 
+
+For url: https://www.arrow.com/en/products/pig2408-0-d/thomas-betts
+
+2025-08-04 15:23:59,294 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:25:14,912 - WARNING - Enhanced hover simulation failed: Message: element not interactable: https://www.arrow.com/en/products/pig2408-0-d/thomas-betts# has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:25:16,689 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:25:19,338 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:25:20,846 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:25:35,772 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyht25m/thomas-betts
+
+2025-08-04 15:25:51,699 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:27:20,605 - INFO - No Image Slides Found
+2025-08-04 15:27:20,642 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:27:31,041 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty524mr/thomas-betts
+
+2025-08-04 15:27:46,333 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:28:49,210 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:28:58,476 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:28:58,880 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLSelectElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:29:01,486 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:29:03,768 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:29:21,375 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty125-40-39-100/thomas-betts
+
+2025-08-04 15:29:36,457 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:30:37,540 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:30:53,282 - WARNING - Enhanced hover simulation failed: Message: element not interactable: https://www.arrow.com/en/components has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:30:55,715 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:30:57,572 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:31:10,561 - INFO - 
+
+For url: https://www.arrow.com/en/products/ts1435hf/thomas-betts
+
+2025-08-04 15:31:28,203 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:32:29,489 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLSelectElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:32:41,393 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:32:43,973 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:32:46,128 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:33:03,468 - INFO - 
+
+For url: https://www.arrow.com/en/products/tc376/thomas-betts
+
+2025-08-04 15:33:21,895 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:34:22,251 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLInputElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:34:23,070 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:34:35,078 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLImageElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:34:35,938 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:34:45,256 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:34:47,094 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:35:01,240 - INFO - 
+
+For url: https://www.arrow.com/en/products/m20m16m/thomas-betts
+
+2025-08-04 15:35:16,776 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:36:12,772 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLSelectElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:36:14,771 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:36:15,095 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:36:17,066 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:36:27,738 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:36:29,836 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:36:40,050 - INFO - 
+
+For url: https://www.arrow.com/en/products/nvnv-m160-10/thomas-betts
+
+2025-08-04 15:37:00,354 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:38:14,849 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:38:17,282 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:38:19,217 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:38:29,747 - INFO - 
+
+For url: https://www.arrow.com/en/products/rb63/thomas-betts
+
+2025-08-04 15:38:49,509 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:40:10,688 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:40:22,845 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:40:34,141 - INFO - 
+
+For url: https://www.arrow.com/en/products/rb4f/thomas-betts
+
+2025-08-04 15:40:47,550 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:41:01,649 - WARNING - Breadcrumb items not found within timeout
+2025-08-04 15:41:05,883 - WARNING - Company name element not found within timeout
+2025-08-04 15:41:10,057 - WARNING - Part number element not found within timeout
+2025-08-04 15:41:14,290 - WARNING - Product name element not found within timeout
+2025-08-04 15:41:18,528 - WARNING - Product description element not found within timeout
+2025-08-04 15:41:23,798 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:41:26,202 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:41:28,337 - WARNING - No images found
+2025-08-04 15:41:28,370 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:41:44,203 - INFO - 
+
+For url: https://www.arrow.com/en/products/2522/thomas-betts
+
+2025-08-04 15:41:58,163 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:43:14,659 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLInputElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:43:37,955 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:43:40,130 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:43:54,807 - INFO - 
+
+For url: https://www.arrow.com/en/products/hsb375-c/thomas-betts
+
+2025-08-04 15:44:10,723 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:45:10,465 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:45:19,370 - WARNING - Enhanced hover simulation failed: Message: element not interactable: https://www.arrow.com/globalecs/ has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:45:21,875 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:45:23,965 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:45:35,776 - INFO - 
+
+For url: https://www.arrow.com/en/products/tc121-tb/thomas-betts
+
+2025-08-04 15:45:52,309 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:46:39,797 - WARNING - Realistic click simulation failed: Message: element not interactable: [object HTMLImageElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:46:44,877 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:46:53,701 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:46:55,764 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:47:04,426 - INFO - 
+
+For url: https://www.arrow.com/en/products/tc140/thomas-betts
+
+2025-08-04 15:47:19,719 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:48:27,043 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:48:29,597 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:48:31,456 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:48:42,193 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty125-40-100/thomas-betts
+
+2025-08-04 15:48:58,933 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:49:58,567 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:50:14,634 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:50:17,242 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:50:19,185 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:50:31,406 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty200-40/thomas-betts
+
+2025-08-04 15:50:50,742 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:51:55,856 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:52:10,452 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:52:13,075 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:52:15,263 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:52:32,720 - INFO - 
+
+For url: https://www.arrow.com/en/products/mpny-1000-9-c/thomas-betts
+
+2025-08-04 15:52:52,868 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:53:59,138 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:54:12,000 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:54:14,259 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:54:29,411 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyb25mx/thomas-betts
+
+2025-08-04 15:54:45,458 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:56:03,629 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:56:05,909 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:56:08,467 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:56:10,663 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:56:21,228 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyb23mx/thomas-betts
+
+2025-08-04 15:56:38,138 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:57:38,987 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:57:50,613 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:57:52,616 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:58:08,386 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty23mfr/thomas-betts
+
+2025-08-04 15:58:23,987 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:59:23,908 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLSelectElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 15:59:26,509 - INFO - Single image present, so getting error for multi image component
+2025-08-04 15:59:28,535 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 15:59:42,732 - INFO - 
+
+For url: https://www.arrow.com/en/products/ra48/thomas-betts
+
+2025-08-04 16:00:02,021 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:01:35,290 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:01:37,042 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:02:09,902 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:02:09,902 - INFO - 
+
+For url: https://www.arrow.com/en/products/ra49v/thomas-betts
+
+2025-08-04 16:02:26,716 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:03:34,315 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:03:34,852 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:03:37,397 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:03:38,966 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:03:51,539 - INFO - 
+
+For url: https://www.arrow.com/en/products/hsb125/thomas-betts
+
+2025-08-04 16:04:09,220 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:05:04,565 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLSelectElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:05:25,436 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:05:31,152 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:05:32,656 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:05:40,662 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyb25m/thomas-betts
+
+2025-08-04 16:05:57,363 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:07:08,626 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:07:15,819 - INFO - No Image Slides Found
+2025-08-04 16:07:15,845 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:07:32,868 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty27m-2/thomas-betts
+
+2025-08-04 16:07:53,019 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:08:45,375 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:08:58,915 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:09:00,552 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:09:11,443 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty300-40-100/thomas-betts
+
+2025-08-04 16:09:25,481 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:10:42,956 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:10:44,765 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:11:01,549 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty23mx/thomas-betts
+
+2025-08-04 16:11:22,823 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:12:25,231 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:12:32,839 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLSelectElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:12:41,887 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:12:43,558 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:12:51,837 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty400-50-100/thomas-betts
+
+2025-08-04 16:13:06,138 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:14:25,657 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:14:26,052 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:14:28,319 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:14:30,331 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:14:38,424 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty-25m-2/thomas-betts
+
+2025-08-04 16:14:55,050 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:15:47,572 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:15:54,887 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLButtonElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:15:57,270 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:15:59,254 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:16:08,327 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyhb23m/thomas-betts
+
+2025-08-04 16:16:22,586 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:17:08,868 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:17:10,559 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:17:11,090 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:17:13,544 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:17:15,607 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:17:29,573 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty100-18x-c/thomas-betts
+
+2025-08-04 16:17:47,775 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:18:58,891 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:19:00,717 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:19:08,732 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty524mr-ndt/thomas-betts
+
+2025-08-04 16:19:23,338 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:20:53,350 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:20:55,313 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:21:10,800 - INFO - 
+
+For url: https://www.arrow.com/en/products/tc5344a/thomas-betts
+
+2025-08-04 16:21:27,323 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:22:48,943 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:22:51,441 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:22:53,378 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:23:06,810 - INFO - 
+
+For url: https://www.arrow.com/en/products/srpe-6-9/thomas-betts
+
+2025-08-04 16:23:19,367 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:24:36,434 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:24:38,876 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:24:40,884 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:24:57,528 - INFO - 
+
+For url: https://www.arrow.com/en/products/hsb750/thomas-betts
+
+2025-08-04 16:25:13,107 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:26:10,430 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLInputElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:26:14,313 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:26:16,777 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:26:18,424 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:26:28,236 - INFO - 
+
+For url: https://www.arrow.com/en/products/rc63v/thomas-betts
+
+2025-08-04 16:26:45,806 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:27:41,305 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:28:03,489 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:28:05,798 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:28:07,974 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:28:25,714 - INFO - 
+
+For url: https://www.arrow.com/en/products/tc142/thomas-betts
+
+2025-08-04 16:28:43,831 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:29:44,887 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:29:59,653 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:30:01,673 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:30:19,377 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyb232m/thomas-betts
+
+2025-08-04 16:30:37,492 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:31:59,149 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:32:01,064 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:32:15,007 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyb24m/thomas-betts
+
+2025-08-04 16:32:27,573 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:33:26,101 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:33:28,312 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:33:40,961 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty523mxr/thomas-betts
+
+2025-08-04 16:33:55,108 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:35:10,645 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:35:12,163 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:35:21,786 - INFO - 
+
+For url: https://www.arrow.com/en/products/tc141/thomas-betts
+
+2025-08-04 16:35:40,869 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:36:39,857 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:36:41,943 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:37:08,014 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:37:09,809 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:37:21,339 - INFO - 
+
+For url: https://www.arrow.com/en/products/fcc-2a/thomas-betts
+
+2025-08-04 16:37:35,985 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:38:51,325 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:38:54,706 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:38:57,146 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:38:59,058 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:39:08,541 - INFO - 
+
+For url: https://www.arrow.com/en/products/ty242m/thomas-betts
+
+2025-08-04 16:39:22,720 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:40:24,342 - WARNING - Enhanced hover simulation failed: Message: element not interactable: [object HTMLLabelElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:40:28,956 - WARNING - Realistic click simulation failed: Message: element not interactable: [object HTMLHeadingElement] has no size and location
+  (Session info: chrome=138.0.7204.184); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementnotinteractableexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739dea]
+	(No symbol) [0x0x7ff6bf741789]
+	(No symbol) [0x0x7ff6bf74482c]
+	(No symbol) [0x0x7ff6bf7448ff]
+	(No symbol) [0x0x7ff6bf797624]
+	(No symbol) [0x0x7ff6bf79685b]
+	(No symbol) [0x0x7ff6bf7ebda8]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:40:31,252 - INFO - Single image present, so getting error for multi image component
+2025-08-04 16:40:32,937 - INFO - Product data saved to scraped_products_1.json
+2025-08-04 16:40:46,009 - INFO - 
+
+For url: https://www.arrow.com/en/products/tyb23m/thomas-betts
+
+2025-08-04 16:41:00,128 - WARNING - Enhanced mouse movement simulation failed: Message: move target out of bounds
+  (Session info: chrome=138.0.7204.184)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bf986f75+76917]
+	GetHandleVerifier [0x0x7ff6bf986fd0+77008]
+	(No symbol) [0x0x7ff6bf739c1c]
+	(No symbol) [0x0x7ff6bf7eb9be]
+	(No symbol) [0x0x7ff6bf7b846a]
+	(No symbol) [0x0x7ff6bf7e065c]
+	(No symbol) [0x0x7ff6bf7b8243]
+	(No symbol) [0x0x7ff6bf781431]
+	(No symbol) [0x0x7ff6bf7821c3]
+	GetHandleVerifier [0x0x7ff6bfc5d2ad+3051437]
+	GetHandleVerifier [0x0x7ff6bfc57903+3028483]
+	GetHandleVerifier [0x0x7ff6bfc7589d+3151261]
+	GetHandleVerifier [0x0x7ff6bf9a183e+185662]
+	GetHandleVerifier [0x0x7ff6bf9a96ff+218111]
+	GetHandleVerifier [0x0x7ff6bf98faf4+112628]
+	GetHandleVerifier [0x0x7ff6bf98fca9+113065]
+	GetHandleVerifier [0x0x7ff6bf976c78+10616]
+	BaseThreadInitThunk [0x0x7fffb504e8d7+23]
+	RtlUserThreadStart [0x0x7fffb613c34c+44]
+
+2025-08-04 16:41:17,420 - INFO - 
+\U0001f6d1 KeyboardInterrupt received. Stopping scraper gracefully.

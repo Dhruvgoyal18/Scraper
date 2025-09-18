@@ -1,0 +1,38 @@
+[
+  {
+    "manufacturer": "RAYBESTOS",
+    "part_number": "MGD9M",
+    "description": "R-Line; Semi-Metallic",
+    "price": "",
+    "application": "Front",
+    "info_url": "https://www.rockauto.com/en/moreinfo.php?pk=11751273&cc=1438885&pt=1684",
+    "image_url": "https://www.rockauto.com/info/27/MGD9M_FRO__ra_m.jpg",
+    "core_price": "$0.00",
+    "pack_size": "",
+    "total_price": "",
+    "alternate_parts": "",
+    "part_key": "11751273",
+    "car_code": "1438885",
+    "part_type": "1684",
+    "catalog_name": "RAYBESTOS",
+    "belongs_to_listing": "7"
+  },
+  {
+    "manufacturer": "RAYBESTOS",
+    "part_number": "PGD9M",
+    "description": "Element 3; Semi-Metallic",
+    "price": "",
+    "application": "Front",
+    "info_url": "https://www.rockauto.com/en/moreinfo.php?pk=298881&cc=1438885&pt=1684",
+    "image_url": "https://www.rockauto.com/info/27/PGD9M_FRO__ra_m.jpg",
+    "core_price": "$0.00",
+    "pack_size": "",
+    "total_price": "",
+    "alternate_parts": "",
+    "part_key": "298881",
+    "car_code": "1438885",
+    "part_type": "1684",
+    "catalog_name": "RAYBESTOS",
+    "belongs_to_listing": "7"
+  }
+]

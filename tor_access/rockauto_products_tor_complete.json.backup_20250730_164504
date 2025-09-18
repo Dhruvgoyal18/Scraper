@@ -1,0 +1,223 @@
+{
+  "scrape_session": {
+    "timestamp": "2025-07-30T16:38:35.007544",
+    "total_urls": 24363,
+    "base_url": "https://www.rockauto.com",
+    "save_interval": 5,
+    "delay": 3,
+    "log_file": "logs/rockauto_tor_complete_scraper_20250730_163810.log",
+    "tor_enabled": true,
+    "headless": false,
+    "includes_pricing": true,
+    "includes_images": true,
+    "successful_scrapes": 5,
+    "failed_scrapes": 0,
+    "processed_urls": 5,
+    "last_updated": "2025-07-30T16:44:15.528090",
+    "resumed_at": "2025-07-30T16:43:29.546898"
+  },
+  "products": [
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=10671829&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:38:53.006430",
+      "status": "success",
+      "response_time": 18.0,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "BLACKHAT"
+        },
+        "header_description": "Unstructured Cap; Black",
+        "product_description": "Wear your RockAuto pride with a RockAuto Hat! Unstructured fit, mid profile, unwashed, chino cottonBlack hat with silver stitching detailAdjustable velcro closureEmbroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": null,
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/blackHat_19_FR.jpg",
+          "https://www.rockauto.com/info/999/blackHat_19_BK.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "BLACKHAT",
+          "price": "€4.76",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108557&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:39:05.153387",
+      "status": "success",
+      "response_time": 9.13,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B1"
+        },
+        "header_description": "12\" Cuffed Beanie; Heather Charcoal",
+        "product_description": "Keep warm in this RockAuto branded beanie! Offered in both fleece lined and unlined options, this comfortable beanie is the perfect addition to your cooler weather wardrobe. Features: 100% acrylic exterior12\" cuffed beanie fits all head sizes without pullingLined option: 100% polyester fleeceAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B1-U",
+          "B1-L}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B1L_9-27.jpg",
+          "https://www.rockauto.com/info/999/B1L-2_9-27.jpg",
+          "https://www.rockauto.com/info/999/B1U_9-27.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B1",
+          "price": "Choose Lining Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.81)",
+              "package": "Unlined",
+              "total_price": "(€7.81)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Fleece Lined",
+              "total_price": "(€8.62)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108561&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:43:46.389492",
+      "status": "success",
+      "response_time": 16.84,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B2"
+        },
+        "header_description": "12\" Cuffed Beanie; Heather Navy",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, unlined beanie is the perfect addition to your cooler weather wardrobe. Features: 50/50 acrylic/polyester12\" cuffed beanie fits all head sizes without pullingAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B2-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B2U_9-27-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B2",
+          "price": "€7.81",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=15108565&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:02.558961",
+      "status": "success",
+      "response_time": 13.16,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B3"
+        },
+        "header_description": "12\" Cuffed Beanie; Maroon",
+        "product_description": "Keep warm in this RockAuto branded beanie! This comfortable, unlined beanie is the perfect addition to your cooler weather wardrobe. Features: 100% acrylic exterior12\" cuffed beanie fits all head sizes without pullingAdjustable cuff, shown as 3\"Length: 12\"; Width: 7.5\"Embroidered RockAuto logo",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B3-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/B3U_9-27-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B3",
+          "price": "€7.81",
+          "package": "Sold in packs of 1",
+          "total_price": "",
+          "pricing_options": []
+        },
+        "specifications": null
+      }
+    },
+    {
+      "url": "https://www.rockauto.com/en/moreinfo.php?pk=16215297&cc=0&pt=131",
+      "scraped_at": "2025-07-30T16:44:15.513655",
+      "status": "success",
+      "response_time": 9.94,
+      "data": {
+        "header": {
+          "brand": "ROCKAUTO",
+          "part_number": "B4"
+        },
+        "header_description": "12\" Cuffed Beanie; Black",
+        "product_description": "Keep warm in this RockAuto branded beanie! Offered in both jersey lined and unlined options, this comfortable beanie is the perfect addition to your cooler weather wardrobe.",
+        "comparison_chart": [],
+        "part_information": null,
+        "warnings": null,
+        "oem_numbers": [
+          "B4-JL",
+          "B4-U}"
+        ],
+        "warranty_info": {
+          "provider": ""
+        },
+        "images": [
+          "https://www.rockauto.com/info/999/b4_10-2.jpg",
+          "https://www.rockauto.com/info/999/b4Wliner_10-2.jpg",
+          "https://www.rockauto.com/info/999/b4Lined_10-2.jpg"
+        ],
+        "stock_and_pricing_info": {
+          "manufacturer": "ROCKAUTO",
+          "part_number": "B4",
+          "price": "Choose Lining Below",
+          "package": "",
+          "total_price": "",
+          "pricing_options": [
+            {
+              "price": "(€7.81)",
+              "package": "Unlined",
+              "total_price": "(€7.81)"
+            },
+            {
+              "price": "(€8.62)",
+              "package": "Jersey Lined",
+              "total_price": "(€8.62)"
+            }
+          ]
+        },
+        "specifications": null
+      }
+    }
+  ]
+}

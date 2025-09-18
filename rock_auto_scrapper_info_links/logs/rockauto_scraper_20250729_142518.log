@@ -1,0 +1,407 @@
+2025-07-29 14:25:18,699 - RockAutoScraper - INFO - _setup_logging:74 - ============================================================
+2025-07-29 14:25:18,701 - RockAutoScraper - INFO - _setup_logging:75 - RockAutoScraper initialized
+2025-07-29 14:25:18,702 - RockAutoScraper - INFO - _setup_logging:76 - Log file: logs/rockauto_scraper_20250729_142518.log
+2025-07-29 14:25:18,702 - RockAutoScraper - INFO - _setup_logging:77 - Base URL: https://www.rockauto.com
+2025-07-29 14:25:18,703 - RockAutoScraper - INFO - _setup_logging:78 - Request delay: 1s
+2025-07-29 14:25:18,710 - RockAutoScraper - INFO - _setup_logging:79 - ============================================================
+2025-07-29 14:25:18,884 - RockAutoScraper - INFO - main:640 - Loaded 24363 URLs from rockauto_categories_final.json
+2025-07-29 14:25:19,013 - RockAutoScraper - INFO - main:654 - Current Progress - Status: in_progress, Processed: 2660/24363 URLs
+2025-07-29 14:25:19,014 - RockAutoScraper - INFO - main:657 - Completion: 10.9%
+2025-07-29 14:25:19,014 - RockAutoScraper - INFO - scrape_multiple_urls:478 - Starting batch scrape of 24363 URLs
+2025-07-29 14:25:19,106 - RockAutoScraper - INFO - load_existing_results:462 - Loaded existing results from rockauto_products.json
+2025-07-29 14:25:19,107 - RockAutoScraper - INFO - scrape_multiple_urls:500 - Resuming from index 2660 (already scraped 2660 URLs)
+2025-07-29 14:25:19,108 - RockAutoScraper - INFO - scrape_multiple_urls:511 - Processing 21703 remaining URLs
+2025-07-29 14:25:19,109 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2661/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421957&cc=0&pt=1000594
+2025-07-29 14:25:19,109 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421957&cc=0&pt=1000594
+2025-07-29 14:25:20,852 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L591'}
+2025-07-29 14:25:20,853 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:20,854 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:20,854 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:20,855 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:20,856 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:20,856 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:20,858 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:20,858 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421957&cc=0&pt=1000594 (took 1.74s)
+2025-07-29 14:25:21,860 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2662/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421963&cc=0&pt=1000594
+2025-07-29 14:25:21,861 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421963&cc=0&pt=1000594
+2025-07-29 14:25:22,260 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L593'}
+2025-07-29 14:25:22,260 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:22,261 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:22,261 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:22,261 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:22,262 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 22 OEM numbers
+2025-07-29 14:25:22,263 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:22,264 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:22,264 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421963&cc=0&pt=1000594 (took 0.4s)
+2025-07-29 14:25:23,265 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2663/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421966&cc=0&pt=1000594
+2025-07-29 14:25:23,266 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421966&cc=0&pt=1000594
+2025-07-29 14:25:23,730 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L594'}
+2025-07-29 14:25:23,732 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:23,734 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:23,735 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:23,736 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:23,737 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:23,738 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:23,740 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:23,741 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421966&cc=0&pt=1000594 (took 0.46s)
+2025-07-29 14:25:24,742 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2664/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421969&cc=0&pt=1000594
+2025-07-29 14:25:24,743 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421969&cc=0&pt=1000594
+2025-07-29 14:25:25,188 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L595'}
+2025-07-29 14:25:25,189 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:25,190 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:25,190 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:25,191 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:25,191 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 12 OEM numbers
+2025-07-29 14:25:25,192 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:25,193 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:25,193 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421969&cc=0&pt=1000594 (took 0.44s)
+2025-07-29 14:25:26,194 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2665/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421972&cc=0&pt=1000594
+2025-07-29 14:25:26,196 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421972&cc=0&pt=1000594
+2025-07-29 14:25:26,612 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L596'}
+2025-07-29 14:25:26,613 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:26,613 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:26,614 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:26,614 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:26,615 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 21 OEM numbers
+2025-07-29 14:25:26,616 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:26,617 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:26,617 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421972&cc=0&pt=1000594 (took 0.42s)
+2025-07-29 14:25:27,618 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2666/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421975&cc=0&pt=1000594
+2025-07-29 14:25:27,621 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421975&cc=0&pt=1000594
+2025-07-29 14:25:28,093 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L597'}
+2025-07-29 14:25:28,094 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:28,095 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:28,096 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:28,097 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:28,099 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:28,100 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:28,103 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:28,103 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421975&cc=0&pt=1000594 (took 0.47s)
+2025-07-29 14:25:29,105 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2667/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421978&cc=0&pt=1000594
+2025-07-29 14:25:29,106 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421978&cc=0&pt=1000594
+2025-07-29 14:25:30,032 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L598'}
+2025-07-29 14:25:30,033 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:30,033 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:30,034 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:30,034 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:30,035 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:30,035 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:30,037 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:30,037 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421978&cc=0&pt=1000594 (took 0.93s)
+2025-07-29 14:25:31,038 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2668/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421981&cc=0&pt=1000594
+2025-07-29 14:25:31,039 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421981&cc=0&pt=1000594
+2025-07-29 14:25:31,669 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L599'}
+2025-07-29 14:25:31,670 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:31,670 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:31,671 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:31,672 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:31,673 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 10 OEM numbers
+2025-07-29 14:25:31,673 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:31,675 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:31,675 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421981&cc=0&pt=1000594 (took 0.63s)
+2025-07-29 14:25:32,676 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2669/24363: https://www.rockauto.com/en/moreinfo.php?pk=101063&cc=0&pt=1000594
+2025-07-29 14:25:32,678 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101063&cc=0&pt=1000594
+2025-07-29 14:25:33,094 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '3900'}
+2025-07-29 14:25:33,095 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 90"...
+2025-07-29 14:25:33,095 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 667 characters
+2025-07-29 14:25:33,096 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:33,096 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:33,097 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:25:33,097 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:25:33,099 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:33,099 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101063&cc=0&pt=1000594 (took 0.42s)
+2025-07-29 14:25:34,100 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2670/24363: https://www.rockauto.com/en/moreinfo.php?pk=101064&cc=0&pt=1000594
+2025-07-29 14:25:34,101 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101064&cc=0&pt=1000594
+2025-07-29 14:25:34,527 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '3910'}
+2025-07-29 14:25:34,528 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 91"...
+2025-07-29 14:25:34,528 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 667 characters
+2025-07-29 14:25:34,528 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:34,529 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:34,530 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:34,530 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:25:34,532 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:34,532 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101064&cc=0&pt=1000594 (took 0.43s)
+2025-07-29 14:25:34,533 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 2670 URLs...
+2025-07-29 14:25:34,534 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_142534
+2025-07-29 14:25:34,826 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 14:25:34,827 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 2670/24363 URLs (Success: 2573, Failed: 97)
+2025-07-29 14:25:35,827 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2671/24363: https://www.rockauto.com/en/moreinfo.php?pk=101589&cc=0&pt=1000594
+2025-07-29 14:25:35,829 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101589&cc=0&pt=1000594
+2025-07-29 14:25:36,457 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6992'}
+2025-07-29 14:25:36,457 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 92"...
+2025-07-29 14:25:36,458 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 683 characters
+2025-07-29 14:25:36,458 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:36,458 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:36,459 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:36,459 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:25:36,460 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:36,461 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101589&cc=0&pt=1000594 (took 0.63s)
+2025-07-29 14:25:37,462 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2672/24363: https://www.rockauto.com/en/moreinfo.php?pk=101593&cc=0&pt=1000594
+2025-07-29 14:25:37,463 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101593&cc=0&pt=1000594
+2025-07-29 14:25:37,882 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6996'}
+2025-07-29 14:25:37,882 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 96"...
+2025-07-29 14:25:37,883 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 683 characters
+2025-07-29 14:25:37,883 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:37,884 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:37,886 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:37,887 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:25:37,888 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:37,888 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101593&cc=0&pt=1000594 (took 0.42s)
+2025-07-29 14:25:38,890 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2673/24363: https://www.rockauto.com/en/moreinfo.php?pk=101070&cc=0&pt=1000594
+2025-07-29 14:25:38,891 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101070&cc=0&pt=1000594
+2025-07-29 14:25:39,568 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '3970'}
+2025-07-29 14:25:39,569 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 97"...
+2025-07-29 14:25:39,569 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 667 characters
+2025-07-29 14:25:39,570 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:39,570 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:39,571 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:39,572 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:25:39,573 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:39,573 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101070&cc=0&pt=1000594 (took 0.68s)
+2025-07-29 14:25:40,575 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2674/24363: https://www.rockauto.com/en/moreinfo.php?pk=101072&cc=0&pt=1000594
+2025-07-29 14:25:40,576 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101072&cc=0&pt=1000594
+2025-07-29 14:25:41,014 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '3990'}
+2025-07-29 14:25:41,014 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 99"...
+2025-07-29 14:25:41,015 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 667 characters
+2025-07-29 14:25:41,016 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:41,017 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:41,018 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:41,019 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:25:41,021 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:41,021 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101072&cc=0&pt=1000594 (took 0.44s)
+2025-07-29 14:25:42,023 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2675/24363: https://www.rockauto.com/en/moreinfo.php?pk=101068&cc=0&pt=1000594
+2025-07-29 14:25:42,034 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101068&cc=0&pt=1000594
+2025-07-29 14:25:43,053 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '3950'}
+2025-07-29 14:25:43,054 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 95"...
+2025-07-29 14:25:43,054 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 667 characters
+2025-07-29 14:25:43,055 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:43,055 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:43,056 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:43,057 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:25:43,058 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:43,058 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101068&cc=0&pt=1000594 (took 1.02s)
+2025-07-29 14:25:44,061 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2676/24363: https://www.rockauto.com/en/moreinfo.php?pk=101071&cc=0&pt=1000594
+2025-07-29 14:25:44,066 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101071&cc=0&pt=1000594
+2025-07-29 14:25:44,486 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '3980'}
+2025-07-29 14:25:44,487 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 98"...
+2025-07-29 14:25:44,488 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 667 characters
+2025-07-29 14:25:44,488 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:44,488 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:44,489 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:44,490 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES'}
+2025-07-29 14:25:44,491 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:25:44,491 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=101071&cc=0&pt=1000594 (took 0.42s)
+2025-07-29 14:25:45,492 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2677/24363: https://www.rockauto.com/en/moreinfo.php?pk=612475&cc=0&pt=1000594
+2025-07-29 14:25:45,506 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612475&cc=0&pt=1000594
+2025-07-29 14:25:45,956 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6416BR'}
+2025-07-29 14:25:45,957 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 100 3/4"...
+2025-07-29 14:25:45,958 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:25:45,959 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:45,959 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:45,960 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:45,961 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:45,962 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 12 specifications
+2025-07-29 14:25:45,962 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612475&cc=0&pt=1000594 (took 0.45s)
+2025-07-29 14:25:46,964 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2678/24363: https://www.rockauto.com/en/moreinfo.php?pk=612544&cc=0&pt=1000594
+2025-07-29 14:25:46,965 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612544&cc=0&pt=1000594
+2025-07-29 14:25:47,410 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6485BR'}
+2025-07-29 14:25:47,411 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: B 21/32" x 133 3/8"...
+2025-07-29 14:25:47,412 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:25:47,413 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:47,414 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:47,415 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:47,416 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:47,418 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 12 specifications
+2025-07-29 14:25:47,418 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612544&cc=0&pt=1000594 (took 0.45s)
+2025-07-29 14:25:48,420 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2679/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421702&cc=0&pt=1000594
+2025-07-29 14:25:48,420 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421702&cc=0&pt=1000594
+2025-07-29 14:25:49,664 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5102'}
+2025-07-29 14:25:49,665 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:49,666 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:49,667 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:49,668 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:49,670 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 1 OEM numbers
+2025-07-29 14:25:49,671 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:49,674 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:25:49,674 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421702&cc=0&pt=1000594 (took 1.24s)
+2025-07-29 14:25:50,676 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2680/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421714&cc=0&pt=1000594
+2025-07-29 14:25:50,679 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421714&cc=0&pt=1000594
+2025-07-29 14:25:51,138 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5111'}
+2025-07-29 14:25:51,139 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:51,139 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:51,140 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:51,141 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:51,143 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 11 OEM numbers
+2025-07-29 14:25:51,144 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:51,145 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:25:51,146 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421714&cc=0&pt=1000594 (took 0.46s)
+2025-07-29 14:25:51,146 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 2680 URLs...
+2025-07-29 14:25:51,148 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_142551
+2025-07-29 14:25:51,461 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 14:25:51,461 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 2680/24363 URLs (Success: 2583, Failed: 97)
+2025-07-29 14:25:52,462 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2681/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421696&cc=0&pt=1000594
+2025-07-29 14:25:52,463 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421696&cc=0&pt=1000594
+2025-07-29 14:25:52,889 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5100'}
+2025-07-29 14:25:52,890 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:52,890 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:52,891 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:52,891 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:52,892 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 9 OEM numbers
+2025-07-29 14:25:52,892 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'Closeout Inventory'}
+2025-07-29 14:25:52,893 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 9 specifications
+2025-07-29 14:25:52,893 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421696&cc=0&pt=1000594 (took 0.43s)
+2025-07-29 14:25:53,896 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2682/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421705&cc=0&pt=1000594
+2025-07-29 14:25:53,897 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421705&cc=0&pt=1000594
+2025-07-29 14:25:54,313 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5104'}
+2025-07-29 14:25:54,315 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:54,316 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:54,316 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:54,317 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:54,318 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:25:54,319 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:25:54,321 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:25:54,321 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421705&cc=0&pt=1000594 (took 0.42s)
+2025-07-29 14:25:55,323 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2683/24363: https://www.rockauto.com/en/moreinfo.php?pk=612539&cc=0&pt=1000594
+2025-07-29 14:25:55,324 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612539&cc=0&pt=1000594
+2025-07-29 14:25:55,732 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '6480BR'}
+2025-07-29 14:25:55,733 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 101 7/8"...
+2025-07-29 14:25:55,733 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 529 characters
+2025-07-29 14:25:55,734 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:55,734 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:55,736 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 14 OEM numbers
+2025-07-29 14:25:55,737 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:25:55,738 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 12 specifications
+2025-07-29 14:25:55,739 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=612539&cc=0&pt=1000594 (took 0.41s)
+2025-07-29 14:25:56,740 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2684/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421708&cc=0&pt=1000594
+2025-07-29 14:25:56,741 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421708&cc=0&pt=1000594
+2025-07-29 14:25:57,143 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5106'}
+2025-07-29 14:25:57,144 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:57,144 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:57,145 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:57,145 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:57,147 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 14:25:57,147 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:25:57,149 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:25:57,149 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421708&cc=0&pt=1000594 (took 0.4s)
+2025-07-29 14:25:58,150 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2685/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421720&cc=0&pt=1000594
+2025-07-29 14:25:58,151 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421720&cc=0&pt=1000594
+2025-07-29 14:25:58,568 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5117'}
+2025-07-29 14:25:58,569 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:25:58,570 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:25:58,571 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:25:58,572 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:25:58,573 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 7 OEM numbers
+2025-07-29 14:25:58,574 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:25:58,579 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:25:58,579 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421720&cc=0&pt=1000594 (took 0.42s)
+2025-07-29 14:25:59,583 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2686/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421726&cc=0&pt=1000594
+2025-07-29 14:25:59,584 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421726&cc=0&pt=1000594
+2025-07-29 14:26:00,002 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5120'}
+2025-07-29 14:26:00,004 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:26:00,004 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:26:00,005 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:26:00,006 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:26:00,007 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 2 OEM numbers
+2025-07-29 14:26:00,008 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:26:00,011 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:26:00,012 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421726&cc=0&pt=1000594 (took 0.42s)
+2025-07-29 14:26:01,013 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2687/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421735&cc=0&pt=1000594
+2025-07-29 14:26:01,014 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421735&cc=0&pt=1000594
+2025-07-29 14:26:01,579 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5138'}
+2025-07-29 14:26:01,580 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:26:01,580 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:26:01,581 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:26:01,581 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:26:01,583 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 6 OEM numbers
+2025-07-29 14:26:01,583 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:26:01,585 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:26:01,585 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421735&cc=0&pt=1000594 (took 0.56s)
+2025-07-29 14:26:02,586 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2688/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421738&cc=0&pt=1000594
+2025-07-29 14:26:02,587 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421738&cc=0&pt=1000594
+2025-07-29 14:26:03,348 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5140'}
+2025-07-29 14:26:03,349 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:26:03,350 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:26:03,350 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:26:03,351 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:26:03,352 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 14:26:03,352 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:26:03,354 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:26:03,354 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421738&cc=0&pt=1000594 (took 0.76s)
+2025-07-29 14:26:04,355 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2689/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421732&cc=0&pt=1000594
+2025-07-29 14:26:04,356 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421732&cc=0&pt=1000594
+2025-07-29 14:26:04,768 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5134'}
+2025-07-29 14:26:04,769 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:26:04,770 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:26:04,771 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:26:04,771 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:26:04,773 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 4 OEM numbers
+2025-07-29 14:26:04,773 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:26:04,775 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:26:04,775 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421732&cc=0&pt=1000594 (took 0.41s)
+2025-07-29 14:26:05,778 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2690/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421741&cc=0&pt=1000594
+2025-07-29 14:26:05,779 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421741&cc=0&pt=1000594
+2025-07-29 14:26:06,224 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5143'}
+2025-07-29 14:26:06,225 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:26:06,225 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:26:06,226 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:26:06,226 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:26:06,227 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 10 OEM numbers
+2025-07-29 14:26:06,228 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:26:06,229 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:26:06,229 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421741&cc=0&pt=1000594 (took 0.44s)
+2025-07-29 14:26:06,230 - RockAutoScraper - INFO - scrape_multiple_urls:533 - Saving progress after 2690 URLs...
+2025-07-29 14:26:06,232 - RockAutoScraper - INFO - save_results_to_file:444 - Created backup: rockauto_products.json.backup_20250729_142606
+2025-07-29 14:26:06,570 - RockAutoScraper - INFO - save_results_to_file:449 - Results saved to rockauto_products.json
+2025-07-29 14:26:06,571 - RockAutoScraper - INFO - scrape_multiple_urls:535 - Progress saved! Processed: 2690/24363 URLs (Success: 2593, Failed: 97)
+2025-07-29 14:26:07,573 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2691/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421744&cc=0&pt=1000594
+2025-07-29 14:26:07,574 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421744&cc=0&pt=1000594
+2025-07-29 14:26:07,959 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'DAYCO', 'part_number': 'L5148'}
+2025-07-29 14:26:07,959 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: Premium Utility V-Belt...
+2025-07-29 14:26:07,960 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 808 characters
+2025-07-29 14:26:07,960 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:26:07,960 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:26:07,961 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 7 OEM numbers
+2025-07-29 14:26:07,961 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'DAYCO', 'duration': "DAYCO\xa0Warranty Information:12 months/12,000 miles. Timing Belt Component Kits/60,000 miles, or the life of the automotive manufacturer's original recommended replacement interval."}
+2025-07-29 14:26:07,962 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 7 specifications
+2025-07-29 14:26:07,963 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=5421744&cc=0&pt=1000594 (took 0.38s)
+2025-07-29 14:26:08,964 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2692/24363: https://www.rockauto.com/en/moreinfo.php?pk=295771&cc=0&pt=1000594
+2025-07-29 14:26:08,965 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=295771&cc=0&pt=1000594
+2025-07-29 14:26:09,498 - RockAutoScraper - DEBUG - extract_header:91 - Extracted header: {'brand': 'GATES', 'part_number': '69100'}
+2025-07-29 14:26:09,499 - RockAutoScraper - DEBUG - extract_header_description:102 - Extracted header description: 5L 21/32" x 100"...
+2025-07-29 14:26:09,499 - RockAutoScraper - DEBUG - extract_product_description:123 - Extracted product description: 683 characters
+2025-07-29 14:26:09,499 - RockAutoScraper - DEBUG - extract_comparison_chart:133 - No comparison chart table found
+2025-07-29 14:26:09,500 - RockAutoScraper - DEBUG - extract_part_information_changed:169 - No comparison table found for part information
+2025-07-29 14:26:09,501 - RockAutoScraper - DEBUG - extract_oem_numbers:262 - Extracted 5 OEM numbers
+2025-07-29 14:26:09,502 - RockAutoScraper - DEBUG - extract_warranty_info:294 - Extracted warranty info: {'provider': 'GATES', 'duration': 'GATES\xa0Warranty Information:Limited Lifetime'}
+2025-07-29 14:26:09,503 - RockAutoScraper - DEBUG - extract_product_specifications:369 - Extracted 14 specifications
+2025-07-29 14:26:09,503 - RockAutoScraper - INFO - scrape_product:407 - Successfully scraped: https://www.rockauto.com/en/moreinfo.php?pk=295771&cc=0&pt=1000594 (took 0.53s)
+2025-07-29 14:26:10,505 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2693/24363: https://www.rockauto.com/en/moreinfo.php?pk=612551&cc=0&pt=1000594
+2025-07-29 14:26:10,505 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612551&cc=0&pt=1000594
+2025-07-29 14:26:29,312 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=612551&cc=0&pt=1000594: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 14:26:29,313 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2693: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2025-07-29 14:26:30,314 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2694/24363: https://www.rockauto.com/en/moreinfo.php?pk=101073&cc=0&pt=1000594
+2025-07-29 14:26:30,316 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101073&cc=0&pt=1000594
+2025-07-29 14:26:50,299 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=101073&cc=0&pt=1000594: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:26:50,300 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2694: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:26:51,301 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2695/24363: https://www.rockauto.com/en/moreinfo.php?pk=5421750&cc=0&pt=1000594
+2025-07-29 14:26:51,304 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5421750&cc=0&pt=1000594
+2025-07-29 14:27:11,282 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=5421750&cc=0&pt=1000594: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:27:11,284 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2695: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:27:12,286 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2696/24363: https://www.rockauto.com/en/moreinfo.php?pk=5419116&cc=0&pt=1000779
+2025-07-29 14:27:12,288 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=5419116&cc=0&pt=1000779
+2025-07-29 14:27:32,280 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=5419116&cc=0&pt=1000779: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:27:32,281 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2696: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:27:33,281 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2697/24363: https://www.rockauto.com/en/moreinfo.php?pk=612505&cc=0&pt=1000779
+2025-07-29 14:27:33,284 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612505&cc=0&pt=1000779
+2025-07-29 14:27:53,266 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=612505&cc=0&pt=1000779: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:27:53,267 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2697: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:27:54,269 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2698/24363: https://www.rockauto.com/en/moreinfo.php?pk=612478&cc=0&pt=1000784
+2025-07-29 14:27:54,270 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=612478&cc=0&pt=1000784
+2025-07-29 14:28:14,268 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=612478&cc=0&pt=1000784: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:28:14,269 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2698: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:28:15,276 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2699/24363: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1000861
+2025-07-29 14:28:15,277 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1000861
+2025-07-29 14:28:35,252 - RockAutoScraper - ERROR - scrape_product:412 - Network error scraping https://www.rockauto.com/en/moreinfo.php?pk=101271&cc=0&pt=1000861: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:28:35,252 - RockAutoScraper - WARNING - scrape_multiple_urls:523 - Failed to scrape URL 2699: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2025-07-29 14:28:36,254 - RockAutoScraper - INFO - scrape_multiple_urls:514 - Processing 2700/24363: https://www.rockauto.com/en/moreinfo.php?pk=101334&cc=0&pt=1001510
+2025-07-29 14:28:36,254 - RockAutoScraper - INFO - scrape_product:381 - Starting scrape: https://www.rockauto.com/en/moreinfo.php?pk=101334&cc=0&pt=1001510

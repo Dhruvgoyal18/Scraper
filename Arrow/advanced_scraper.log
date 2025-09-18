@@ -1,0 +1,4146 @@
+2025-08-01 19:16:31,301 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_z6ork6gd
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52656
+2025-08-01 19:16:31,320 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_xbrw5p45
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52657
+2025-08-01 19:16:38,647 - INFO - enabling autodiscover targets
+2025-08-01 19:16:38,649 - INFO - enabling autodiscover targets
+2025-08-01 19:16:38,661 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:38,663 - INFO - terminated browser with pid 21588 successfully
+2025-08-01 19:16:38,663 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:38,664 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:38,666 - INFO - terminated browser with pid 21684 successfully
+2025-08-01 19:16:38,666 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:38,670 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_bgr1t2nl
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52734
+2025-08-01 19:16:38,687 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_pkshk07w
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52735
+2025-08-01 19:16:39,548 - INFO - enabling autodiscover targets
+2025-08-01 19:16:39,659 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:39,848 - INFO - terminated browser with pid 23808 successfully
+2025-08-01 19:16:39,888 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:39,948 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_1mau7499
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52739
+2025-08-01 19:16:39,969 - INFO - enabling autodiscover targets
+2025-08-01 19:16:39,986 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:40,003 - INFO - terminated browser with pid 5716 successfully
+2025-08-01 19:16:40,003 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:40,009 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ewiaowb5
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52742
+2025-08-01 19:16:40,872 - INFO - enabling autodiscover targets
+2025-08-01 19:16:40,951 - INFO - enabling autodiscover targets
+2025-08-01 19:16:41,051 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:41,054 - INFO - terminated browser with pid 23492 successfully
+2025-08-01 19:16:41,056 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:41,060 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_nt4gergw
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52750
+2025-08-01 19:16:41,087 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:41,110 - INFO - terminated browser with pid 21468 successfully
+2025-08-01 19:16:41,111 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:41,120 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_1yoxc8bu
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52751
+2025-08-01 19:16:42,011 - INFO - enabling autodiscover targets
+2025-08-01 19:16:42,063 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:42,119 - INFO - terminated browser with pid 22968 successfully
+2025-08-01 19:16:42,129 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:42,137 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_5cffdhlf
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52761
+2025-08-01 19:16:42,185 - INFO - enabling autodiscover targets
+2025-08-01 19:16:42,208 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:42,210 - INFO - terminated browser with pid 24436 successfully
+2025-08-01 19:16:42,211 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:42,217 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_zvs1mx6t
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52763
+2025-08-01 19:16:43,094 - INFO - enabling autodiscover targets
+2025-08-01 19:16:43,136 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:43,154 - INFO - terminated browser with pid 24028 successfully
+2025-08-01 19:16:43,160 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:43,196 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_pb5dtvww
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52774
+2025-08-01 19:16:43,244 - INFO - enabling autodiscover targets
+2025-08-01 19:16:43,268 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:43,274 - INFO - terminated browser with pid 24432 successfully
+2025-08-01 19:16:43,276 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:43,284 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_kp79cl3t
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52778
+2025-08-01 19:16:44,193 - INFO - enabling autodiscover targets
+2025-08-01 19:16:44,223 - INFO - enabling autodiscover targets
+2025-08-01 19:16:44,285 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:44,350 - INFO - terminated browser with pid 8800 successfully
+2025-08-01 19:16:44,352 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:44,357 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_pkosksid
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52785
+2025-08-01 19:16:44,453 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:44,461 - INFO - terminated browser with pid 8572 successfully
+2025-08-01 19:16:44,462 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:44,468 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_e5ebxvge
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52786
+2025-08-01 19:16:45,396 - INFO - enabling autodiscover targets
+2025-08-01 19:16:45,424 - INFO - enabling autodiscover targets
+2025-08-01 19:16:45,519 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:45,664 - INFO - terminated browser with pid 21400 successfully
+2025-08-01 19:16:45,705 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:45,713 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_yai3nmq1
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52796
+2025-08-01 19:16:45,779 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:45,784 - INFO - terminated browser with pid 24196 successfully
+2025-08-01 19:16:45,785 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:45,789 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_v3n4vy6p
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52797
+2025-08-01 19:16:46,595 - INFO - enabling autodiscover targets
+2025-08-01 19:16:46,652 - INFO - enabling autodiscover targets
+2025-08-01 19:16:46,694 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:46,696 - INFO - terminated browser with pid 24804 successfully
+2025-08-01 19:16:46,697 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:46,708 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_cwijwgwn
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52802
+2025-08-01 19:16:46,781 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:46,839 - INFO - terminated browser with pid 24780 successfully
+2025-08-01 19:16:46,842 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:46,854 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_fgl4uqul
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52811
+2025-08-01 19:16:47,683 - INFO - enabling autodiscover targets
+2025-08-01 19:16:47,784 - INFO - enabling autodiscover targets
+2025-08-01 19:16:47,981 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:47,984 - INFO - terminated browser with pid 21972 successfully
+2025-08-01 19:16:47,986 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:47,991 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_7y_2zms8
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52818
+2025-08-01 19:16:48,018 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:48,024 - INFO - terminated browser with pid 25112 successfully
+2025-08-01 19:16:48,025 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:48,029 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc__pceeqbd
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52819
+2025-08-01 19:16:48,945 - INFO - enabling autodiscover targets
+2025-08-01 19:16:49,015 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:49,039 - INFO - terminated browser with pid 26188 successfully
+2025-08-01 19:16:49,043 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:49,049 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ml6_br2o
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52827
+2025-08-01 19:16:49,145 - INFO - enabling autodiscover targets
+2025-08-01 19:16:49,234 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:49,249 - INFO - terminated browser with pid 26212 successfully
+2025-08-01 19:16:49,251 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:49,263 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_6n5iv_56
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52834
+2025-08-01 19:16:49,969 - INFO - enabling autodiscover targets
+2025-08-01 19:16:50,168 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:50,177 - INFO - terminated browser with pid 20744 successfully
+2025-08-01 19:16:50,178 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:50,193 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_5c5z7t8y
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52840
+2025-08-01 19:16:50,270 - INFO - enabling autodiscover targets
+2025-08-01 19:16:50,290 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:50,315 - INFO - terminated browser with pid 26872 successfully
+2025-08-01 19:16:50,318 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:50,351 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc__rz86_33
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52842
+2025-08-01 19:16:51,131 - INFO - enabling autodiscover targets
+2025-08-01 19:16:51,211 - INFO - enabling autodiscover targets
+2025-08-01 19:16:51,258 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:51,270 - INFO - terminated browser with pid 24928 successfully
+2025-08-01 19:16:51,272 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:51,279 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ra5nd6hm
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52852
+2025-08-01 19:16:51,310 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:51,313 - INFO - terminated browser with pid 22344 successfully
+2025-08-01 19:16:51,314 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:51,321 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_nc_43mwg
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52853
+2025-08-01 19:16:52,154 - INFO - enabling autodiscover targets
+2025-08-01 19:16:52,219 - INFO - enabling autodiscover targets
+2025-08-01 19:16:52,259 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:52,264 - INFO - terminated browser with pid 27500 successfully
+2025-08-01 19:16:52,268 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:52,308 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ktxjebyd
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52864
+2025-08-01 19:16:52,378 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:52,379 - INFO - terminated browser with pid 23236 successfully
+2025-08-01 19:16:52,380 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:52,383 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_uohb3qdn
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52865
+2025-08-01 19:16:53,257 - INFO - enabling autodiscover targets
+2025-08-01 19:16:53,292 - INFO - enabling autodiscover targets
+2025-08-01 19:16:53,328 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:53,355 - INFO - terminated browser with pid 26500 successfully
+2025-08-01 19:16:53,357 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:53,373 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_d8cp0tni
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52881
+2025-08-01 19:16:53,465 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:53,474 - INFO - terminated browser with pid 20820 successfully
+2025-08-01 19:16:53,477 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:53,483 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_h9kmupg5
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52884
+2025-08-01 19:16:54,411 - INFO - enabling autodiscover targets
+2025-08-01 19:16:54,436 - INFO - enabling autodiscover targets
+2025-08-01 19:16:54,509 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:54,515 - INFO - terminated browser with pid 28572 successfully
+2025-08-01 19:16:54,518 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:54,527 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_5iybic2y
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52899
+2025-08-01 19:16:54,541 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:54,546 - INFO - terminated browser with pid 28404 successfully
+2025-08-01 19:16:54,547 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:54,553 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_f6_zbdsy
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52901
+2025-08-01 19:16:55,356 - INFO - enabling autodiscover targets
+2025-08-01 19:16:55,455 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:55,457 - INFO - terminated browser with pid 22776 successfully
+2025-08-01 19:16:55,458 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:55,461 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_o2_xwykh
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52914
+2025-08-01 19:16:55,501 - INFO - enabling autodiscover targets
+2025-08-01 19:16:55,609 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:55,639 - INFO - terminated browser with pid 24216 successfully
+2025-08-01 19:16:55,640 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:55,656 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_jsfqpbaj
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52916
+2025-08-01 19:16:56,379 - INFO - enabling autodiscover targets
+2025-08-01 19:16:56,434 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:56,515 - INFO - terminated browser with pid 28420 successfully
+2025-08-01 19:16:56,515 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:56,519 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_gvvqeuis
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52925
+2025-08-01 19:16:56,670 - INFO - enabling autodiscover targets
+2025-08-01 19:16:56,860 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:56,864 - INFO - terminated browser with pid 22420 successfully
+2025-08-01 19:16:56,865 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:56,871 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_yyecmfjw
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52928
+2025-08-01 19:16:57,484 - INFO - enabling autodiscover targets
+2025-08-01 19:16:57,521 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:57,539 - INFO - terminated browser with pid 28932 successfully
+2025-08-01 19:16:57,542 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:57,556 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_n_pi551_
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52933
+2025-08-01 19:16:57,959 - INFO - enabling autodiscover targets
+2025-08-01 19:16:58,062 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:58,066 - INFO - terminated browser with pid 29352 successfully
+2025-08-01 19:16:58,067 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:58,072 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_dk1x1kcg
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52946
+2025-08-01 19:16:58,537 - INFO - enabling autodiscover targets
+2025-08-01 19:16:58,610 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:58,683 - INFO - terminated browser with pid 27684 successfully
+2025-08-01 19:16:58,689 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:58,720 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ty0lrv0q
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52952
+2025-08-01 19:16:59,067 - INFO - enabling autodiscover targets
+2025-08-01 19:16:59,123 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:59,134 - INFO - terminated browser with pid 28992 successfully
+2025-08-01 19:16:59,138 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:59,230 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_5pbfril_
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52961
+2025-08-01 19:16:59,905 - INFO - enabling autodiscover targets
+2025-08-01 19:16:59,961 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:16:59,963 - INFO - terminated browser with pid 30376 successfully
+2025-08-01 19:16:59,967 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:16:59,990 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_x2voej1v
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52966
+2025-08-01 19:17:00,235 - INFO - enabling autodiscover targets
+2025-08-01 19:17:00,322 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:00,331 - INFO - terminated browser with pid 28104 successfully
+2025-08-01 19:17:00,334 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:00,344 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_hps34vfo
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52969
+2025-08-01 19:17:01,039 - INFO - enabling autodiscover targets
+2025-08-01 19:17:01,095 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:01,142 - INFO - terminated browser with pid 11800 successfully
+2025-08-01 19:17:01,198 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:01,223 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_adlfqxi4
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52982
+2025-08-01 19:17:01,343 - INFO - enabling autodiscover targets
+2025-08-01 19:17:01,396 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:01,414 - INFO - terminated browser with pid 31088 successfully
+2025-08-01 19:17:01,422 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:01,448 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_pvvkkre4
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52984
+2025-08-01 19:17:02,190 - INFO - enabling autodiscover targets
+2025-08-01 19:17:02,248 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:02,267 - INFO - terminated browser with pid 29808 successfully
+2025-08-01 19:17:02,278 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:02,326 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_s3omdofa
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52989
+2025-08-01 19:17:02,386 - INFO - enabling autodiscover targets
+2025-08-01 19:17:02,573 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:02,578 - INFO - terminated browser with pid 2592 successfully
+2025-08-01 19:17:02,580 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:02,588 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_bwoks26f
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52991
+2025-08-01 19:17:03,348 - INFO - enabling autodiscover targets
+2025-08-01 19:17:03,399 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:03,530 - INFO - terminated browser with pid 30184 successfully
+2025-08-01 19:17:03,537 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:03,547 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_u044ajan
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=52999
+2025-08-01 19:17:03,755 - INFO - enabling autodiscover targets
+2025-08-01 19:17:03,883 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:03,888 - INFO - terminated browser with pid 15776 successfully
+2025-08-01 19:17:03,890 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:03,900 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_m7w39ew8
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53005
+2025-08-01 19:17:04,458 - INFO - enabling autodiscover targets
+2025-08-01 19:17:04,528 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:04,594 - INFO - terminated browser with pid 31436 successfully
+2025-08-01 19:17:04,598 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:04,603 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_x0zmx_g8
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53013
+2025-08-01 19:17:04,933 - INFO - enabling autodiscover targets
+2025-08-01 19:17:05,019 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:05,023 - INFO - terminated browser with pid 1300 successfully
+2025-08-01 19:17:05,027 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:05,035 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_eq0a9qbb
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53023
+2025-08-01 19:17:05,493 - INFO - enabling autodiscover targets
+2025-08-01 19:17:05,541 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:05,598 - INFO - terminated browser with pid 29096 successfully
+2025-08-01 19:17:05,603 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:05,661 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_hss3svp6
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53027
+2025-08-01 19:17:05,987 - INFO - enabling autodiscover targets
+2025-08-01 19:17:06,038 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:06,043 - INFO - terminated browser with pid 32936 successfully
+2025-08-01 19:17:06,043 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:06,048 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_qva_1uvx
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53034
+2025-08-01 19:17:06,585 - INFO - enabling autodiscover targets
+2025-08-01 19:17:06,643 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:06,675 - INFO - terminated browser with pid 33720 successfully
+2025-08-01 19:17:06,680 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:06,711 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_e9bpv3eo
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53039
+2025-08-01 19:17:06,959 - INFO - enabling autodiscover targets
+2025-08-01 19:17:07,009 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:07,011 - INFO - terminated browser with pid 30116 successfully
+2025-08-01 19:17:07,011 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:07,016 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_80nzag0a
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53052
+2025-08-01 19:17:07,552 - INFO - enabling autodiscover targets
+2025-08-01 19:17:07,660 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:07,695 - INFO - terminated browser with pid 27792 successfully
+2025-08-01 19:17:07,696 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:07,733 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_bdttz9mk
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53060
+2025-08-01 19:17:08,031 - INFO - enabling autodiscover targets
+2025-08-01 19:17:08,130 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:08,136 - INFO - terminated browser with pid 29652 successfully
+2025-08-01 19:17:08,137 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:08,142 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_pmdqqyd3
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53068
+2025-08-01 19:17:08,616 - INFO - enabling autodiscover targets
+2025-08-01 19:17:08,686 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:08,812 - INFO - terminated browser with pid 6972 successfully
+2025-08-01 19:17:08,834 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:08,869 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_upyuqzz4
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53071
+2025-08-01 19:17:09,170 - INFO - enabling autodiscover targets
+2025-08-01 19:17:09,239 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:09,242 - INFO - terminated browser with pid 28292 successfully
+2025-08-01 19:17:09,243 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:09,251 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_f83moqhb
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53079
+2025-08-01 19:17:09,800 - INFO - enabling autodiscover targets
+2025-08-01 19:17:09,883 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:09,926 - INFO - terminated browser with pid 33332 successfully
+2025-08-01 19:17:09,952 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:09,957 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_2iieofmz
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53092
+2025-08-01 19:17:10,210 - INFO - enabling autodiscover targets
+2025-08-01 19:17:10,391 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:10,394 - INFO - terminated browser with pid 20784 successfully
+2025-08-01 19:17:10,394 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:10,400 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_fk5w5i17
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53100
+2025-08-01 19:17:10,925 - INFO - enabling autodiscover targets
+2025-08-01 19:17:10,973 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:11,030 - INFO - terminated browser with pid 29100 successfully
+2025-08-01 19:17:11,082 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:11,117 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_4x5mp99s
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53108
+2025-08-01 19:17:11,383 - INFO - enabling autodiscover targets
+2025-08-01 19:17:11,440 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:11,463 - INFO - terminated browser with pid 26768 successfully
+2025-08-01 19:17:11,472 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:11,477 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_69svqxpb
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53117
+2025-08-01 19:17:12,062 - INFO - enabling autodiscover targets
+2025-08-01 19:17:12,160 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:12,210 - INFO - terminated browser with pid 33532 successfully
+2025-08-01 19:17:12,212 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:12,243 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_5da076oz
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53124
+2025-08-01 19:17:12,491 - INFO - enabling autodiscover targets
+2025-08-01 19:17:12,576 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:12,594 - INFO - terminated browser with pid 30656 successfully
+2025-08-01 19:17:12,596 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:12,608 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_uf2pdb14
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53135
+2025-08-01 19:17:13,216 - INFO - enabling autodiscover targets
+2025-08-01 19:17:13,286 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:13,310 - INFO - terminated browser with pid 28680 successfully
+2025-08-01 19:17:13,314 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:13,336 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_1488fayn
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53141
+2025-08-01 19:17:13,558 - INFO - enabling autodiscover targets
+2025-08-01 19:17:13,689 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:13,694 - INFO - terminated browser with pid 29208 successfully
+2025-08-01 19:17:13,695 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:13,700 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_3zu5eiz8
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53147
+2025-08-01 19:17:14,253 - INFO - enabling autodiscover targets
+2025-08-01 19:17:14,304 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:14,333 - INFO - terminated browser with pid 28840 successfully
+2025-08-01 19:17:14,336 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:14,364 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_kpct706d
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53151
+2025-08-01 19:17:14,631 - INFO - enabling autodiscover targets
+2025-08-01 19:17:14,689 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:14,697 - INFO - terminated browser with pid 32432 successfully
+2025-08-01 19:17:14,698 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:14,706 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_trbp86fc
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53154
+2025-08-01 19:17:15,311 - INFO - enabling autodiscover targets
+2025-08-01 19:17:15,360 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:15,389 - INFO - terminated browser with pid 31376 successfully
+2025-08-01 19:17:15,397 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:15,437 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_52cw4izx
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53165
+2025-08-01 19:17:15,740 - INFO - enabling autodiscover targets
+2025-08-01 19:17:15,865 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:15,873 - INFO - terminated browser with pid 31204 successfully
+2025-08-01 19:17:15,874 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:15,880 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_7elppswd
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53175
+2025-08-01 19:17:16,515 - INFO - enabling autodiscover targets
+2025-08-01 19:17:16,566 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:16,580 - INFO - terminated browser with pid 8480 successfully
+2025-08-01 19:17:16,583 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:16,652 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_16_t0qe3
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53181
+2025-08-01 19:17:16,979 - INFO - enabling autodiscover targets
+2025-08-01 19:17:17,173 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:17,176 - INFO - terminated browser with pid 30100 successfully
+2025-08-01 19:17:17,176 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:17,181 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_n3u5x_eb
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53195
+2025-08-01 19:17:17,623 - INFO - enabling autodiscover targets
+2025-08-01 19:17:17,683 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:17,703 - INFO - terminated browser with pid 26604 successfully
+2025-08-01 19:17:17,705 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:17,711 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_n41r7dq3
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53200
+2025-08-01 19:17:18,466 - INFO - enabling autodiscover targets
+2025-08-01 19:17:18,502 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:18,570 - INFO - terminated browser with pid 26168 successfully
+2025-08-01 19:17:18,574 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:18,583 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_w5ufamlt
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53211
+2025-08-01 19:17:18,872 - INFO - enabling autodiscover targets
+2025-08-01 19:17:18,998 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:19,015 - INFO - terminated browser with pid 34096 successfully
+2025-08-01 19:17:19,015 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:19,026 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_izwz1dm6
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53220
+2025-08-01 19:17:19,890 - ERROR - Task exception was never retrieved
+future: <Task finished name='Task-608403' coro=<Connection.send() done, defined at C:\Scraper\env\Lib\site-packages\websockets\asyncio\connection.py:401> exception=ConnectionClosedError(None, Close(code=1000, reason=''), None)>
+Traceback (most recent call last):
+  File "C:\Scraper\env\Lib\site-packages\websockets\asyncio\connection.py", line 476, in send
+    async with self.send_context():
+               ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Dhruv Goyal\AppData\Local\Programs\Python\Python313\Lib\contextlib.py", line 214, in __aenter__
+    return await anext(self.gen)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Scraper\env\Lib\site-packages\websockets\asyncio\connection.py", line 957, in send_context
+    raise self.protocol.close_exc from original_exc
+websockets.exceptions.ConnectionClosedError: sent 1000 (OK); no close frame received
+2025-08-01 19:17:20,180 - INFO - enabling autodiscover targets
+2025-08-01 19:17:20,206 - INFO - enabling autodiscover targets
+2025-08-01 19:17:20,288 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:20,291 - INFO - terminated browser with pid 33660 successfully
+2025-08-01 19:17:20,293 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:20,305 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_awytpmsx
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53230
+2025-08-01 19:17:20,378 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:20,390 - INFO - terminated browser with pid 29872 successfully
+2025-08-01 19:17:20,392 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:20,412 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_samceu9r
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53231
+2025-08-01 19:17:21,319 - INFO - enabling autodiscover targets
+2025-08-01 19:17:21,364 - INFO - enabling autodiscover targets
+2025-08-01 19:17:21,386 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:21,393 - INFO - terminated browser with pid 27664 successfully
+2025-08-01 19:17:21,405 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:21,429 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_do_yijff
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53242
+2025-08-01 19:17:21,466 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:21,494 - INFO - terminated browser with pid 25908 successfully
+2025-08-01 19:17:21,499 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:21,504 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_pqes2irk
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53248
+2025-08-01 19:17:22,238 - INFO - enabling autodiscover targets
+2025-08-01 19:17:22,268 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:22,270 - INFO - terminated browser with pid 28392 successfully
+2025-08-01 19:17:22,272 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:22,315 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_kz5uf1ri
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53257
+2025-08-01 19:17:22,539 - INFO - enabling autodiscover targets
+2025-08-01 19:17:22,624 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:22,627 - INFO - terminated browser with pid 25300 successfully
+2025-08-01 19:17:22,629 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:22,633 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_a7154lrc
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53266
+2025-08-01 19:17:23,326 - INFO - enabling autodiscover targets
+2025-08-01 19:17:23,411 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:23,427 - INFO - terminated browser with pid 10576 successfully
+2025-08-01 19:17:23,448 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:23,459 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_3hdny06x
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53270
+2025-08-01 19:17:23,624 - INFO - enabling autodiscover targets
+2025-08-01 19:17:23,690 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:23,711 - INFO - terminated browser with pid 34368 successfully
+2025-08-01 19:17:23,714 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:23,725 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_w2wbkytn
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53282
+2025-08-01 19:17:24,428 - INFO - enabling autodiscover targets
+2025-08-01 19:17:24,607 - INFO - enabling autodiscover targets
+2025-08-01 19:17:24,640 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:24,671 - INFO - terminated browser with pid 34516 successfully
+2025-08-01 19:17:24,689 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:24,734 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_m9d0y8ip
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53292
+2025-08-01 19:17:24,754 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:24,757 - INFO - terminated browser with pid 25128 successfully
+2025-08-01 19:17:24,758 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:24,767 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_60mk9ynf
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53296
+2025-08-01 19:17:25,697 - INFO - enabling autodiscover targets
+2025-08-01 19:17:25,805 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:25,820 - INFO - terminated browser with pid 9400 successfully
+2025-08-01 19:17:25,823 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:25,829 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_08nnp5j4
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53302
+2025-08-01 19:17:25,864 - INFO - enabling autodiscover targets
+2025-08-01 19:17:25,940 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:25,968 - INFO - terminated browser with pid 26272 successfully
+2025-08-01 19:17:25,974 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:25,980 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_usqm8jx5
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53304
+2025-08-01 19:17:26,958 - INFO - enabling autodiscover targets
+2025-08-01 19:17:27,144 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:27,152 - INFO - terminated browser with pid 21224 successfully
+2025-08-01 19:17:27,153 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:27,159 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_wkujenn6
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53309
+2025-08-01 19:17:27,172 - INFO - enabling autodiscover targets
+2025-08-01 19:17:27,374 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:27,403 - INFO - terminated browser with pid 12964 successfully
+2025-08-01 19:17:27,407 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:27,426 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_3b0q305x
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53315
+2025-08-01 19:17:28,080 - INFO - enabling autodiscover targets
+2025-08-01 19:17:28,135 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:28,153 - INFO - terminated browser with pid 20776 successfully
+2025-08-01 19:17:28,153 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:28,160 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_8vilf4ww
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53320
+2025-08-01 19:17:28,448 - INFO - enabling autodiscover targets
+2025-08-01 19:17:28,523 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:28,553 - INFO - terminated browser with pid 27652 successfully
+2025-08-01 19:17:28,577 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:28,650 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_mmx0mq79
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53328
+2025-08-01 19:17:29,528 - INFO - enabling autodiscover targets
+2025-08-01 19:17:29,660 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:29,881 - INFO - terminated browser with pid 28528 successfully
+2025-08-01 19:17:29,932 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:29,993 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_vd1bkr70
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53334
+2025-08-01 19:17:30,084 - INFO - enabling autodiscover targets
+2025-08-01 19:17:30,160 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:30,165 - INFO - terminated browser with pid 27880 successfully
+2025-08-01 19:17:30,167 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:30,194 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_3dibr8ol
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53336
+2025-08-01 19:17:31,146 - INFO - enabling autodiscover targets
+2025-08-01 19:17:31,240 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:31,308 - INFO - terminated browser with pid 24400 successfully
+2025-08-01 19:17:31,315 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:31,341 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_12gc_1z4
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53344
+2025-08-01 19:17:31,359 - INFO - enabling autodiscover targets
+2025-08-01 19:17:31,402 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:31,410 - INFO - terminated browser with pid 29884 successfully
+2025-08-01 19:17:31,410 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:31,413 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_3b0oo47g
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53346
+2025-08-01 19:17:32,361 - INFO - enabling autodiscover targets
+2025-08-01 19:17:32,416 - INFO - enabling autodiscover targets
+2025-08-01 19:17:32,505 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:32,662 - INFO - terminated browser with pid 21996 successfully
+2025-08-01 19:17:32,665 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:32,777 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_o9qeowfh
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53360
+2025-08-01 19:17:32,878 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:32,884 - INFO - terminated browser with pid 33564 successfully
+2025-08-01 19:17:32,886 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:32,893 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_w9q8o5bc
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53362
+2025-08-01 19:17:33,932 - INFO - enabling autodiscover targets
+2025-08-01 19:17:34,012 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:34,021 - INFO - terminated browser with pid 18108 successfully
+2025-08-01 19:17:34,026 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:34,031 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_9i_9rzec
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53371
+2025-08-01 19:17:34,222 - INFO - enabling autodiscover targets
+2025-08-01 19:17:34,330 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:34,334 - INFO - terminated browser with pid 24340 successfully
+2025-08-01 19:17:34,334 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:34,339 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_j6cjdo38
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53381
+2025-08-01 19:17:34,982 - INFO - enabling autodiscover targets
+2025-08-01 19:17:35,040 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:35,046 - INFO - terminated browser with pid 24688 successfully
+2025-08-01 19:17:35,051 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:35,059 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_czvi_vve
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53390
+2025-08-01 19:17:35,352 - INFO - enabling autodiscover targets
+2025-08-01 19:17:35,541 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:35,557 - INFO - terminated browser with pid 34104 successfully
+2025-08-01 19:17:35,557 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:35,564 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_9ronxj77
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53402
+2025-08-01 19:17:36,082 - INFO - enabling autodiscover targets
+2025-08-01 19:17:36,139 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:36,151 - INFO - terminated browser with pid 31076 successfully
+2025-08-01 19:17:36,152 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:36,156 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_r32xsgdx
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53406
+2025-08-01 19:17:36,514 - INFO - enabling autodiscover targets
+2025-08-01 19:17:36,577 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:36,602 - INFO - terminated browser with pid 24556 successfully
+2025-08-01 19:17:36,604 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:36,614 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_vpmnenfs
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53416
+2025-08-01 19:17:37,200 - INFO - enabling autodiscover targets
+2025-08-01 19:17:37,254 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:37,269 - INFO - terminated browser with pid 29556 successfully
+2025-08-01 19:17:37,270 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:37,364 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_cv3oy6n0
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53423
+2025-08-01 19:17:37,687 - INFO - enabling autodiscover targets
+2025-08-01 19:17:37,992 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:38,111 - INFO - terminated browser with pid 32692 successfully
+2025-08-01 19:17:38,111 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:38,203 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_mo6hw34c
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53427
+2025-08-01 19:17:38,476 - INFO - enabling autodiscover targets
+2025-08-01 19:17:38,632 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:38,646 - INFO - terminated browser with pid 33888 successfully
+2025-08-01 19:17:38,648 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:38,656 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_g2zh49pd
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53431
+2025-08-01 19:17:39,323 - INFO - enabling autodiscover targets
+2025-08-01 19:17:39,356 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:39,369 - INFO - terminated browser with pid 34752 successfully
+2025-08-01 19:17:39,372 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:39,379 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_q_zfgfri
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53446
+2025-08-01 19:17:39,846 - INFO - enabling autodiscover targets
+2025-08-01 19:17:39,964 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:39,968 - INFO - terminated browser with pid 23856 successfully
+2025-08-01 19:17:39,969 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:39,974 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_65_w1s1v
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53454
+2025-08-01 19:17:40,662 - INFO - enabling autodiscover targets
+2025-08-01 19:17:40,754 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:40,803 - INFO - terminated browser with pid 24036 successfully
+2025-08-01 19:17:40,810 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:40,822 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_zbise3pc
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53465
+2025-08-01 19:17:41,185 - INFO - enabling autodiscover targets
+2025-08-01 19:17:41,269 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:41,274 - INFO - terminated browser with pid 31460 successfully
+2025-08-01 19:17:41,275 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:41,288 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_6do57707
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53471
+2025-08-01 19:17:42,276 - INFO - enabling autodiscover targets
+2025-08-01 19:17:42,373 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:42,376 - INFO - terminated browser with pid 28920 successfully
+2025-08-01 19:17:42,376 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:42,381 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_sb37gip4
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53479
+2025-08-01 19:17:42,427 - INFO - enabling autodiscover targets
+2025-08-01 19:17:42,581 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:42,583 - INFO - terminated browser with pid 26028 successfully
+2025-08-01 19:17:42,584 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:42,591 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_058fqvel
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53484
+2025-08-01 19:17:43,292 - INFO - enabling autodiscover targets
+2025-08-01 19:17:43,339 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:43,394 - INFO - terminated browser with pid 35372 successfully
+2025-08-01 19:17:43,399 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:43,408 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_q5gu4flm
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53490
+2025-08-01 19:17:43,518 - INFO - enabling autodiscover targets
+2025-08-01 19:17:43,575 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:43,611 - INFO - terminated browser with pid 35624 successfully
+2025-08-01 19:17:43,611 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:43,622 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_02weejlb
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53492
+2025-08-01 19:17:44,361 - INFO - enabling autodiscover targets
+2025-08-01 19:17:44,463 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:44,468 - INFO - terminated browser with pid 35888 successfully
+2025-08-01 19:17:44,470 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:44,476 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_kg6rffyh
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53496
+2025-08-01 19:17:44,543 - INFO - enabling autodiscover targets
+2025-08-01 19:17:44,621 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:44,630 - INFO - terminated browser with pid 36284 successfully
+2025-08-01 19:17:44,631 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:44,637 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_8n986m40
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53499
+2025-08-01 19:17:45,416 - INFO - enabling autodiscover targets
+2025-08-01 19:17:45,463 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:45,478 - INFO - terminated browser with pid 32296 successfully
+2025-08-01 19:17:45,484 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:45,495 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_3a9j3sse
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53513
+2025-08-01 19:17:45,824 - INFO - enabling autodiscover targets
+2025-08-01 19:17:46,004 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:46,009 - INFO - terminated browser with pid 34332 successfully
+2025-08-01 19:17:46,010 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:46,016 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_82qxh9cs
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53526
+2025-08-01 19:17:46,607 - INFO - enabling autodiscover targets
+2025-08-01 19:17:46,681 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:46,685 - INFO - terminated browser with pid 37264 successfully
+2025-08-01 19:17:46,688 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:46,694 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_afkxz4fa
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53529
+2025-08-01 19:17:47,102 - INFO - enabling autodiscover targets
+2025-08-01 19:17:47,160 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:47,165 - INFO - terminated browser with pid 37776 successfully
+2025-08-01 19:17:47,165 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:47,171 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ku4jmfjx
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53539
+2025-08-01 19:17:47,606 - INFO - enabling autodiscover targets
+2025-08-01 19:17:47,675 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:47,735 - INFO - terminated browser with pid 29956 successfully
+2025-08-01 19:17:47,741 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:47,759 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_1npmfueo
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53550
+2025-08-01 19:17:48,265 - INFO - enabling autodiscover targets
+2025-08-01 19:17:48,328 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:48,638 - INFO - terminated browser with pid 27108 successfully
+2025-08-01 19:17:48,668 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:48,740 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_7n90jx6l
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53555
+2025-08-01 19:17:48,905 - INFO - enabling autodiscover targets
+2025-08-01 19:17:48,942 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:48,973 - INFO - terminated browser with pid 35816 successfully
+2025-08-01 19:17:48,974 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:48,991 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_bcqiye41
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53557
+2025-08-01 19:17:49,864 - INFO - enabling autodiscover targets
+2025-08-01 19:17:49,926 - INFO - enabling autodiscover targets
+2025-08-01 19:17:49,997 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:50,038 - INFO - terminated browser with pid 28332 successfully
+2025-08-01 19:17:50,047 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:50,069 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ccoric0e
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53573
+2025-08-01 19:17:50,146 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:50,157 - INFO - terminated browser with pid 31144 successfully
+2025-08-01 19:17:50,160 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:50,166 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_ow9sqkvq
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53575
+2025-08-01 19:17:51,165 - INFO - enabling autodiscover targets
+2025-08-01 19:17:51,299 - INFO - enabling autodiscover targets
+2025-08-01 19:17:51,397 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:51,478 - INFO - terminated browser with pid 22444 successfully
+2025-08-01 19:17:51,484 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:51,593 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_curonz_1
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53590
+2025-08-01 19:17:51,692 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:51,698 - INFO - terminated browser with pid 34868 successfully
+2025-08-01 19:17:51,699 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:51,706 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_0vpp7dua
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53593
+2025-08-01 19:17:52,581 - INFO - enabling autodiscover targets
+2025-08-01 19:17:52,683 - INFO - enabling autodiscover targets
+2025-08-01 19:17:52,765 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:52,779 - INFO - terminated browser with pid 22264 successfully
+2025-08-01 19:17:52,784 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:52,792 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_zz4sgbbt
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53604
+2025-08-01 19:17:52,807 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:52,811 - INFO - terminated browser with pid 14880 successfully
+2025-08-01 19:17:52,813 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:52,820 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_gx_oviwd
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53605
+2025-08-01 19:17:53,686 - INFO - enabling autodiscover targets
+2025-08-01 19:17:53,739 - INFO - enabling autodiscover targets
+2025-08-01 19:17:53,800 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:53,824 - INFO - terminated browser with pid 37312 successfully
+2025-08-01 19:17:53,826 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:53,834 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_5x1wtje6
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53613
+2025-08-01 19:17:53,878 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:53,883 - INFO - terminated browser with pid 29584 successfully
+2025-08-01 19:17:53,883 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:53,888 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_oex2k1ny
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53614
+2025-08-01 19:17:54,768 - INFO - enabling autodiscover targets
+2025-08-01 19:17:54,787 - INFO - enabling autodiscover targets
+2025-08-01 19:17:54,843 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:54,918 - INFO - terminated browser with pid 28740 successfully
+2025-08-01 19:17:54,920 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:54,924 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_mx5zsgq8
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53632
+2025-08-01 19:17:54,980 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:54,990 - INFO - terminated browser with pid 24884 successfully
+2025-08-01 19:17:54,993 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:54,998 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_9f5ir2di
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53633
+2025-08-01 19:17:55,766 - INFO - enabling autodiscover targets
+2025-08-01 19:17:55,814 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:55,819 - INFO - terminated browser with pid 30804 successfully
+2025-08-01 19:17:55,819 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:55,835 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_60o1jmwt
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53641
+2025-08-01 19:17:55,985 - INFO - enabling autodiscover targets
+2025-08-01 19:17:56,225 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:56,227 - INFO - terminated browser with pid 37248 successfully
+2025-08-01 19:17:56,227 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:56,231 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_1q5tp566
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53652
+2025-08-01 19:17:56,727 - INFO - enabling autodiscover targets
+2025-08-01 19:17:56,822 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:56,829 - INFO - terminated browser with pid 29376 successfully
+2025-08-01 19:17:56,831 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:56,840 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_evbu7_no
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53657
+2025-08-01 19:17:57,179 - INFO - enabling autodiscover targets
+2025-08-01 19:17:57,406 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:57,417 - INFO - terminated browser with pid 25644 successfully
+2025-08-01 19:17:57,418 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:57,421 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_8xcta3w8
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53670
+2025-08-01 19:17:57,706 - INFO - enabling autodiscover targets
+2025-08-01 19:17:57,741 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:57,745 - INFO - terminated browser with pid 1580 successfully
+2025-08-01 19:17:57,746 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:57,750 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_cb1jason
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53678
+2025-08-01 19:17:58,248 - INFO - enabling autodiscover targets
+2025-08-01 19:17:58,269 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:58,272 - INFO - terminated browser with pid 13740 successfully
+2025-08-01 19:17:58,274 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:58,376 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_od5df5nq
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53686
+2025-08-01 19:17:58,789 - INFO - enabling autodiscover targets
+2025-08-01 19:17:58,919 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:58,929 - INFO - terminated browser with pid 30700 successfully
+2025-08-01 19:17:58,931 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:58,938 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_uvlyp0um
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53696
+2025-08-01 19:17:59,272 - INFO - enabling autodiscover targets
+2025-08-01 19:17:59,315 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:59,328 - INFO - terminated browser with pid 22808 successfully
+2025-08-01 19:17:59,329 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:59,334 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_hhlvvz4v
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53700
+2025-08-01 19:17:59,787 - INFO - enabling autodiscover targets
+2025-08-01 19:17:59,964 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:17:59,975 - INFO - terminated browser with pid 21772 successfully
+2025-08-01 19:17:59,976 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:17:59,980 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_jwnb57ss
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53704
+2025-08-01 19:18:00,224 - INFO - enabling autodiscover targets
+2025-08-01 19:18:00,278 - ERROR - Error creating browser: 'Browser' object has no attribute 'get_page'
+2025-08-01 19:18:00,287 - INFO - terminated browser with pid 24616 successfully
+2025-08-01 19:18:00,290 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:18:00,299 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc__1393dnn
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=53712
+2025-08-01 19:27:23,426 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_pithiije
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54204
+2025-08-01 19:27:23,448 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_0xrzoadn
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54205
+2025-08-01 19:27:31,202 - INFO - enabling autodiscover targets
+2025-08-01 19:27:31,204 - INFO - enabling autodiscover targets
+2025-08-01 19:27:31,220 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:31,222 - INFO - terminated browser with pid 23860 successfully
+2025-08-01 19:27:31,223 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:31,224 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:31,228 - INFO - terminated browser with pid 36336 successfully
+2025-08-01 19:27:31,230 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:31,236 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_8j4vf146
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54274
+2025-08-01 19:27:31,259 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_fxg3w2n5
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54275
+2025-08-01 19:27:32,109 - INFO - enabling autodiscover targets
+2025-08-01 19:27:32,148 - INFO - enabling autodiscover targets
+2025-08-01 19:27:32,164 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:32,166 - INFO - terminated browser with pid 23628 successfully
+2025-08-01 19:27:32,168 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:32,174 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_p5d2d2op
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54280
+2025-08-01 19:27:32,218 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:32,221 - INFO - terminated browser with pid 31820 successfully
+2025-08-01 19:27:32,223 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:32,230 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_m508edhm
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54281
+2025-08-01 19:27:33,077 - INFO - enabling autodiscover targets
+2025-08-01 19:27:33,182 - INFO - enabling autodiscover targets
+2025-08-01 19:27:33,272 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:33,312 - INFO - terminated browser with pid 34144 successfully
+2025-08-01 19:27:33,317 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:33,343 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_oknva226
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54289
+2025-08-01 19:27:33,396 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:33,401 - INFO - terminated browser with pid 29564 successfully
+2025-08-01 19:27:33,403 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:33,415 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_w6k6t1ts
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54291
+2025-08-01 19:27:34,246 - INFO - enabling autodiscover targets
+2025-08-01 19:27:34,303 - INFO - enabling autodiscover targets
+2025-08-01 19:27:34,372 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:34,398 - INFO - terminated browser with pid 5716 successfully
+2025-08-01 19:27:34,401 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:34,407 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_6g76n5kd
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54305
+2025-08-01 19:27:34,487 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:34,488 - INFO - terminated browser with pid 31752 successfully
+2025-08-01 19:27:34,489 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:34,495 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_1mvoc6ce
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54311
+2025-08-01 19:27:35,353 - INFO - enabling autodiscover targets
+2025-08-01 19:27:35,385 - INFO - enabling autodiscover targets
+2025-08-01 19:27:35,542 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:35,545 - INFO - terminated browser with pid 8088 successfully
+2025-08-01 19:27:35,547 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:35,556 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_z4kq91s3
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54327
+2025-08-01 19:27:35,638 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:35,642 - INFO - terminated browser with pid 32372 successfully
+2025-08-01 19:27:35,644 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:35,652 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_6e07grhf
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54328
+2025-08-01 19:27:36,401 - INFO - enabling autodiscover targets
+2025-08-01 19:27:36,457 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:36,461 - INFO - terminated browser with pid 32532 successfully
+2025-08-01 19:27:36,463 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:36,469 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_jrht9485
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54334
+2025-08-01 19:27:36,663 - INFO - enabling autodiscover targets
+2025-08-01 19:27:36,754 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:36,757 - INFO - terminated browser with pid 33576 successfully
+2025-08-01 19:27:36,758 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:36,763 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_18yaiil8
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54346
+2025-08-01 19:27:37,291 - INFO - enabling autodiscover targets
+2025-08-01 19:27:37,357 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:37,428 - INFO - terminated browser with pid 23688 successfully
+2025-08-01 19:27:37,432 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:37,442 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_vg0kv457
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54349
+2025-08-01 19:27:37,730 - INFO - enabling autodiscover targets
+2025-08-01 19:27:37,832 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:37,835 - INFO - terminated browser with pid 21224 successfully
+2025-08-01 19:27:37,836 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:37,839 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_kyg112fo
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54352
+2025-08-01 19:27:38,332 - INFO - enabling autodiscover targets
+2025-08-01 19:27:38,387 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:38,398 - INFO - terminated browser with pid 30108 successfully
+2025-08-01 19:27:38,402 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:38,419 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_5838w50x
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54355
+2025-08-01 19:27:38,768 - INFO - enabling autodiscover targets
+2025-08-01 19:27:38,813 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:38,816 - INFO - terminated browser with pid 26332 successfully
+2025-08-01 19:27:38,817 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:38,823 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_2xgrau44
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54363
+2025-08-01 19:27:39,275 - INFO - enabling autodiscover targets
+2025-08-01 19:27:39,339 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:39,360 - INFO - terminated browser with pid 3412 successfully
+2025-08-01 19:27:39,444 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:39,535 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_slxtqaw1
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54375
+2025-08-01 19:27:39,775 - INFO - enabling autodiscover targets
+2025-08-01 19:27:39,832 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:39,844 - INFO - terminated browser with pid 21144 successfully
+2025-08-01 19:27:39,845 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:39,851 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_11nq2atv
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54383
+2025-08-01 19:27:40,369 - INFO - enabling autodiscover targets
+2025-08-01 19:27:40,404 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:40,439 - INFO - terminated browser with pid 36668 successfully
+2025-08-01 19:27:40,439 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:40,444 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_y2cf77y3
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54388
+2025-08-01 19:27:40,798 - INFO - enabling autodiscover targets
+2025-08-01 19:27:40,874 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:40,878 - INFO - terminated browser with pid 25416 successfully
+2025-08-01 19:27:40,878 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:40,882 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_75kxr4mt
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54399
+2025-08-01 19:27:41,402 - INFO - enabling autodiscover targets
+2025-08-01 19:27:41,481 - ERROR - Error creating browser: 'Browser' object has no attribute 'pages'
+2025-08-01 19:27:41,507 - INFO - terminated browser with pid 27848 successfully
+2025-08-01 19:27:41,510 - ERROR - Error closing browser: object NoneType can't be used in 'await' expression
+2025-08-01 19:27:41,531 - INFO - starting
+	executable :C:\Program Files\Google\Chrome\Application\chrome.exe
+
+arguments:
+--remote-allow-origins=*
+	--no-first-run
+	--no-service-autorun
+	--no-default-browser-check
+	--homepage=about:blank
+	--no-pings
+	--password-store=basic
+	--disable-infobars
+	--disable-breakpad
+	--disable-dev-shm-usage
+	--disable-session-crashed-bubble
+	--disable-search-engine-choice-screen
+	--user-data-dir=C:\Users\DHRUVG~1\AppData\Local\Temp\uc_gscpp1fn
+	--disable-session-crashed-bubble
+	--disable-features=IsolateOrigins,site-per-process
+	--remote-debugging-host=127.0.0.1
+	--remote-debugging-port=54409

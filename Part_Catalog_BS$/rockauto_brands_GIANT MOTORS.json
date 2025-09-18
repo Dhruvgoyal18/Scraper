@@ -1,0 +1,26 @@
+{
+    "brand_name": "GIANT MOTORS",
+    "brand_url": "https://www.rockauto.com/en/catalog/giant+motors",
+    "years": [
+        {
+            "year": "2018",
+            "year_url": "https://www.rockauto.com/en/catalog/giant+motors,2018",
+            "models": []
+        },
+        {
+            "year": "2017",
+            "year_url": "https://www.rockauto.com/en/catalog/giant+motors,2017",
+            "models": []
+        },
+        {
+            "year": "2008",
+            "year_url": "https://www.rockauto.com/en/catalog/giant+motors,2008",
+            "models": []
+        },
+        {
+            "year": "2007",
+            "year_url": "https://www.rockauto.com/en/catalog/giant+motors,2007",
+            "models": []
+        }
+    ]
+}

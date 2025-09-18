@@ -1,0 +1,22 @@
+2025-07-29 16:59:15,669 - RockAutoTorScraper - INFO - _setup_logging:81 - ============================================================
+2025-07-29 16:59:15,670 - RockAutoTorScraper - INFO - _setup_logging:82 - RockAutoTorScraper initialized
+2025-07-29 16:59:15,671 - RockAutoTorScraper - INFO - _setup_logging:83 - Log file: logs/rockauto_tor_scraper_20250729_165915.log
+2025-07-29 16:59:15,671 - RockAutoTorScraper - INFO - _setup_logging:84 - Base URL: https://www.rockauto.com
+2025-07-29 16:59:15,671 - RockAutoTorScraper - INFO - _setup_logging:85 - Request delay: 5s
+2025-07-29 16:59:15,680 - RockAutoTorScraper - INFO - _setup_logging:86 - ============================================================
+2025-07-29 16:59:15,855 - RockAutoTorScraper - INFO - main:787 - Loaded 24363 URLs from rockauto_categories_final.json
+2025-07-29 16:59:15,856 - RockAutoTorScraper - INFO - main:791 - Testing with first 5 URLs
+2025-07-29 16:59:15,857 - RockAutoTorScraper - INFO - main:804 - Current Progress - Status: not_started, Processed: 0/0 URLs
+2025-07-29 16:59:15,857 - RockAutoTorScraper - INFO - main:809 - Testing Tor Browser setup...
+2025-07-29 16:59:15,857 - RockAutoTorScraper - INFO - setup_tor_driver:93 - Setting up Tor Browser driver...
+2025-07-29 16:59:15,858 - RockAutoTorScraper - ERROR - setup_tor_driver:139 - Failed to setup Tor Browser driver: TorBrowserDriver.__init__() got an unexpected keyword argument 'tbb_dir'
+Traceback (most recent call last):
+  File "C:\Scraper\rock_auto_scrapper_info_links\scrapy_url4_tor.py", line 116, in setup_tor_driver
+    self.driver = TorBrowserDriver(**driver_kwargs)
+                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+TypeError: TorBrowserDriver.__init__() got an unexpected keyword argument 'tbb_dir'
+2025-07-29 16:59:15,860 - RockAutoTorScraper - ERROR - main:811 - Failed to setup Tor Browser. Please check your Tor Browser installation.
+2025-07-29 16:59:15,860 - RockAutoTorScraper - INFO - main:812 - Install instructions:
+2025-07-29 16:59:15,860 - RockAutoTorScraper - INFO - main:813 - 1. Download Tor Browser from https://www.torproject.org/download/
+2025-07-29 16:59:15,860 - RockAutoTorScraper - INFO - main:814 - 2. Extract it to a folder
+2025-07-29 16:59:15,861 - RockAutoTorScraper - INFO - main:815 - 3. Make sure Tor Browser is not already running

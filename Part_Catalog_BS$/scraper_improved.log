@@ -1,0 +1,15 @@
+2025-08-11 00:20:59,098 - INFO - Opening catalog page...
+2025-08-11 00:21:14,731 - INFO - Opening catalog page...
+2025-08-11 00:21:25,947 - INFO - Found 295 brand divs
+2025-08-11 00:21:25,966 - INFO - Processing brand 1: ABARTH
+2025-08-11 00:21:25,972 - ERROR - Error clicking toggle for ABARTH: name 'driver' is not defined
+2025-08-11 00:21:25,985 - INFO - Processing brand 2: AC
+2025-08-11 00:21:25,991 - ERROR - Error clicking toggle for AC: name 'driver' is not defined
+2025-08-11 00:21:25,992 - INFO - Data saved to rockauto_data_improved.json
+2025-08-11 00:24:03,398 - INFO - Opening catalog page...
+2025-08-11 00:24:13,337 - INFO - Found 295 brand divs
+2025-08-11 00:24:13,357 - INFO - Processing brand 1: ABARTH
+2025-08-11 00:24:13,363 - ERROR - Error clicking toggle for ABARTH: name 'driver' is not defined
+2025-08-11 00:24:13,392 - INFO - Processing brand 2: AC
+2025-08-11 00:24:13,398 - ERROR - Error clicking toggle for AC: name 'driver' is not defined
+2025-08-11 00:24:13,399 - INFO - Data saved to rockauto_data_improved.json

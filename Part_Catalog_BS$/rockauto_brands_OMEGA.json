@@ -1,0 +1,16 @@
+{
+    "brand_name": "OMEGA",
+    "brand_url": "https://www.rockauto.com/en/catalog/omega",
+    "years": [
+        {
+            "year": "1968",
+            "year_url": "https://www.rockauto.com/en/catalog/omega,1968",
+            "models": []
+        },
+        {
+            "year": "1967",
+            "year_url": "https://www.rockauto.com/en/catalog/omega,1967",
+            "models": []
+        }
+    ]
+}

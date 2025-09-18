@@ -1,0 +1,29 @@
+2025-07-30 16:37:05,649 - RockAutoTorScraper - INFO - _setup_logging:481 - ============================================================
+2025-07-30 16:37:05,650 - RockAutoTorScraper - INFO - _setup_logging:482 - RockAutoTorScraper initialized
+2025-07-30 16:37:05,650 - RockAutoTorScraper - INFO - _setup_logging:483 - Log file: logs/rockauto_tor_complete_scraper_20250730_163705.log
+2025-07-30 16:37:05,651 - RockAutoTorScraper - INFO - _setup_logging:484 - Base URL: https://www.rockauto.com
+2025-07-30 16:37:05,651 - RockAutoTorScraper - INFO - _setup_logging:485 - Request delay: 3s
+2025-07-30 16:37:05,659 - RockAutoTorScraper - INFO - _setup_logging:486 - Headless mode: False
+2025-07-30 16:37:05,659 - RockAutoTorScraper - INFO - _setup_logging:487 - ============================================================
+2025-07-30 16:37:05,661 - RockAutoTorScraper - WARNING - main:1470 - rockauto_categories_final.json not found. Using example URLs.
+2025-07-30 16:37:05,709 - RockAutoTorScraper - INFO - main:1481 - Current Progress - Status: completed, Processed: 2/2 URLs
+2025-07-30 16:37:05,711 - RockAutoTorScraper - INFO - main:1484 - Completion: 100.0%
+2025-07-30 16:37:05,712 - RockAutoTorScraper - INFO - scrape_multiple_urls:1129 - Starting batch scrape of 2 URLs through Tor
+2025-07-30 16:37:05,713 - RockAutoTorScraper - INFO - start_tor_browser:492 - Starting Tor Browser...
+2025-07-30 16:37:36,922 - RockAutoTorScraper - WARNING - start_tor_browser:516 - Tor connection verification failed, but continuing anyway...
+2025-07-30 16:37:36,924 - RockAutoTorScraper - INFO - load_existing_results:1113 - Loaded existing results from rockauto_products_tor_complete.json
+2025-07-30 16:37:36,924 - RockAutoTorScraper - INFO - scrape_multiple_urls:1160 - Resuming from index 2 (already scraped 2 URLs)
+2025-07-30 16:37:36,925 - RockAutoTorScraper - INFO - scrape_multiple_urls:1171 - Processing 0 remaining URLs
+2025-07-30 16:37:36,926 - RockAutoTorScraper - INFO - save_results_to_file:1097 - Created backup: rockauto_products_tor_complete.json.backup_20250730_163736
+2025-07-30 16:37:36,929 - RockAutoTorScraper - INFO - save_results_to_file:1102 - Results saved to rockauto_products_tor_complete.json
+2025-07-30 16:37:36,932 - RockAutoTorScraper - INFO - scrape_multiple_urls:1210 - ============================================================
+2025-07-30 16:37:36,933 - RockAutoTorScraper - INFO - scrape_multiple_urls:1211 - SCRAPING COMPLETED
+2025-07-30 16:37:36,933 - RockAutoTorScraper - INFO - scrape_multiple_urls:1212 - Total URLs processed: 2
+2025-07-30 16:37:36,934 - RockAutoTorScraper - INFO - scrape_multiple_urls:1213 - Successful: 2
+2025-07-30 16:37:36,934 - RockAutoTorScraper - INFO - scrape_multiple_urls:1214 - Failed: 0
+2025-07-30 16:37:36,935 - RockAutoTorScraper - INFO - scrape_multiple_urls:1215 - Success rate: 100.0%
+2025-07-30 16:37:36,936 - RockAutoTorScraper - INFO - scrape_multiple_urls:1216 - ============================================================
+2025-07-30 16:37:40,285 - RockAutoTorScraper - INFO - stop_tor_browser:528 - Tor browser stopped
+2025-07-30 16:37:40,286 - RockAutoTorScraper - INFO - main:1495 - Last 5 Product Summaries:
+2025-07-30 16:37:40,287 - RockAutoTorScraper - INFO - main:1498 - -2. Brand: ROCKAUTO, Part: BLACKHAT | Price: SEK53.03 | Manufacturer: ROCKAUTO | Images: 2 available
+2025-07-30 16:37:40,288 - RockAutoTorScraper - INFO - main:1498 - -1. Brand: ROCKAUTO, Part: B1 | Price: Choose Lining Below | Manufacturer: ROCKAUTO | Images: 3 available

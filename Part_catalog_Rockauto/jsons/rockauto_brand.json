@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "2",
+    "brand_name": "ABARTH",
+    "brand_url": "https://www.rockauto.com/en/catalog/abarth",
+    "years": [
+      {
+        "year_id": "2",
+        "year": "ABARTH",
+        "year_url": "https://www.rockauto.com/en/catalog/abarth",
+        "models": []
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "brand_name": "AC",
+    "brand_url": "https://www.rockauto.com/en/catalog/ac",
+    "years": [
+      {
+        "year_id": "3",
+        "year": "AC",
+        "year_url": "https://www.rockauto.com/en/catalog/ac",
+        "models": []
+      },
+      {
+        "year_id": "4",
+        "year": "ACURA",
+        "year_url": "https://www.rockauto.com/en/catalog/acura",
+        "models": []
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "brand_name": "ACURA",
+    "brand_url": "https://www.rockauto.com/en/catalog/acura",
+    "years": [
+      {
+        "year_id": "4",
+        "year": "ACURA",
+        "year_url": "https://www.rockauto.com/en/catalog/acura",
+        "models": []
+      },
+      {
+        "year_id": "369",
+        "year": "2025",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2025",
+        "models": [
+          {
+            "model_id": "369",
+            "model_name": "2025",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2025",
+            "submodels": []
+          },
+          {
+            "model_id": "410",
+            "model_name": "ADX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2025,adx",
+            "submodels": []
+          },
+          {
+            "model_id": "411",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2025,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "412",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2025,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "413",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2025,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "414",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2025,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "370",
+        "year": "2024",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2024",
+        "models": [
+          {
+            "model_id": "370",
+            "model_name": "2024",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2024",
+            "submodels": []
+          },
+          {
+            "model_id": "416",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2024,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "417",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2024,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "418",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2024,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "419",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2024,tlx",
+            "submodels": []
+          },
+          {
+            "model_id": "420",
+            "model_name": "ZDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2024,zdx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "371",
+        "year": "2023",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2023",
+        "models": [
+          {
+            "model_id": "371",
+            "model_name": "2023",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2023",
+            "submodels": []
+          },
+          {
+            "model_id": "422",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2023,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "423",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2023,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "424",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2023,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "425",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2023,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "372",
+        "year": "2022",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2022",
+        "models": [
+          {
+            "model_id": "372",
+            "model_name": "2022",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2022",
+            "submodels": []
+          },
+          {
+            "model_id": "427",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2022,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "428",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2022,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "429",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2022,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "430",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2022,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "431",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2022,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "373",
+        "year": "2021",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2021",
+        "models": [
+          {
+            "model_id": "373",
+            "model_name": "2021",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2021",
+            "submodels": []
+          },
+          {
+            "model_id": "433",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2021,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "434",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2021,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "435",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2021,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "436",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2021,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "374",
+        "year": "2020",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2020",
+        "models": [
+          {
+            "model_id": "374",
+            "model_name": "2020",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2020",
+            "submodels": []
+          },
+          {
+            "model_id": "438",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2020,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "439",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2020,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "440",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2020,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "441",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2020,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "442",
+            "model_name": "RLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2020,rlx",
+            "submodels": []
+          },
+          {
+            "model_id": "443",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2020,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "375",
+        "year": "2019",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2019",
+        "models": [
+          {
+            "model_id": "375",
+            "model_name": "2019",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2019",
+            "submodels": []
+          },
+          {
+            "model_id": "445",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2019,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "446",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2019,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "447",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2019,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "448",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2019,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "449",
+            "model_name": "RLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2019,rlx",
+            "submodels": []
+          },
+          {
+            "model_id": "450",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2019,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "376",
+        "year": "2018",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2018",
+        "models": [
+          {
+            "model_id": "376",
+            "model_name": "2018",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2018",
+            "submodels": []
+          },
+          {
+            "model_id": "452",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2018,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "453",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2018,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "454",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2018,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "455",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2018,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "456",
+            "model_name": "RLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2018,rlx",
+            "submodels": []
+          },
+          {
+            "model_id": "457",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2018,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "377",
+        "year": "2017",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2017",
+        "models": [
+          {
+            "model_id": "377",
+            "model_name": "2017",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2017",
+            "submodels": []
+          },
+          {
+            "model_id": "459",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2017,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "460",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2017,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "461",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2017,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "462",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2017,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "463",
+            "model_name": "RLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2017,rlx",
+            "submodels": []
+          },
+          {
+            "model_id": "464",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2017,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "378",
+        "year": "2016",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2016",
+        "models": [
+          {
+            "model_id": "378",
+            "model_name": "2016",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2016",
+            "submodels": []
+          },
+          {
+            "model_id": "466",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2016,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "467",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2016,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "468",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2016,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "469",
+            "model_name": "RLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2016,rlx",
+            "submodels": []
+          },
+          {
+            "model_id": "470",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2016,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "379",
+        "year": "2015",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2015",
+        "models": [
+          {
+            "model_id": "379",
+            "model_name": "2015",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2015",
+            "submodels": []
+          },
+          {
+            "model_id": "472",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2015,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "473",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2015,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "474",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2015,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "475",
+            "model_name": "RLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2015,rlx",
+            "submodels": []
+          },
+          {
+            "model_id": "476",
+            "model_name": "TLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2015,tlx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "380",
+        "year": "2014",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2014",
+        "models": [
+          {
+            "model_id": "380",
+            "model_name": "2014",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2014",
+            "submodels": []
+          },
+          {
+            "model_id": "478",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2014,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "479",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2014,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "480",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2014,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "481",
+            "model_name": "RLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2014,rlx",
+            "submodels": []
+          },
+          {
+            "model_id": "482",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2014,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "483",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2014,tsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "381",
+        "year": "2013",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2013",
+        "models": [
+          {
+            "model_id": "381",
+            "model_name": "2013",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2013",
+            "submodels": []
+          },
+          {
+            "model_id": "485",
+            "model_name": "ILX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2013,ilx",
+            "submodels": []
+          },
+          {
+            "model_id": "486",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2013,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "487",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2013,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "488",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2013,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "489",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2013,tsx",
+            "submodels": []
+          },
+          {
+            "model_id": "490",
+            "model_name": "ZDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2013,zdx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "382",
+        "year": "2012",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2012",
+        "models": [
+          {
+            "model_id": "382",
+            "model_name": "2012",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2012",
+            "submodels": []
+          },
+          {
+            "model_id": "492",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2012,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "493",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2012,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "494",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2012,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "495",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2012,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "496",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2012,tsx",
+            "submodels": []
+          },
+          {
+            "model_id": "497",
+            "model_name": "ZDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2012,zdx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "383",
+        "year": "2011",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2011",
+        "models": [
+          {
+            "model_id": "383",
+            "model_name": "2011",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011",
+            "submodels": []
+          },
+          {
+            "model_id": "499",
+            "model_name": "CSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011,csx",
+            "submodels": []
+          },
+          {
+            "model_id": "500",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "501",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "502",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "503",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "504",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011,tsx",
+            "submodels": []
+          },
+          {
+            "model_id": "505",
+            "model_name": "ZDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2011,zdx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "384",
+        "year": "2010",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2010",
+        "models": [
+          {
+            "model_id": "384",
+            "model_name": "2010",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010",
+            "submodels": []
+          },
+          {
+            "model_id": "507",
+            "model_name": "CSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010,csx",
+            "submodels": []
+          },
+          {
+            "model_id": "508",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "509",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "510",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "511",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "512",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010,tsx",
+            "submodels": []
+          },
+          {
+            "model_id": "513",
+            "model_name": "ZDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2010,zdx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "385",
+        "year": "2009",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2009",
+        "models": [
+          {
+            "model_id": "385",
+            "model_name": "2009",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2009",
+            "submodels": []
+          },
+          {
+            "model_id": "515",
+            "model_name": "CSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2009,csx",
+            "submodels": []
+          },
+          {
+            "model_id": "516",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2009,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "517",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2009,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "518",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2009,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "519",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2009,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "520",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2009,tsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "386",
+        "year": "2008",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2008",
+        "models": [
+          {
+            "model_id": "386",
+            "model_name": "2008",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2008",
+            "submodels": []
+          },
+          {
+            "model_id": "522",
+            "model_name": "CSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2008,csx",
+            "submodels": []
+          },
+          {
+            "model_id": "523",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2008,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "524",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2008,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "525",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2008,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "526",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2008,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "527",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2008,tsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "387",
+        "year": "2007",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2007",
+        "models": [
+          {
+            "model_id": "387",
+            "model_name": "2007",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2007",
+            "submodels": []
+          },
+          {
+            "model_id": "529",
+            "model_name": "CSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2007,csx",
+            "submodels": []
+          },
+          {
+            "model_id": "530",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2007,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "531",
+            "model_name": "RDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2007,rdx",
+            "submodels": []
+          },
+          {
+            "model_id": "532",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2007,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "533",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2007,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "534",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2007,tsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "388",
+        "year": "2006",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2006",
+        "models": [
+          {
+            "model_id": "388",
+            "model_name": "2006",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2006",
+            "submodels": []
+          },
+          {
+            "model_id": "536",
+            "model_name": "CSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2006,csx",
+            "submodels": []
+          },
+          {
+            "model_id": "537",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2006,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "538",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2006,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "539",
+            "model_name": "RSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2006,rsx",
+            "submodels": []
+          },
+          {
+            "model_id": "540",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2006,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "541",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2006,tsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "389",
+        "year": "2005",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2005",
+        "models": [
+          {
+            "model_id": "389",
+            "model_name": "2005",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005",
+            "submodels": []
+          },
+          {
+            "model_id": "543",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005,el",
+            "submodels": []
+          },
+          {
+            "model_id": "544",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "545",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "546",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "547",
+            "model_name": "RSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005,rsx",
+            "submodels": []
+          },
+          {
+            "model_id": "548",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "549",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2005,tsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "390",
+        "year": "2004",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2004",
+        "models": [
+          {
+            "model_id": "390",
+            "model_name": "2004",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004",
+            "submodels": []
+          },
+          {
+            "model_id": "551",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004,el",
+            "submodels": []
+          },
+          {
+            "model_id": "552",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "553",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "554",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "555",
+            "model_name": "RSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004,rsx",
+            "submodels": []
+          },
+          {
+            "model_id": "556",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004,tl",
+            "submodels": []
+          },
+          {
+            "model_id": "557",
+            "model_name": "TSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2004,tsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "391",
+        "year": "2003",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2003",
+        "models": [
+          {
+            "model_id": "391",
+            "model_name": "2003",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003",
+            "submodels": []
+          },
+          {
+            "model_id": "559",
+            "model_name": "CL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003,cl",
+            "submodels": []
+          },
+          {
+            "model_id": "560",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003,el",
+            "submodels": []
+          },
+          {
+            "model_id": "561",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "562",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "563",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "564",
+            "model_name": "RSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003,rsx",
+            "submodels": []
+          },
+          {
+            "model_id": "565",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2003,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "392",
+        "year": "2002",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2002",
+        "models": [
+          {
+            "model_id": "392",
+            "model_name": "2002",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002",
+            "submodels": []
+          },
+          {
+            "model_id": "567",
+            "model_name": "CL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002,cl",
+            "submodels": []
+          },
+          {
+            "model_id": "568",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002,el",
+            "submodels": []
+          },
+          {
+            "model_id": "569",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "570",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "571",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "572",
+            "model_name": "RSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002,rsx",
+            "submodels": []
+          },
+          {
+            "model_id": "573",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2002,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "393",
+        "year": "2001",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2001",
+        "models": [
+          {
+            "model_id": "393",
+            "model_name": "2001",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001",
+            "submodels": []
+          },
+          {
+            "model_id": "575",
+            "model_name": "CL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001,cl",
+            "submodels": []
+          },
+          {
+            "model_id": "576",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001,el",
+            "submodels": []
+          },
+          {
+            "model_id": "577",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "578",
+            "model_name": "MDX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001,mdx",
+            "submodels": []
+          },
+          {
+            "model_id": "579",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "580",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "581",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2001,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "394",
+        "year": "2000",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,2000",
+        "models": [
+          {
+            "model_id": "394",
+            "model_name": "2000",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2000",
+            "submodels": []
+          },
+          {
+            "model_id": "583",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2000,el",
+            "submodels": []
+          },
+          {
+            "model_id": "584",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2000,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "585",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2000,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "586",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2000,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "587",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,2000,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "395",
+        "year": "1999",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1999",
+        "models": [
+          {
+            "model_id": "395",
+            "model_name": "1999",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999",
+            "submodels": []
+          },
+          {
+            "model_id": "589",
+            "model_name": "CL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999,cl",
+            "submodels": []
+          },
+          {
+            "model_id": "590",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999,el",
+            "submodels": []
+          },
+          {
+            "model_id": "591",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "592",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "593",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "594",
+            "model_name": "SLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999,slx",
+            "submodels": []
+          },
+          {
+            "model_id": "595",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1999,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "396",
+        "year": "1998",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1998",
+        "models": [
+          {
+            "model_id": "396",
+            "model_name": "1998",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998",
+            "submodels": []
+          },
+          {
+            "model_id": "597",
+            "model_name": "CL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998,cl",
+            "submodels": []
+          },
+          {
+            "model_id": "598",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998,el",
+            "submodels": []
+          },
+          {
+            "model_id": "599",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "600",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "601",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "602",
+            "model_name": "SLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998,slx",
+            "submodels": []
+          },
+          {
+            "model_id": "603",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1998,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "397",
+        "year": "1997",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1997",
+        "models": [
+          {
+            "model_id": "397",
+            "model_name": "1997",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997",
+            "submodels": []
+          },
+          {
+            "model_id": "605",
+            "model_name": "CL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997,cl",
+            "submodels": []
+          },
+          {
+            "model_id": "606",
+            "model_name": "EL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997,el",
+            "submodels": []
+          },
+          {
+            "model_id": "607",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "608",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "609",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "610",
+            "model_name": "SLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997,slx",
+            "submodels": []
+          },
+          {
+            "model_id": "611",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1997,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "398",
+        "year": "1996",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1996",
+        "models": [
+          {
+            "model_id": "398",
+            "model_name": "1996",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1996",
+            "submodels": []
+          },
+          {
+            "model_id": "613",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1996,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "614",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1996,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "615",
+            "model_name": "RL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1996,rl",
+            "submodels": []
+          },
+          {
+            "model_id": "616",
+            "model_name": "SLX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1996,slx",
+            "submodels": []
+          },
+          {
+            "model_id": "617",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1996,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "399",
+        "year": "1995",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1995",
+        "models": [
+          {
+            "model_id": "399",
+            "model_name": "1995",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1995",
+            "submodels": []
+          },
+          {
+            "model_id": "619",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1995,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "620",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1995,legend",
+            "submodels": []
+          },
+          {
+            "model_id": "621",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1995,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "622",
+            "model_name": "TL",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1995,tl",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "400",
+        "year": "1994",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1994",
+        "models": [
+          {
+            "model_id": "400",
+            "model_name": "1994",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1994",
+            "submodels": []
+          },
+          {
+            "model_id": "624",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1994,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "625",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1994,legend",
+            "submodels": []
+          },
+          {
+            "model_id": "626",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1994,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "627",
+            "model_name": "VIGOR",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1994,vigor",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "401",
+        "year": "1993",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1993",
+        "models": [
+          {
+            "model_id": "401",
+            "model_name": "1993",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1993",
+            "submodels": []
+          },
+          {
+            "model_id": "629",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1993,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "630",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1993,legend",
+            "submodels": []
+          },
+          {
+            "model_id": "631",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1993,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "632",
+            "model_name": "VIGOR",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1993,vigor",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "402",
+        "year": "1992",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1992",
+        "models": [
+          {
+            "model_id": "402",
+            "model_name": "1992",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1992",
+            "submodels": []
+          },
+          {
+            "model_id": "634",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1992,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "635",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1992,legend",
+            "submodels": []
+          },
+          {
+            "model_id": "636",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1992,nsx",
+            "submodels": []
+          },
+          {
+            "model_id": "637",
+            "model_name": "VIGOR",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1992,vigor",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "403",
+        "year": "1991",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1991",
+        "models": [
+          {
+            "model_id": "403",
+            "model_name": "1991",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1991",
+            "submodels": []
+          },
+          {
+            "model_id": "639",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1991,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "640",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1991,legend",
+            "submodels": []
+          },
+          {
+            "model_id": "641",
+            "model_name": "NSX",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1991,nsx",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "404",
+        "year": "1990",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1990",
+        "models": [
+          {
+            "model_id": "404",
+            "model_name": "1990",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1990",
+            "submodels": []
+          },
+          {
+            "model_id": "643",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1990,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "644",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1990,legend",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "405",
+        "year": "1989",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1989",
+        "models": [
+          {
+            "model_id": "405",
+            "model_name": "1989",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1989",
+            "submodels": []
+          },
+          {
+            "model_id": "646",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1989,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "647",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1989,legend",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "406",
+        "year": "1988",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1988",
+        "models": [
+          {
+            "model_id": "406",
+            "model_name": "1988",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1988",
+            "submodels": []
+          },
+          {
+            "model_id": "649",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1988,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "650",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1988,legend",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "407",
+        "year": "1987",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1987",
+        "models": [
+          {
+            "model_id": "407",
+            "model_name": "1987",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1987",
+            "submodels": []
+          },
+          {
+            "model_id": "652",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1987,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "653",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1987,legend",
+            "submodels": []
+          }
+        ]
+      },
+      {
+        "year_id": "408",
+        "year": "1986",
+        "year_url": "https://www.rockauto.com/en/catalog/acura,1986",
+        "models": [
+          {
+            "model_id": "408",
+            "model_name": "1986",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1986",
+            "submodels": []
+          },
+          {
+            "model_id": "655",
+            "model_name": "INTEGRA",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1986,integra",
+            "submodels": []
+          },
+          {
+            "model_id": "656",
+            "model_name": "LEGEND",
+            "model_url": "https://www.rockauto.com/en/catalog/acura,1986,legend",
+            "submodels": []
+          }
+        ]
+      }
+    ]
+  }
+]

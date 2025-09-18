@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://www.arrow.com/en/products/1258.7041/mentor-gmbh-co",
+    "basic_info": {
+      "company_name": "MENTOR",
+      "product_id": "1258.7041",
+      "product_name": "LEDs",
+      "product_description": "LED Uni-Color Yellow 2-Pin T/R"
+    },
+    "buying_options": {
+      "stock_info": {
+        "in_stock": "637 parts"
+      },
+      "pricing_tiers": [
+        {
+          "quantity": "81+",
+          "price": "$1.4403",
+          "quantity_description": "81 plus",
+          "price_description": "Original price $1.4403"
+        },
+        {
+          "quantity": "100+",
+          "price": "$1.3887",
+          "quantity_description": "100 plus",
+          "price_description": "Original price $1.3887"
+        },
+        {
+          "quantity": "500+",
+          "price": "$1.3517",
+          "quantity_description": "500 plus",
+          "price_description": "Original price $1.3517"
+        }
+      ],
+      "other_options": {
+        "Ships from": "Netherlands",
+        "Date Code": "2511+",
+        "Manufacturer Lead Time": "0 weeks",
+        "Country Of Origin": "Tunisia"
+      }
+    },
+    "specifications": {
+      "Automotive": "No",
+      "PPAP": "No",
+      "Mounting": "Surface Mount",
+      "Package Height": "8.4",
+      "Package Width": "4.3",
+      "Package Length": "4.3",
+      "PCB changed": "2"
+    },
+    "scrape_timestamp": 1752726311.2826455
+  }
+]

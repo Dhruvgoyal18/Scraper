@@ -1,0 +1,161 @@
+{
+    "brand_name": "WHEELER (AMERICAN OUTDOOR BRANDS) - AOB",
+    "brand_info": {
+        "name": "WHEELER (AMERICAN OUTDOOR BRANDS) - AOB",
+        "url": "https://www.midstatetool.com/catalog/shop/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1?a=1",
+        "products": [
+            {
+                "title": "AOB1081959-AOB PRODUCTS COMPANY",
+                "url": "https://www.midstatetool.com/buy/product/aob1081959-aob-products-company/CLENC476a365683acc0c2187970889e25fb03?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1"
+            },
+            {
+                "title": "AOB1208415-AOB PRODUCTS COMPANY",
+                "url": "https://www.midstatetool.com/buy/product/aob1208415-aob-products-company/CLENC26cdc56c7e3aff99955e77f9adfa2dd3?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1"
+            },
+            {
+                "title": "AOB564018-AOB PRODUCTS COMPANY",
+                "url": "https://www.midstatetool.com/buy/product/aob564018-aob-products-company/CLENCf90016bd0542a1a8056e85e64a3ac45f?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-03T03:45:50.983669",
+    "total_products": 3,
+    "successful_scrapes": 3,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/aob1081959-aob-products-company/CLENC476a365683acc0c2187970889e25fb03?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1",
+            "scraped_timestamp": "2025-09-03T03:45:51.479396",
+            "original_product_data": {
+                "title": "AOB1081959-AOB PRODUCTS COMPANY",
+                "url": "https://www.midstatetool.com/buy/product/aob1081959-aob-products-company/CLENC476a365683acc0c2187970889e25fb03?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1"
+            },
+            "product_name": "AOB1081959-AOB PRODUCTS COMPANY",
+            "description_short": "SET TORX 45PC SAE/MET HEX",
+            "description_list": [],
+            "features_benefits": [
+                "45 Piece Set Includes",
+                "SAE Hex (.028\", .035\", .05\", 1/16\", 5/64\", 3/32\", 7/64\", 1/8\", 9/64\", 5/32\", 3/16\", 7/32\", 1/4\", 5/16\", 3/8\"",
+                "Metric Hex (.7mm, .9mm, 1.3mm, 1.5mm, 2mm, 2.5mm, 3mm, 4mm, 4.5mm, 5mm, 5.5mm, 6mm, 7mm, 8mm, 10mm)",
+                "Torx (T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T15, T20, T25, T30, T35)"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$53.65 / SET",
+            "availability": "Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/AOB1081959_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "AOB1081959",
+                "Item Desc": "SET TORX 45PC SAE/MET HEX",
+                "Product Group Id": "AOB00",
+                "Bin Code": "EH193",
+                "Default Selling Unit": "SET",
+                "Product Group Desc": "AOB PRODUCTS COMPANY"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersWHEELER  (AMERICAN OUTDOOR BRANDS) - AOBAOB1081959-AOB PRODUCTS COMPANY"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/aob1208415-aob-products-company/CLENC26cdc56c7e3aff99955e77f9adfa2dd3?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1",
+            "scraped_timestamp": "2025-09-03T03:45:53.392283",
+            "original_product_data": {
+                "title": "AOB1208415-AOB PRODUCTS COMPANY",
+                "url": "https://www.midstatetool.com/buy/product/aob1208415-aob-products-company/CLENC26cdc56c7e3aff99955e77f9adfa2dd3?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1"
+            },
+            "product_name": "AOB1208415-AOB PRODUCTS COMPANY",
+            "description_short": "EXECUTIVE PLATINUM FOLDING KNIFE",
+            "description_list": [],
+            "features_benefits": [
+                "Blade Length: 3.00\"",
+                "Cutting Edge: 2.75\"",
+                "Closed Length: 4.125\"",
+                "Overall Length: 7.125\"",
+                "Blade Material: 8Cr Stainless Steel",
+                "Blade Thickness: 0.108\"",
+                "Blade Style: Drop Point",
+                "Blade Grind: Hollow",
+                "Blade Finish: Satin",
+                "Handle Material: Brushed Steel",
+                "Locking Mechanism: Frame Lock",
+                "Pocket Clip: (Tip Up, Right/Left Carry)",
+                "Weight: 3.95 oz.",
+                "Made in China",
+                "UPC Code: 661120750666"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$28.83 / EA",
+            "availability": "Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/AOB1208415_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "AOB1208415",
+                "Item Desc": "EXECUTIVE PLATINUM FOLDING KNIFE",
+                "Product Group Id": "AOB00",
+                "Bin Code": "DEFAULT",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "AOB PRODUCTS COMPANY"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersWHEELER  (AMERICAN OUTDOOR BRANDS) - AOBAOB1208415-AOB PRODUCTS COMPANY"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/aob564018-aob-products-company/CLENCf90016bd0542a1a8056e85e64a3ac45f?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1",
+            "scraped_timestamp": "2025-09-03T03:45:55.327739",
+            "original_product_data": {
+                "title": "AOB564018-AOB PRODUCTS COMPANY",
+                "url": "https://www.midstatetool.com/buy/product/aob564018-aob-products-company/CLENCf90016bd0542a1a8056e85e64a3ac45f?ID=/WHEELER-AMERICAN-OUTDOOR-BRANDS-AOB/mfr-7H1"
+            },
+            "product_name": "AOB564018-AOB PRODUCTS COMPANY",
+            "description_short": "$PRECISION 58PC MICRO SCREWDRIVER KIT",
+            "description_list": [],
+            "features_benefits": [
+                "58 Piece Set",
+                "Chrome plated steel bits",
+                "Extendable handle from 3-3/4\" to 5-1/2\"",
+                "5-3/4\" flexible extension shaft",
+                "Bits are precision formed for maximum fastener engagement",
+                "Individual bit markings"
+            ],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$28.90 / SET",
+            "availability": "52 SET",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/AOB564018_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "AOB564018",
+                "Item Desc": "$PRECISION 58PC MICRO SCREWDRIVER KIT",
+                "Product Group Id": "AOB00",
+                "Bin Code": "EH192",
+                "Default Selling Unit": "SET",
+                "Product Group Desc": "AOB PRODUCTS COMPANY"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersWHEELER  (AMERICAN OUTDOOR BRANDS) - AOBAOB564018-AOB PRODUCTS COMPANY"
+        }
+    ],
+    "failed_urls": []
+}

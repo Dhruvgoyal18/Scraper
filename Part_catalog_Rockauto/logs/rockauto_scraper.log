@@ -1,0 +1,766 @@
+2025-08-07 09:27:17,744 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 09:27:17,744 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 09:27:17,745 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 09:27:17,745 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 09:27:17,745 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 09:27:17,746 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 09:27:17,747 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 09:27:17,747 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 09:27:34,026 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 09:27:46,831 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 09:28:05,107 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 09:28:05,107 - RockAutoTorScraper - INFO - get_brand_links:568 - Extracting brand links from catalog...
+2025-08-07 09:28:09,794 - RockAutoTorScraper - INFO - get_brand_links:614 - Found 295 brand elements using selector: tr td.nlabel a.navlabellink
+2025-08-07 09:28:09,795 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 0: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,795 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 1: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,795 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 2: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,796 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 3: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,796 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 4: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,796 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 5: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,796 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 6: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,796 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 7: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,797 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 8: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,797 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 9: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,798 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 10: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,798 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 11: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,799 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 12: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,799 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 13: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,799 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 14: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,799 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 15: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,800 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 16: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,800 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 17: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,800 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 18: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,801 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 19: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,801 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 20: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,801 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 21: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,801 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 22: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,802 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 23: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,802 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 24: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,802 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 25: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,803 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 26: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,803 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 27: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,803 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 28: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,803 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 29: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,804 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 30: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,804 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 31: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,804 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 32: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,805 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 33: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,805 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 34: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,805 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 35: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,805 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 36: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,806 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 37: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,806 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 38: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,806 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 39: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,806 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 40: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,807 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 41: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,807 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 42: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,807 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 43: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,807 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 44: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,807 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 45: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,808 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 46: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,808 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 47: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,808 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 48: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,808 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 49: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,809 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 50: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,809 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 51: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,809 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 52: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,810 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 53: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,810 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 54: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,811 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 55: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,811 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 56: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,811 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 57: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,812 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 58: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,812 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 59: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,812 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 60: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,813 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 61: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,813 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 62: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,813 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 63: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,814 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 64: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,814 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 65: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,814 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 66: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,815 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 67: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,815 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 68: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,815 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 69: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,816 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 70: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,816 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 71: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,816 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 72: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,817 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 73: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,817 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 74: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,817 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 75: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,817 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 76: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,818 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 77: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,818 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 78: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,818 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 79: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,818 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 80: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,819 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 81: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,819 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 82: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,819 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 83: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,819 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 84: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,819 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 85: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,820 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 86: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,820 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 87: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,820 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 88: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,820 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 89: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,821 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 90: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,821 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 91: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,821 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 92: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,822 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 93: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,822 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 94: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,822 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 95: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,823 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 96: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,823 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 97: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,823 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 98: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,824 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 99: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,825 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 100: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,825 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 101: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,825 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 102: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,826 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 103: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,826 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 104: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,826 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 105: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,826 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 106: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,827 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 107: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,827 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 108: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,827 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 109: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,828 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 110: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,828 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 111: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,828 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 112: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,829 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 113: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,829 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 114: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,829 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 115: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,829 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 116: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,830 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 117: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,830 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 118: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,830 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 119: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,830 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 120: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,831 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 121: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,831 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 122: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,831 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 123: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,831 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 124: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,832 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 125: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,832 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 126: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,832 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 127: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,833 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 128: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,833 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 129: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,833 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 130: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,834 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 131: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,834 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 132: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,834 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 133: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,834 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 134: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,835 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 135: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,835 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 136: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,835 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 137: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,835 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 138: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,836 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 139: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,836 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 140: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,836 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 141: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,836 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 142: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,837 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 143: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,837 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 144: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,837 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 145: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,838 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 146: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,838 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 147: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,838 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 148: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,839 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 149: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,839 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 150: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,839 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 151: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,839 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 152: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,840 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 153: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,840 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 154: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,840 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 155: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,840 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 156: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,841 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 157: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,841 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 158: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,841 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 159: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,841 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 160: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,842 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 161: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,842 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 162: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,842 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 163: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,842 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 164: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,845 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 165: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,847 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 166: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,849 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 167: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,849 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 168: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,849 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 169: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,850 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 170: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,850 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 171: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,850 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 172: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,850 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 173: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,851 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 174: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,851 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 175: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,851 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 176: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,853 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 177: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,853 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 178: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,854 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 179: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,854 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 180: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,854 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 181: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,854 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 182: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,854 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 183: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,855 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 184: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,855 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 185: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,855 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 186: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,855 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 187: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,855 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 188: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,855 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 189: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,856 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 190: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,856 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 191: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,856 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 192: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,856 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 193: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,857 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 194: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,858 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 195: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,858 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 196: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,858 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 197: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,858 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 198: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,859 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 199: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,859 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 200: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,859 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 201: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,859 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 202: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,859 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 203: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,860 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 204: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,860 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 205: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,860 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 206: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,861 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 207: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,861 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 208: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,862 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 209: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,862 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 210: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,862 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 211: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,863 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 212: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,863 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 213: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,863 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 214: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,863 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 215: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,866 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 216: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,866 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 217: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,867 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 218: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,868 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 219: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,869 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 220: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,869 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 221: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,870 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 222: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,870 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 223: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,871 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 224: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,871 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 225: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,871 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 226: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,872 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 227: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,873 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 228: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,873 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 229: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,873 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 230: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,873 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 231: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,874 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 232: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,874 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 233: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,875 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 234: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,875 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 235: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,875 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 236: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,876 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 237: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,876 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 238: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,877 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 239: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,877 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 240: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,877 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 241: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,877 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 242: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,878 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 243: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,878 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 244: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,879 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 245: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,879 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 246: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,879 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 247: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,879 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 248: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,880 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 249: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,880 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 250: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,880 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 251: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,880 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 252: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,881 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 253: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,881 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 254: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,882 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 255: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,882 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 256: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,882 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 257: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,882 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 258: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,883 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 259: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,883 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 260: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,883 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 261: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,884 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 262: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,884 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 263: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,885 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 264: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,885 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 265: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,885 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 266: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,886 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 267: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,886 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 268: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,886 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 269: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,887 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 270: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,887 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 271: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,887 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 272: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,887 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 273: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,888 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 274: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,888 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 275: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,888 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 276: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,889 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 277: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,889 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 278: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,889 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 279: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,889 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 280: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,890 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 281: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,890 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 282: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,890 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 283: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,890 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 284: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,891 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 285: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,891 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 286: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,891 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 287: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,891 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 288: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,891 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 289: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,892 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 290: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,892 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 291: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,892 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 292: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,892 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 293: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,893 - RockAutoTorScraper - WARNING - get_brand_links:644 - Error extracting brand info from element 294: 'RockAutoTorScraper' object has no attribute '_extract_brand_info'
+2025-08-07 09:28:09,893 - RockAutoTorScraper - INFO - get_brand_links:657 - Successfully extracted 0 unique brands
+2025-08-07 09:28:12,703 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 09:30:03,336 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 09:30:03,337 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 09:30:03,337 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 09:30:03,337 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 09:30:03,337 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 09:30:03,337 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 09:30:03,338 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 09:30:03,338 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 09:30:18,359 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 09:30:30,687 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 09:30:53,999 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 09:30:54,000 - RockAutoTorScraper - INFO - get_brand_links:567 - Extracting brand links from catalog...
+2025-08-07 09:31:01,080 - RockAutoTorScraper - INFO - get_brand_links:613 - Found 295 brand elements using selector: tr td.nlabel a.navlabellink
+2025-08-07 09:31:09,924 - RockAutoTorScraper - INFO - get_brand_links:656 - Successfully extracted 295 unique brands
+2025-08-07 09:31:09,925 - RockAutoTorScraper - INFO - get_brand_links:661 - Brand 1: ABARTH -> https://www.rockauto.com/en/catalog/abarth
+2025-08-07 09:31:09,925 - RockAutoTorScraper - INFO - get_brand_links:661 - Brand 2: AC -> https://www.rockauto.com/en/catalog/ac
+2025-08-07 09:31:09,925 - RockAutoTorScraper - INFO - get_brand_links:661 - Brand 3: ACURA -> https://www.rockauto.com/en/catalog/acura
+2025-08-07 09:31:09,926 - RockAutoTorScraper - INFO - get_brand_links:661 - Brand 4: ALFA ROMEO -> https://www.rockauto.com/en/catalog/alfa+romeo
+2025-08-07 09:31:09,926 - RockAutoTorScraper - INFO - get_brand_links:661 - Brand 5: ALLARD -> https://www.rockauto.com/en/catalog/allard
+2025-08-07 09:31:09,926 - RockAutoTorScraper - INFO - get_brand_links:663 - ... and 290 more brands
+2025-08-07 09:31:12,773 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 09:38:42,639 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 09:38:42,640 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 09:38:42,640 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 09:38:42,640 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 09:38:42,641 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 09:38:42,641 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 09:38:42,641 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 09:38:42,642 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 09:39:04,222 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 09:39:04,226 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 09:39:22,372 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 09:39:22,373 - RockAutoTorScraper - INFO - get_brand_links:715 - Extracting brand links from catalog...
+2025-08-07 09:42:26,072 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 09:46:19,550 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 09:46:19,550 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 09:46:19,551 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 09:46:19,551 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 09:46:19,551 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 09:46:19,551 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 09:46:19,551 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 09:46:19,552 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 09:46:38,775 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 09:46:38,776 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 09:46:47,222 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 09:46:47,223 - RockAutoTorScraper - INFO - get_brand_links:715 - Extracting brand links from catalog...
+2025-08-07 09:49:50,000 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 09:50:38,850 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 09:50:38,851 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 09:50:38,851 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 09:50:38,851 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 09:50:38,851 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 09:50:38,851 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 09:50:38,852 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 09:50:38,852 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 09:50:58,406 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 09:50:58,408 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 09:51:28,559 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 09:51:28,560 - RockAutoTorScraper - INFO - get_brand_links:715 - Extracting brand links from catalog...
+2025-08-07 09:51:34,663 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 09:57:45,250 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 09:57:45,250 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 09:57:45,251 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 09:57:45,251 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 09:57:45,251 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 09:57:45,251 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 09:57:45,251 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 09:57:45,251 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 09:57:59,870 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 09:58:12,890 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 09:58:20,421 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 09:58:20,422 - RockAutoTorScraper - INFO - get_brand_links:715 - Extracting brand links from catalog...
+2025-08-07 09:58:37,725 - RockAutoTorScraper - INFO - get_year_links:804 - Extracted 21 years for brand 'ABARTH'
+2025-08-07 09:58:54,434 - RockAutoTorScraper - INFO - get_year_links:804 - Extracted 26 years for brand 'AC'
+2025-08-07 09:58:57,921 - RockAutoTorScraper - INFO - get_year_links:804 - Extracted 1 years for brand 'ACURA'
+2025-08-07 09:59:00,439 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 10:03:19,482 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 10:03:19,482 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 10:03:19,483 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 10:03:19,483 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 10:03:19,483 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 10:03:19,483 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 10:03:19,484 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 10:03:19,484 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 10:03:39,504 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 10:03:39,504 - RockAutoTorScraper - ERROR - main:913 - Main error: 'RockAutoTorScraper' object has no attribute 'get_brand_links'
+2025-08-07 10:03:42,130 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 10:04:00,105 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 10:04:00,105 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 10:04:00,106 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 10:04:00,106 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 10:04:00,106 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 10:04:00,106 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 10:04:00,107 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 10:04:00,107 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 10:04:19,553 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 10:04:19,553 - RockAutoTorScraper - ERROR - main:913 - Main error: 'RockAutoTorScraper' object has no attribute 'get_brand_links'
+2025-08-07 10:04:22,062 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 10:05:59,749 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 10:05:59,750 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 10:05:59,750 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 10:05:59,750 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 10:05:59,750 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 10:05:59,750 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 10:05:59,750 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 10:05:59,751 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 10:06:19,430 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 10:06:19,432 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 10:06:27,081 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 10:06:40,171 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 10:16:42,135 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 10:16:42,136 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 10:16:42,136 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 10:16:42,136 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 10:16:42,136 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 10:16:42,136 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 10:16:42,137 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 10:16:42,137 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 10:17:01,488 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 10:17:01,490 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 10:17:10,927 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 10:19:18,097 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 10:22:07,909 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 10:22:07,909 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 10:22:07,910 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 10:22:07,910 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 10:22:07,910 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 10:22:07,910 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 10:22:07,910 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 10:22:07,910 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 10:22:22,916 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 10:22:35,635 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 10:23:03,253 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 10:25:09,990 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 10:39:34,619 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 10:39:34,620 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 10:39:34,620 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 10:39:34,620 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 10:39:34,620 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 10:39:34,620 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 10:39:34,620 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 10:39:34,621 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 10:39:50,067 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 10:40:02,258 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 10:40:10,238 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 10:40:12,249 - RockAutoTorScraper - INFO - get_brand_links:577 - Found 0 total brand elements
+2025-08-07 10:40:14,786 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:00:15,911 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:00:15,912 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:00:15,912 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:00:15,913 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:00:15,914 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:00:15,914 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:00:15,915 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:00:15,916 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:00:44,147 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:00:44,157 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:00:52,135 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:01:09,940 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:05:12,767 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:05:12,768 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:05:12,769 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:05:12,770 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:05:12,770 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:05:12,774 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:05:12,779 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:05:12,780 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:05:38,328 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:05:38,334 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:05:57,249 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:06:02,619 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:10:54,008 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:10:54,009 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:10:54,010 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:10:54,010 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:10:54,010 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:10:54,011 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:10:54,011 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:10:54,012 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:11:19,125 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:11:19,131 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:11:27,803 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:11:33,316 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:16:15,072 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:16:15,073 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:16:15,073 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:16:15,074 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:16:15,074 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:16:15,074 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:16:15,075 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:16:15,075 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:16:39,811 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:16:39,817 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:16:58,191 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:17:52,954 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:21:26,878 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:21:26,879 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:21:26,879 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:21:26,880 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:21:26,880 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:21:26,880 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:21:26,881 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:21:26,881 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:21:56,170 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:21:56,177 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:22:04,765 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:24:22,463 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:31:45,047 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:31:45,048 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:31:45,049 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:31:45,050 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:31:45,050 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:31:45,051 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:31:45,052 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:31:45,053 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:32:10,299 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:32:10,304 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:32:19,593 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:32:21,685 - RockAutoTorScraper - ERROR - get_brand_links:611 - Error extracting brand links: cannot access local variable 'i' where it is not associated with a value
+2025-08-07 11:32:25,073 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:33:02,665 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:33:02,666 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:33:02,666 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:33:02,667 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:33:02,668 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:33:02,677 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:33:02,679 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:33:02,682 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:33:21,776 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 11:33:34,770 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:33:43,022 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:33:45,075 - RockAutoTorScraper - ERROR - get_brand_links:612 - Error extracting brand links: 'WebElement' object is not iterable
+2025-08-07 11:33:48,330 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:36:39,282 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:36:39,283 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:36:39,284 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:36:39,284 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:36:39,284 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:36:39,285 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:36:39,285 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:36:39,285 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:37:03,860 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:37:03,866 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:37:14,758 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:37:16,827 - RockAutoTorScraper - ERROR - get_brand_links:613 - Error extracting brand links: 'WebElement' object is not iterable
+2025-08-07 11:37:20,123 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:37:52,184 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:37:52,185 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:37:52,185 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:37:52,186 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:37:52,187 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:37:52,187 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:37:52,188 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:37:52,188 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:38:17,776 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:38:17,782 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:38:55,667 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:38:57,739 - RockAutoTorScraper - ERROR - get_brand_links:615 - Error extracting brand links: 'WebElement' object is not iterable
+2025-08-07 11:39:00,997 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 11:54:35,899 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 11:54:35,900 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 11:54:35,901 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 11:54:35,901 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 11:54:35,902 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 11:54:35,902 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 11:54:35,902 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 11:54:35,903 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 11:55:03,905 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 11:55:03,911 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 11:55:13,368 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 11:57:31,110 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 12:17:58,334 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:17:58,335 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:17:58,335 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:17:58,336 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:17:58,336 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:17:58,337 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:17:58,337 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:17:58,338 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:18:24,163 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 12:18:24,168 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 12:19:24,673 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 12:19:26,845 - RockAutoTorScraper - INFO - get_brand_links:804 - Processing brand: ABARTH
+2025-08-07 12:19:29,928 - RockAutoTorScraper - INFO - get_brand_links:804 - Processing brand: AC
+2025-08-07 12:19:33,032 - RockAutoTorScraper - INFO - get_brand_links:804 - Processing brand: ACURA
+2025-08-07 12:19:39,551 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 12:26:46,170 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:26:46,171 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:26:46,172 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:26:46,173 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:26:46,174 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:26:46,176 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:26:46,177 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:26:46,179 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:27:16,335 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 12:27:40,432 - RockAutoTorScraper - INFO - get_brand_links:780 - Found 295 brand elements
+2025-08-07 12:27:40,485 - RockAutoTorScraper - INFO - get_brand_links:796 - Processing brand 1: ABARTH (ID: 2)
+2025-08-07 12:27:43,950 - RockAutoTorScraper - INFO - extract_years_for_brand:861 - Found 21 potential year elements for ABARTH
+2025-08-07 12:27:44,637 - RockAutoTorScraper - INFO - get_brand_links:813 - Completed brand ABARTH: 0 years found
+2025-08-07 12:27:44,679 - RockAutoTorScraper - INFO - get_brand_links:796 - Processing brand 2: AC (ID: 3)
+2025-08-07 12:27:48,233 - RockAutoTorScraper - INFO - extract_years_for_brand:861 - Found 26 potential year elements for AC
+2025-08-07 12:27:49,093 - RockAutoTorScraper - INFO - get_brand_links:813 - Completed brand AC: 0 years found
+2025-08-07 12:27:49,132 - RockAutoTorScraper - INFO - get_brand_links:796 - Processing brand 3: ACURA (ID: 4)
+2025-08-07 12:27:53,354 - RockAutoTorScraper - INFO - extract_years_for_brand:861 - Found 41 potential year elements for ACURA
+2025-08-07 12:27:54,757 - RockAutoTorScraper - INFO - get_brand_links:813 - Completed brand ACURA: 0 years found
+2025-08-07 12:27:58,058 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 12:36:14,604 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:36:14,605 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:36:14,606 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:36:14,606 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:36:14,607 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:36:14,607 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:36:14,608 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:36:14,610 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:36:15,962 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 12:36:30,874 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:36:30,875 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:36:30,875 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:36:30,876 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:36:30,876 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:36:30,877 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:36:30,877 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:36:30,878 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:36:57,029 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 12:36:57,030 - RockAutoTorScraper - INFO - get_brand_links:561 - Extracting brand links...
+2025-08-07 12:36:57,049 - RockAutoTorScraper - INFO - get_brand_links:578 - Found 0 brands
+2025-08-07 12:37:00,365 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 12:39:51,473 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:39:51,474 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:39:51,475 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:39:51,475 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:39:51,476 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:39:51,477 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:39:51,477 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:39:51,482 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:40:18,282 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 12:40:18,290 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 12:40:48,571 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 12:41:35,838 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:41:35,839 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:41:35,840 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:41:35,841 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:41:35,841 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:41:35,842 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:41:35,842 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:41:35,843 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:42:02,348 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 12:42:02,354 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 12:42:12,085 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 12:42:19,266 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 12:56:14,586 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:56:14,587 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:56:14,588 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:56:14,588 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:56:14,589 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:56:14,589 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:56:14,590 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:56:14,590 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:56:41,123 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 12:56:41,128 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 12:56:50,649 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 12:56:57,948 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 12:57:32,229 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 12:57:32,230 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 12:57:32,230 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 12:57:32,231 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 12:57:32,231 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 12:57:32,232 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 12:57:32,232 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 12:57:32,233 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 12:57:51,822 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 12:58:05,053 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 12:58:19,225 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 12:59:10,167 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 13:03:42,690 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 13:03:42,691 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 13:03:42,691 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 13:03:42,692 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 13:03:42,692 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 13:03:42,692 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 13:03:42,693 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 13:03:42,693 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 13:04:08,376 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 13:04:08,382 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 13:04:27,005 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 13:05:19,268 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 13:13:07,411 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 13:13:07,413 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 13:13:07,414 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 13:13:07,414 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 13:13:07,415 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 13:13:07,415 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 13:13:07,416 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 13:13:07,417 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 13:13:26,809 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 13:13:40,569 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 13:13:49,923 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 13:13:57,084 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 13:14:41,420 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 13:14:41,421 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 13:14:41,422 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 13:14:41,423 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 13:14:41,423 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 13:14:41,424 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 13:14:41,425 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 13:14:41,425 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 13:15:01,132 - RockAutoTorScraper - INFO - start_tor_browser:505 - Tor is working correctly!
+2025-08-07 13:15:15,185 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 13:15:24,925 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 13:15:43,432 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 13:19:58,467 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 13:19:58,468 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 13:19:58,468 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 13:19:58,469 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 13:19:58,470 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 13:19:58,470 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 13:19:58,471 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 13:19:58,471 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 13:20:23,404 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 13:20:23,412 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 13:20:32,053 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 13:20:35,898 - RockAutoTorScraper - ERROR - main:701 - Main error: RockAutoTorScraper.get_year_links() missing 1 required positional argument: 'brand_name'
+2025-08-07 13:20:39,153 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 13:21:30,268 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 13:21:30,268 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 13:21:30,269 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 13:21:30,269 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 13:21:30,270 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 13:21:30,270 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 13:21:30,271 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 13:21:30,271 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 13:21:56,981 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 13:21:56,988 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 13:22:29,352 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 13:22:53,395 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 13:25:13,980 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 13:25:13,981 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 13:25:13,981 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 13:25:13,982 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 13:25:13,983 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 13:25:13,983 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 13:25:13,984 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 13:25:13,985 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 13:25:18,831 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped
+2025-08-07 13:25:25,635 - RockAutoTorScraper - INFO - _setup_logging:479 - ============================================================
+2025-08-07 13:25:25,636 - RockAutoTorScraper - INFO - _setup_logging:480 - RockAutoTorScraper initialized
+2025-08-07 13:25:25,637 - RockAutoTorScraper - INFO - _setup_logging:481 - Log file: logs\rockauto_scraper.log
+2025-08-07 13:25:25,638 - RockAutoTorScraper - INFO - _setup_logging:482 - Base URL: https://www.rockauto.com
+2025-08-07 13:25:25,638 - RockAutoTorScraper - INFO - _setup_logging:483 - Request delay: 2s
+2025-08-07 13:25:25,639 - RockAutoTorScraper - INFO - _setup_logging:484 - Headless mode: False
+2025-08-07 13:25:25,640 - RockAutoTorScraper - INFO - _setup_logging:485 - ============================================================
+2025-08-07 13:25:25,641 - RockAutoTorScraper - INFO - start_tor_browser:490 - Starting Tor Browser...
+2025-08-07 13:25:51,111 - RockAutoTorScraper - WARNING - start_tor_browser:514 - Tor connection verification failed, but continuing anyway...
+2025-08-07 13:25:51,119 - RockAutoTorScraper - INFO - navigate_to_catalog:536 - Navigating to catalog: https://www.rockauto.com/en/catalog
+2025-08-07 13:26:01,156 - RockAutoTorScraper - INFO - navigate_to_catalog:547 - Successfully navigated to catalog page
+2025-08-07 13:28:19,058 - RockAutoTorScraper - INFO - stop_tor_browser:526 - Tor browser stopped

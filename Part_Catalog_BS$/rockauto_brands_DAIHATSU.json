@@ -1,0 +1,31 @@
+{
+    "brand_name": "DAIHATSU",
+    "brand_url": "https://www.rockauto.com/en/catalog/daihatsu",
+    "years": [
+        {
+            "year": "1992",
+            "year_url": "https://www.rockauto.com/en/catalog/daihatsu,1992",
+            "models": []
+        },
+        {
+            "year": "1991",
+            "year_url": "https://www.rockauto.com/en/catalog/daihatsu,1991",
+            "models": []
+        },
+        {
+            "year": "1990",
+            "year_url": "https://www.rockauto.com/en/catalog/daihatsu,1990",
+            "models": []
+        },
+        {
+            "year": "1989",
+            "year_url": "https://www.rockauto.com/en/catalog/daihatsu,1989",
+            "models": []
+        },
+        {
+            "year": "1988",
+            "year_url": "https://www.rockauto.com/en/catalog/daihatsu,1988",
+            "models": []
+        }
+    ]
+}

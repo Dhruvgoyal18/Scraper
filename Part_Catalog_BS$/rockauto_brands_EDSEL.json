@@ -1,0 +1,21 @@
+{
+    "brand_name": "EDSEL",
+    "brand_url": "https://www.rockauto.com/en/catalog/edsel",
+    "years": [
+        {
+            "year": "1960",
+            "year_url": "https://www.rockauto.com/en/catalog/edsel,1960",
+            "models": []
+        },
+        {
+            "year": "1959",
+            "year_url": "https://www.rockauto.com/en/catalog/edsel,1959",
+            "models": []
+        },
+        {
+            "year": "1958",
+            "year_url": "https://www.rockauto.com/en/catalog/edsel,1958",
+            "models": []
+        }
+    ]
+}

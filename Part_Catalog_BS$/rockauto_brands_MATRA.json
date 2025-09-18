@@ -1,0 +1,31 @@
+{
+    "brand_name": "MATRA",
+    "brand_url": "https://www.rockauto.com/en/catalog/matra",
+    "years": [
+        {
+            "year": "1969",
+            "year_url": "https://www.rockauto.com/en/catalog/matra,1969",
+            "models": []
+        },
+        {
+            "year": "1968",
+            "year_url": "https://www.rockauto.com/en/catalog/matra,1968",
+            "models": []
+        },
+        {
+            "year": "1967",
+            "year_url": "https://www.rockauto.com/en/catalog/matra,1967",
+            "models": []
+        },
+        {
+            "year": "1966",
+            "year_url": "https://www.rockauto.com/en/catalog/matra,1966",
+            "models": []
+        },
+        {
+            "year": "1965",
+            "year_url": "https://www.rockauto.com/en/catalog/matra,1965",
+            "models": []
+        }
+    ]
+}

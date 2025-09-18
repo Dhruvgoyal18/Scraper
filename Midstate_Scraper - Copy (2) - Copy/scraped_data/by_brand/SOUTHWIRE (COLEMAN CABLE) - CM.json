@@ -1,0 +1,547 @@
+{
+    "brand_name": "SOUTHWIRE (COLEMAN CABLE) - CM",
+    "brand_info": {
+        "name": "SOUTHWIRE (COLEMAN CABLE) - CM",
+        "url": "https://www.midstatetool.com/catalog/shop/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM?a=1",
+        "products": [
+            {
+                "title": "CM01287-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01287-coleman-cable-syste/CLENC8c744e58dbda21b7?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM04218-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm04218-coleman-cable-syste/CLENC470e34bf9e763e87?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM01289-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01289-coleman-cable-syste/CLENC8972318d10d8eac9?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM01488-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01488-coleman-cable-syste/CLENC13d99bfe9c61d546?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM01789-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01789-coleman-cable-syste/CLENC84494eaf4bee1847?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM04187-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm04187-coleman-cable-syste/CLENCb1aee34e2bfe289d?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM04217-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm04217-coleman-cable-syste/CLENCd804b467b7e1ceca?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM02309-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm02309-coleman-cable-syste/CLENCf1fc2e0fda57e8a8?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM05906-97-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm05906-97-coleman-cable-syste/CLENC5076008ad16d4f09fdb6496b27eb0f9d?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM05933-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm05933-coleman-cable-syste/CLENC226996f377a9e445?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM1687SW002-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm1687sw002-coleman-cable-syste/CLENC70b2d869a61a8fc9311dcd1d4e54da32?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CM2408SW8804-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm2408sw8804-coleman-cable-syste/CLENC5c9360528b7835cd993df9c4af4bdc9e?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            {
+                "title": "CME251-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cme251-coleman-cable-syste/CLENCa8486963eab16207?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            }
+        ]
+    },
+    "scraping_timestamp": "2025-09-02T19:50:53.831632",
+    "total_products": 13,
+    "successful_scrapes": 13,
+    "failed_scrapes": 0,
+    "products": [
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm01287-coleman-cable-syste/CLENC8c744e58dbda21b7?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:50:54.275916",
+            "original_product_data": {
+                "title": "CM01287-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01287-coleman-cable-syste/CLENC8c744e58dbda21b7?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM01287-COLEMAN CABLE SYSTE",
+            "description_short": "\"$POLAR/SOLAR PLUS 25 FT, 16/3*\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$35.22 / EA",
+            "availability": "Your Price:$35.22 / EAAvailability:2 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM01287_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM01287",
+                "Item Desc": "\"$POLAR/SOLAR PLUS 25 FT, 16/3*\"",
+                "Product Group Id": "CM00",
+                "Country of Origin": "US",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM01287-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm04218-coleman-cable-syste/CLENC470e34bf9e763e87?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:50:56.209395",
+            "original_product_data": {
+                "title": "CM04218-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm04218-coleman-cable-syste/CLENC470e34bf9e763e87?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM04218-COLEMAN CABLE SYSTE",
+            "description_short": "$TRIPLE TAP EXT RED  50' 14/3 15A*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$52.85 / EA",
+            "availability": "Your Price:$52.85 / EAAvailability:4 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM04218_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM04218",
+                "Item Desc": "$TRIPLE TAP EXT RED  50' 14/3 15A*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM04218-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm01289-coleman-cable-syste/CLENC8972318d10d8eac9?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:50:58.134948",
+            "original_product_data": {
+                "title": "CM01289-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01289-coleman-cable-syste/CLENC8972318d10d8eac9?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM01289-COLEMAN CABLE SYSTE",
+            "description_short": "$Polar/Solar Plus Extension Cord 100 FT*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$96.30 / EA",
+            "availability": "Your Price:$96.30 / EAAvailability:1 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM01289_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM01289",
+                "Item Desc": "$Polar/Solar Plus Extension Cord 100 FT*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "US",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC044",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM01289-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm01488-coleman-cable-syste/CLENC13d99bfe9c61d546?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:00.065385",
+            "original_product_data": {
+                "title": "CM01488-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01488-coleman-cable-syste/CLENC13d99bfe9c61d546?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM01488-COLEMAN CABLE SYSTE",
+            "description_short": "$POL/SOL PLUS 50' 14 GAUGE LIGHTED END*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$82.76 / EA",
+            "availability": "Your Price:$82.76 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM01488_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM01488",
+                "Item Desc": "$POL/SOL PLUS 50' 14 GAUGE LIGHTED END*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "US",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM01488-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm01789-coleman-cable-syste/CLENC84494eaf4bee1847?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:02.076200",
+            "original_product_data": {
+                "title": "CM01789-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm01789-coleman-cable-syste/CLENC84494eaf4bee1847?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM01789-COLEMAN CABLE SYSTE",
+            "description_short": "EXT CORD W/POWER INDICATOR 100 FT 10 GA*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$360.34 / EA",
+            "availability": "Your Price:$360.34 / EAAvailability:8 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM01789_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM01789",
+                "Item Desc": "EXT CORD W/POWER INDICATOR 100 FT 10 GA*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "US",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM01789-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm04187-coleman-cable-syste/CLENCb1aee34e2bfe289d?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:04.021030",
+            "original_product_data": {
+                "title": "CM04187-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm04187-coleman-cable-syste/CLENCb1aee34e2bfe289d?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM04187-COLEMAN CABLE SYSTE",
+            "description_short": "TRIPLE LT END 25 FT 12/3 YELLOW SJTW*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$60.10 / EA",
+            "availability": "Your Price:$60.10 / EAAvailability:13 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM04187_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM04187",
+                "Item Desc": "TRIPLE LT END 25 FT 12/3 YELLOW SJTW*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "ID",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM04187-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm04217-coleman-cable-syste/CLENCd804b467b7e1ceca?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:05.949567",
+            "original_product_data": {
+                "title": "CM04217-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm04217-coleman-cable-syste/CLENCd804b467b7e1ceca?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM04217-COLEMAN CABLE SYSTE",
+            "description_short": "\"Triple Tap Ext RedT-S, 25 14/3 15A SJ*\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$27.51 / EA",
+            "availability": "Your Price:$27.51 / EAAvailability:5 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM04217_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM04217",
+                "Item Desc": "\"Triple Tap Ext RedT-S, 25 14/3 15A SJ*\"",
+                "Product Group Id": "CM00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM04217-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm02309-coleman-cable-syste/CLENCf1fc2e0fda57e8a8?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:07.879084",
+            "original_product_data": {
+                "title": "CM02309-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm02309-coleman-cable-syste/CLENCf1fc2e0fda57e8a8?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM02309-COLEMAN CABLE SYSTE",
+            "description_short": "\"$EXT POWER CORD 100' 16/3, 13 A ORANGE*\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$69.75 / EA",
+            "availability": "Your Price:$69.75 / EAAvailability:3 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM02309_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM02309",
+                "Item Desc": "\"$EXT POWER CORD 100' 16/3, 13 A ORANGE*\"",
+                "Product Group Id": "CM00",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM02309-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm05906-97-coleman-cable-syste/CLENC5076008ad16d4f09fdb6496b27eb0f9d?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:09.817864",
+            "original_product_data": {
+                "title": "CM05906-97-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm05906-97-coleman-cable-syste/CLENC5076008ad16d4f09fdb6496b27eb0f9d?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM05906-97-COLEMAN CABLE SYSTE",
+            "description_short": "METAL-SWNG OPEN TROBLE LT GUARD- BAGGED*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$6.32 / EA",
+            "availability": "Your Price:$6.32 / EAAvailability:30 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CM05906-97_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM05906-97",
+                "Item Desc": "METAL-SWNG OPEN TROBLE LT GUARD- BAGGED*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "94054080",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM05906-97-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm05933-coleman-cable-syste/CLENC226996f377a9e445?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:11.816152",
+            "original_product_data": {
+                "title": "CM05933-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm05933-coleman-cable-syste/CLENC226996f377a9e445?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM05933-COLEMAN CABLE SYSTE",
+            "description_short": "13W U-SHAPED FLOURE BULB*NLA",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$4.82 / EA",
+            "availability": "Your Price:$4.82 / EAAvailability:2 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM05933",
+                "Item Desc": "13W U-SHAPED FLOURE BULB*NLA",
+                "Product Group Id": "CM00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "94054080",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM05933-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm1687sw002-coleman-cable-syste/CLENC70b2d869a61a8fc9311dcd1d4e54da32?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:13.840639",
+            "original_product_data": {
+                "title": "CM1687SW002-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm1687sw002-coleman-cable-syste/CLENC70b2d869a61a8fc9311dcd1d4e54da32?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM1687SW002-COLEMAN CABLE SYSTE",
+            "description_short": "OUTDOOR EXT CORD 25' 12/3 300V*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$58.27 / EA",
+            "availability": "Your Price:$58.27 / EAAvailability:3 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM1687SW002",
+                "Item Desc": "OUTDOOR EXT CORD 25' 12/3 300V*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "US",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC042",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM1687SW002-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cm2408sw8804-coleman-cable-syste/CLENC5c9360528b7835cd993df9c4af4bdc9e?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:15.746280",
+            "original_product_data": {
+                "title": "CM2408SW8804-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cm2408sw8804-coleman-cable-syste/CLENC5c9360528b7835cd993df9c4af4bdc9e?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CM2408SW8804-COLEMAN CABLE SYSTE",
+            "description_short": "\"Ext Power Cord - 50 FT 14/3, 15 Amp*\"",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$63.65 / EA",
+            "availability": "Your Price:$63.65 / EAAvailability:14 ea",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/content/Missing_Image_Image.gif",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CM2408SW8804",
+                "Item Desc": "\"Ext Power Cord - 50 FT 14/3, 15 Amp*\"",
+                "Product Group Id": "CM00",
+                "Country of Origin": "ID",
+                "Harmonization Code": "85444290",
+                "Bin Code": "CC043",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCM2408SW8804-COLEMAN CABLE SYSTE"
+        },
+        {
+            "url": "https://www.midstatetool.com/buy/product/cme251-coleman-cable-syste/CLENCa8486963eab16207?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM",
+            "scraped_timestamp": "2025-09-02T19:51:18.118262",
+            "original_product_data": {
+                "title": "CME251-COLEMAN CABLE SYSTE",
+                "url": "https://www.midstatetool.com/buy/product/cme251-coleman-cable-syste/CLENCa8486963eab16207?ID=/SOUTHWIRE-COLEMAN-CABLE-CM/mfr-7BM"
+            },
+            "product_name": "CME251-COLEMAN CABLE SYSTE",
+            "description_short": "RETRACT REEL w/MTL TRBL LGHT 25'*",
+            "description_list": [],
+            "features_benefits": [],
+            "upc": null,
+            "part_number": null,
+            "manufacturer_part_number": null,
+            "unspsc": null,
+            "price": "Your Price:$93.28 / EA",
+            "availability": "Your Price:$93.28 / EAAvailability:Temporarily Out of Stock",
+            "manufacturer": null,
+            "manufacturer_logo": null,
+            "images": {
+                "main_image": "https://www.midstatetool.com/images/MTS_Images_Large/CME251_L.jpg",
+                "additional_images": []
+            },
+            "specifications": {
+                "Order Part Number": "CME251",
+                "Item Desc": "RETRACT REEL w/MTL TRBL LGHT 25'*",
+                "Product Group Id": "CM00",
+                "Country of Origin": "CN",
+                "Harmonization Code": "94054080",
+                "Bin Code": "CC041",
+                "Default Selling Unit": "EA",
+                "Product Group Desc": "COLEMAN CABLE SYSTE"
+            },
+            "resources": [],
+            "package_info": {},
+            "breadcrumb": "ManufacturersSOUTHWIRE (COLEMAN CABLE) - CMCME251-COLEMAN CABLE SYSTE"
+        }
+    ],
+    "failed_urls": []
+}

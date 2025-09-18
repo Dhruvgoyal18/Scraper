@@ -1,0 +1,21 @@
+{
+    "brand_name": "MARCOS",
+    "brand_url": "https://www.rockauto.com/en/catalog/marcos",
+    "years": [
+        {
+            "year": "1972",
+            "year_url": "https://www.rockauto.com/en/catalog/marcos,1972",
+            "models": []
+        },
+        {
+            "year": "1971",
+            "year_url": "https://www.rockauto.com/en/catalog/marcos,1971",
+            "models": []
+        },
+        {
+            "year": "1970",
+            "year_url": "https://www.rockauto.com/en/catalog/marcos,1970",
+            "models": []
+        }
+    ]
+}

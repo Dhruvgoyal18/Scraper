@@ -1,0 +1,39 @@
+2025-08-07 18:04:28,244 - RockAutoTorScraper - INFO - _setup_logging:478 - ============================================================
+2025-08-07 18:04:28,247 - RockAutoTorScraper - INFO - _setup_logging:479 - RockAutoTorScraper initialized
+2025-08-07 18:04:28,249 - RockAutoTorScraper - INFO - _setup_logging:480 - Log file: logs\rockauto_scraper.log
+2025-08-07 18:04:28,250 - RockAutoTorScraper - INFO - _setup_logging:481 - Base URL: https://www.rockauto.com/en/catalog/
+2025-08-07 18:04:28,250 - RockAutoTorScraper - INFO - _setup_logging:482 - Request delay: 2s
+2025-08-07 18:04:28,251 - RockAutoTorScraper - INFO - _setup_logging:483 - Headless mode: False
+2025-08-07 18:04:28,262 - RockAutoTorScraper - INFO - _setup_logging:484 - ============================================================
+2025-08-07 18:04:28,264 - RockAutoTorScraper - INFO - start_tor_browser:489 - Starting Tor Browser...
+2025-08-07 18:05:02,143 - RockAutoTorScraper - WARNING - start_tor_browser:513 - Tor connection verification failed, but continuing anyway...
+2025-08-07 18:05:02,144 - RockAutoTorScraper - ERROR - main:574 - Main error: 'RockAutoTorScraper' object has no attribute 'get_brand_links'
+2025-08-07 18:05:05,494 - RockAutoTorScraper - INFO - stop_tor_browser:525 - Tor browser stopped
+2025-08-07 18:05:26,531 - RockAutoTorScraper - INFO - _setup_logging:478 - ============================================================
+2025-08-07 18:05:26,532 - RockAutoTorScraper - INFO - _setup_logging:479 - RockAutoTorScraper initialized
+2025-08-07 18:05:26,533 - RockAutoTorScraper - INFO - _setup_logging:480 - Log file: logs\rockauto_scraper.log
+2025-08-07 18:05:26,533 - RockAutoTorScraper - INFO - _setup_logging:481 - Base URL: https://www.rockauto.com/en/catalog/
+2025-08-07 18:05:26,534 - RockAutoTorScraper - INFO - _setup_logging:482 - Request delay: 2s
+2025-08-07 18:05:26,534 - RockAutoTorScraper - INFO - _setup_logging:483 - Headless mode: False
+2025-08-07 18:05:26,535 - RockAutoTorScraper - INFO - _setup_logging:484 - ============================================================
+2025-08-07 18:05:26,535 - RockAutoTorScraper - INFO - start_tor_browser:489 - Starting Tor Browser...
+2025-08-07 18:05:56,135 - RockAutoTorScraper - WARNING - start_tor_browser:513 - Tor connection verification failed, but continuing anyway...
+2025-08-07 18:05:56,136 - RockAutoTorScraper - ERROR - main:574 - Main error: 'TorBrowserDriver' object has no attribute 'find_element'
+2025-08-07 18:05:59,372 - RockAutoTorScraper - INFO - stop_tor_browser:525 - Tor browser stopped
+2025-08-07 18:07:28,057 - RockAutoTorScraper - INFO - _setup_logging:478 - ============================================================
+2025-08-07 18:07:28,058 - RockAutoTorScraper - INFO - _setup_logging:479 - RockAutoTorScraper initialized
+2025-08-07 18:07:28,059 - RockAutoTorScraper - INFO - _setup_logging:480 - Log file: logs\rockauto_scraper.log
+2025-08-07 18:07:28,060 - RockAutoTorScraper - INFO - _setup_logging:481 - Base URL: https://www.rockauto.com/en/catalog/
+2025-08-07 18:07:28,060 - RockAutoTorScraper - INFO - _setup_logging:482 - Request delay: 2s
+2025-08-07 18:07:28,061 - RockAutoTorScraper - INFO - _setup_logging:483 - Headless mode: False
+2025-08-07 18:07:28,061 - RockAutoTorScraper - INFO - _setup_logging:484 - ============================================================
+2025-08-07 18:07:28,062 - RockAutoTorScraper - INFO - start_tor_browser:489 - Starting Tor Browser...
+2025-08-07 18:07:47,428 - RockAutoTorScraper - INFO - start_tor_browser:504 - Tor is working correctly!
+2025-08-07 18:08:13,534 - RockAutoTorScraper - ERROR - get_brand_data:545 - Failed to locate brand element: Message: 
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:193:5
+NoSuchElementError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:511:5
+dom.find/</<@chrome://remote/content/shared/DOM.sys.mjs:136:16
+
+2025-08-07 18:08:16,864 - RockAutoTorScraper - INFO - stop_tor_browser:525 - Tor browser stopped

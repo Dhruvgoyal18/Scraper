@@ -1,0 +1,61 @@
+{
+  "id": "1",
+  "brand_name": "",
+  "brand_url": "",
+  "years": [
+    {
+      "year_id": "",
+      "year": "",
+      "year_url": "",
+      "models": [
+        {
+          "model_id": "",
+          "model_name": "",
+          "model_url": "",
+          "submodels": [
+            {
+              "submodel_id": "",
+              "submodel_name": "",
+              "submodel_url": "",
+              "categories": [
+                {
+                  "category_id": "",
+                  "category_name": "",
+                  "category_url": "",
+                  "subcategories": [
+                    {
+                      "subcategory_id": "",
+                      "subcategory_name": "",
+                      "subcategory_url": "",
+                      "products": [
+                        {
+                          "product_id": "",
+                          "product_name": "",
+                          "product_url": "",
+                          "price": "",
+                          "description": "",
+                          "availability": "",
+                          "manufacturer": "",
+                          "part_number": "",
+                          "buyers_guide": {
+                            "applicable_vehicles": [
+                              {
+                                "brand": "",
+                                "model": "",
+                                "years": ""
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

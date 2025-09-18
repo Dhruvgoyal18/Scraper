@@ -1,0 +1,31 @@
+{
+    "brand_name": "HCS",
+    "brand_url": "https://www.rockauto.com/en/catalog/hcs",
+    "years": [
+        {
+            "year": "1924",
+            "year_url": "https://www.rockauto.com/en/catalog/hcs,1924",
+            "models": []
+        },
+        {
+            "year": "1923",
+            "year_url": "https://www.rockauto.com/en/catalog/hcs,1923",
+            "models": []
+        },
+        {
+            "year": "1922",
+            "year_url": "https://www.rockauto.com/en/catalog/hcs,1922",
+            "models": []
+        },
+        {
+            "year": "1921",
+            "year_url": "https://www.rockauto.com/en/catalog/hcs,1921",
+            "models": []
+        },
+        {
+            "year": "1920",
+            "year_url": "https://www.rockauto.com/en/catalog/hcs,1920",
+            "models": []
+        }
+    ]
+}

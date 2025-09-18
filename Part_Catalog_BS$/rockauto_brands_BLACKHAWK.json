@@ -1,0 +1,16 @@
+{
+    "brand_name": "BLACKHAWK",
+    "brand_url": "https://www.rockauto.com/en/catalog/blackhawk",
+    "years": [
+        {
+            "year": "1930",
+            "year_url": "https://www.rockauto.com/en/catalog/blackhawk,1930",
+            "models": []
+        },
+        {
+            "year": "1929",
+            "year_url": "https://www.rockauto.com/en/catalog/blackhawk,1929",
+            "models": []
+        }
+    ]
+}

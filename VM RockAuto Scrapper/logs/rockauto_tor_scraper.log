@@ -1,0 +1,127 @@
+2025-08-11 14:33:09,394 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-11 14:33:09,395 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-11 14:33:09,395 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-11 14:33:09,396 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-11 14:33:09,396 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-11 14:33:09,396 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-11 14:33:09,398 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-11 14:33:09,398 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-11 14:33:09,398 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-11 14:33:31,336 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-11 14:33:31,338 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-11 14:33:31,339 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-11 14:33:44,684 - RockAutoTorScraper - INFO - main:1494 - Scraping interrupted by user
+2025-08-11 14:36:28,495 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-11 14:36:28,495 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-11 14:36:28,496 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-11 14:36:28,496 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-11 14:36:28,496 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-11 14:36:28,496 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-11 14:36:28,497 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-11 14:36:28,497 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-11 14:36:28,497 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-11 14:36:49,055 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-11 14:36:49,056 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-11 14:36:49,057 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-11 14:47:37,268 - RockAutoTorScraper - INFO - main:1494 - Scraping interrupted by user
+2025-08-11 14:47:45,284 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-11 14:47:45,284 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-11 14:47:45,285 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-11 14:47:45,285 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-11 14:47:45,285 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-11 14:47:45,285 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-11 14:47:45,286 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-11 14:47:45,286 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-11 14:47:45,286 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-11 14:48:06,730 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-11 14:48:06,731 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-11 14:48:17,151 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-13 02:05:39,317 - RockAutoTorScraper - INFO - main:1494 - Scraping interrupted by user
+2025-08-13 02:06:19,944 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-13 02:06:19,944 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-13 02:06:19,945 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-13 02:06:19,945 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-13 02:06:19,945 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-13 02:06:19,945 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-13 02:06:19,946 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-13 02:06:19,946 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-13 02:06:19,946 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-13 02:06:40,207 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-13 02:06:40,208 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-13 02:07:08,144 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-13 09:39:48,010 - RockAutoTorScraper - INFO - main:1494 - Scraping interrupted by user
+2025-08-13 09:39:53,746 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-13 09:39:53,746 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-13 09:39:53,746 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-13 09:39:53,747 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-13 09:39:53,747 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-13 09:39:53,747 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-13 09:39:53,748 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-13 09:39:53,749 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-13 09:39:53,755 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-13 09:40:15,418 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-13 09:40:15,419 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-13 09:41:04,779 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-13 17:30:21,982 - RockAutoTorScraper - INFO - main:1494 - Scraping interrupted by user
+2025-08-13 17:30:38,137 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-13 17:30:38,138 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-13 17:30:38,138 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-13 17:30:38,138 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-13 17:30:38,138 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-13 17:30:38,139 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-13 17:30:38,139 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-13 17:30:38,139 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-13 17:30:38,139 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-13 17:30:56,289 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-13 17:30:56,289 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-13 17:31:08,773 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-14 10:04:53,615 - RockAutoTorScraper - INFO - main:1494 - Scraping interrupted by user
+2025-08-14 10:05:09,408 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-14 10:05:09,409 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-14 10:05:09,409 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-14 10:05:09,409 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-14 10:05:09,410 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-14 10:05:09,410 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-14 10:05:09,410 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-14 10:05:09,410 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-14 10:05:09,411 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-14 10:05:30,903 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-14 10:05:30,904 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-14 10:06:51,677 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-14 20:49:51,818 - RockAutoTorScraper - INFO - main:1494 - Scraping interrupted by user
+2025-08-14 20:50:37,109 - RockAutoTorScraper - INFO - _setup_logging:1300 - ============================================================
+2025-08-14 20:50:37,109 - RockAutoTorScraper - INFO - _setup_logging:1301 - RockAutoTorScraper initialized
+2025-08-14 20:50:37,110 - RockAutoTorScraper - INFO - _setup_logging:1302 - Log file: logs\rockauto_tor_scraper.log
+2025-08-14 20:50:37,110 - RockAutoTorScraper - INFO - _setup_logging:1303 - Base URL: https://www.rockauto.com
+2025-08-14 20:50:37,110 - RockAutoTorScraper - INFO - _setup_logging:1304 - Request delay: 2s
+2025-08-14 20:50:37,111 - RockAutoTorScraper - INFO - _setup_logging:1305 - Headless mode: False
+2025-08-14 20:50:37,111 - RockAutoTorScraper - INFO - _setup_logging:1306 - Using Tor: True
+2025-08-14 20:50:37,111 - RockAutoTorScraper - INFO - _setup_logging:1307 - ============================================================
+2025-08-14 20:50:37,111 - RockAutoTorScraper - INFO - start_browser:1313 - Starting Tor Browser...
+2025-08-14 20:51:00,727 - RockAutoTorScraper - WARNING - start_browser:1330 - Tor connection verification failed, but continuing anyway...
+2025-08-14 20:51:00,735 - RockAutoTorScraper - INFO - scrape_catalog:1384 - Checking for existing data...
+2025-08-14 20:51:05,509 - RockAutoTorScraper - INFO - scrape_catalog:1395 - Opening catalog page: https://www.rockauto.com/en/catalog
+2025-08-15 01:04:20,998 - RockAutoTorScraper - INFO - _setup_logging:743 - ============================================================
+2025-08-15 01:04:20,999 - RockAutoTorScraper - INFO - _setup_logging:744 - RockAutoTorScraper with JSON Splitting initialized
+2025-08-15 01:04:20,999 - RockAutoTorScraper - INFO - _setup_logging:745 - Log file: logs\rockauto_tor_scraper.log
+2025-08-15 01:04:20,999 - RockAutoTorScraper - INFO - _setup_logging:746 - Base URL: https://www.rockauto.com
+2025-08-15 01:04:20,999 - RockAutoTorScraper - INFO - _setup_logging:747 - Request delay: 2s
+2025-08-15 01:04:21,000 - RockAutoTorScraper - INFO - _setup_logging:748 - Headless mode: False
+2025-08-15 01:04:21,000 - RockAutoTorScraper - INFO - _setup_logging:749 - Using Tor: True
+2025-08-15 01:04:21,000 - RockAutoTorScraper - INFO - _setup_logging:750 - Max JSON size: 5.0MB
+2025-08-15 01:04:21,000 - RockAutoTorScraper - INFO - _setup_logging:751 - ============================================================
+2025-08-15 01:04:21,000 - RockAutoTorScraper - INFO - start_browser:757 - Starting Tor Browser...
+2025-08-15 01:04:21,001 - RockAutoTorScraper - ERROR - start_browser:796 - Error starting browser: name 'TorBrowserDriver' is not defined
+2025-08-15 01:04:21,001 - RockAutoTorScraper - INFO - stop_browser:808 - Browser stopped
+2025-08-15 01:04:31,415 - RockAutoTorScraper - INFO - _setup_logging:743 - ============================================================
+2025-08-15 01:04:31,415 - RockAutoTorScraper - INFO - _setup_logging:744 - RockAutoTorScraper with JSON Splitting initialized
+2025-08-15 01:04:31,416 - RockAutoTorScraper - INFO - _setup_logging:745 - Log file: logs\rockauto_tor_scraper.log
+2025-08-15 01:04:31,416 - RockAutoTorScraper - INFO - _setup_logging:746 - Base URL: https://www.rockauto.com
+2025-08-15 01:04:31,416 - RockAutoTorScraper - INFO - _setup_logging:747 - Request delay: 2s
+2025-08-15 01:04:31,416 - RockAutoTorScraper - INFO - _setup_logging:748 - Headless mode: False
+2025-08-15 01:04:31,417 - RockAutoTorScraper - INFO - _setup_logging:749 - Using Tor: True
+2025-08-15 01:04:31,417 - RockAutoTorScraper - INFO - _setup_logging:750 - Max JSON size: 5.0MB
+2025-08-15 01:04:31,417 - RockAutoTorScraper - INFO - _setup_logging:751 - ============================================================
+2025-08-15 01:04:31,417 - RockAutoTorScraper - INFO - start_browser:757 - Starting Tor Browser...
+2025-08-15 01:04:31,417 - RockAutoTorScraper - ERROR - start_browser:796 - Error starting browser: name 'TorBrowserDriver' is not defined
+2025-08-15 01:04:31,417 - RockAutoTorScraper - INFO - stop_browser:808 - Browser stopped
